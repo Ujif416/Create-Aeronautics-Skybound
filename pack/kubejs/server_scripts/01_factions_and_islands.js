@@ -38,6 +38,7 @@ var MAGE_MODS = {
   nuggets: true,
   irons_spellbooks: true,
   irons_lib: true,
+  tickinghours: true,
   hexcasting: true,
   hexal: true,
   moreiotas: true,
@@ -102,6 +103,8 @@ var TECH_MODS = {
   shellbound_for_airship: true,
   modern_industrialization: true,
   moderndynamics: true,
+  pneumaticcraft: true,
+  protection_pixel: true,
   powah: true,
   fluxnetworks: true,
   charginggadgets: true,
@@ -110,24 +113,29 @@ var TECH_MODS = {
   securitycraft: true
 };
 
-// Природные руды/камни/слитки — общие для всего мира
+// Природные руды/камни/слитки/пластины/полуфабрикаты (AlmostUnified) — общие для обеих фракций
 var NEUTRAL_WORLDGEN_PATTERNS = [
-  /^create:(limestone|asurine|crimsite|ochrum|veridium|scoria|scorchia|cut_|polished_cut_|layered_|small_.*_brick)/,
-  /^(create|modern_industrialization|tfmg|creatingspace|occultism|powah|createpropulsion):(deepslate_)?(zinc|tin|silver|lead|nickel|aluminum|bauxite|uranium|uraninite|cobalt|platinum|tungsten|titanium|iridium|antimony|salt|sulfur|lignite_coal|quartz)_ore$/,
-  /^(create|modern_industrialization|tfmg|creatingspace|occultism|powah|createpropulsion):raw_(zinc|tin|silver|lead|nickel|aluminum|bauxite|uranium|uraninite|cobalt|platinum|tungsten|titanium|iridium|antimony)$/,
-  /^(create|modern_industrialization|tfmg|creatingspace|occultism|createpropulsion):(zinc|tin|silver|lead|nickel|aluminum|uranium|cobalt|platinum|tungsten|titanium|iridium|antimony|bronze|steel|electrum|invar|cupronickel)_(ingot|nugget|dust|block|raw_storage_block)$/,
-  /^(modern_industrialization|tfmg):(salt|sulfur|lignite_coal)(_dust|_block|_crushed_dust)?$/
+  /^create:(limestone|asurine|crimsite|ochrum|veridium|scoria|scorchia|cut_|polished_cut_|layered_|small_.*_brick|sturdy_sheet|unprocessed_obsidian_sheet)/,
+  /^(create|createaddition|modern_industrialization|tfmg|creatingspace|occultism|powah|createpropulsion):(deepslate_)?[a-z0-9_]+_ore(_deepslate|_poor|_dense)?$/,
+  /^thaumaturge:(deepslate_)?ore_(amber|cinnabar|quartz)$/,
+  /^tickinghours:(cherry_petal|golden_thread|dreamdust)$/,
+  /^pneumaticcraft:(copper_nugget|wheat_flour|sourdough|oil_bucket|vegetable_oil_bucket)$/,
+  /^powah:(uraninite_raw|uraninite)$/,
+  /^(create|createaddition|modern_industrialization|tfmg|creatingspace|occultism|powah|createpropulsion):(raw|crushed_raw)_[a-z0-9_]+$/,
+  /^(create|createaddition|modern_industrialization|tfmg|creatingspace|occultism|createpropulsion):(?!.*pressure_plate)[a-z0-9_]+_(ingot|nugget|dust|tiny_dust|sheet|plate|curved_plate|rod|wire|ring)$/,
+  /^(create|createaddition|modern_industrialization|tfmg|creatingspace|occultism|powah|createpropulsion):(raw_)?(zinc|brass|tin|silver|lead|nickel|aluminum|bauxite|uranium|uraninite|cobalt|platinum|tungsten|titanium|iridium|antimony|bronze|steel|electrum|invar|cupronickel|constantan|mithril|salt|sulfur|lignite_coal)_(block|storage_block)$/
 ];
 
 // Ядро кораблестроения для Магических и Инженерных дирижаблей:
-// Маги строят левитирующие корабли на кристаллах Левитита, баллонах из цветомага и арканных ускорителях (без валов и шестерён Create).
-// Пропеллеры, паровые клапаны, жидкие/ионные двигатели и колёса остаются строго у Техников.
+// Магам доступны сборка корабля, левитит, оболочки, поворотные мачты парусов, рулевые адаптеры,
+// эфирно-ветряные и тепловые генераторы вращения (без заводских станков, дизеля, паровых котлов и пушек Техников).
 var SHARED_AIRSHIP_PATTERNS = [
-  /^simulated:(physics_assembler|honey_glue|merging_glue|steering_wheel|throttle_lever|navigation_table|contraption_diagram|rope_connector|rope_coupling|docking_connector|paired_docking_connector|altitude_sensor|velocity_sensor|gimbal_sensor|linked_typewriter|directional_linked_receiver|modulating_linked_receiver)$/,
+  /^simulated:(physics_assembler|honey_glue|merging_glue|steering_wheel|throttle_lever|navigation_table|contraption_diagram|rope_connector|rope_coupling|rope_winch|docking_connector|paired_docking_connector|altitude_sensor|velocity_sensor|gimbal_sensor|linked_typewriter|directional_linked_receiver|modulating_linked_receiver|swivel_bearing|directional_gearshift|analog_transmission|torsion_spring)$/,
   /^simulated:[a-z_]+_(handle|nameplate|symmetric_sail)$/,
-  /^aeronautics:(levitite|pearlescent_levitite|end_stone_powder|adjustable_burner)$/,
+  /^aeronautics:(levitite|pearlescent_levitite|end_stone_powder|adjustable_burner|propeller_bearing|gyroscopic_propeller_bearing|andesite_propeller)$/,
   /^aeronautics:(white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black)_envelope$/,
-  /^createpropulsion:(solid_fuel_thruster|solid_burner|wing|tempered_wing|copycat_wing|copycat_wing_8|copycat_wing_12|assembler_stick|assembly_gauge)$/
+  /^createpropulsion:(solid_fuel_thruster|solid_burner|stirling_engine|tilt_adapter|advanced_tilt_adapter|wing|tempered_wing|copycat_wing|copycat_wing_8|copycat_wing_12|assembler_stick|assembly_gauge|auto_glue)$/,
+  /^create:(super_glue|windmill_bearing|mechanical_bearing|clockwork_bearing|white_sail|sail_frame|hand_crank|copper_valve_handle|[a-z_]+_valve_handle|shaft|cogwheel|large_cogwheel|gearbox|vertical_gearbox|clutch|gearshift|sequenced_gearshift|encased_chain_drive|adjustable_chain_gearshift)$/
 ];
 
 var VALID_FACTION_ISLANDS = {
@@ -164,9 +172,45 @@ function getItemIdFaction(rawId) {
   return null;
 }
 
+function detectBookComponentFaction(stack) {
+  var compStr = '';
+  try {
+    compStr = ('' + stack.getComponents()).toLowerCase();
+  } catch (e) {
+    compStr = '';
+  }
+  if (!compStr) {
+    try { compStr = ('' + stack.toString()).toLowerCase(); } catch (e2) { compStr = ''; }
+  }
+  if (!compStr) return null;
+  for (var mNs in MAGE_MODS) {
+    if (MAGE_MODS[mNs] && compStr.indexOf(mNs + ':') !== -1) return 'mage';
+  }
+  for (var tNs in TECH_MODS) {
+    if (TECH_MODS[tNs] && compStr.indexOf(tNs + ':') !== -1) return 'tech';
+  }
+  return null;
+}
+
 function getStackFaction(stack) {
   if (!stack || stack.isEmpty()) return null;
-  return getItemIdFaction('' + stack.id);
+  var id = '' + stack.id;
+  if (id === 'patchouli:guide_book' || id === 'modonomicon:modonomicon') {
+    return detectBookComponentFaction(stack);
+  }
+  return getItemIdFaction(id);
+}
+
+function isAutoGuidebook(stack) {
+  if (!stack || stack.isEmpty()) return false;
+  var id = '' + stack.id;
+  return (
+    id === 'modern_industrialization:guidebook' ||
+    id === 'ars_nouveau:worn_notebook' ||
+    id === 'patchouli:guide_book' ||
+    id === 'modonomicon:modonomicon' ||
+    id === 'hexcasting:book'
+  );
 }
 
 function getPlayerFaction(player) {
@@ -299,6 +343,7 @@ function sweepPlayerInventory(player) {
 
   var ejectedFaction = null;
   var changed = false;
+  var silentChanged = false;
 
   var inv = player.getInventory();
   var size = inv.getContainerSize();
@@ -308,6 +353,14 @@ function sweepPlayerInventory(player) {
     var itemFaction = getStackFaction(stack);
     if (!itemFaction) continue;
     if (playerFaction === 'none' || playerFaction !== itemFaction) {
+      if (isAutoGuidebook(stack)) {
+        // Авто-выдаваемые руководства чужой фракции (MI Guidebook у Магов, Hex-блокнот у Техников)
+        // тихо убираем без выброса на пол и без звукового спама после смерти!
+        stack.setCount(0);
+        try { inv.removeItemNoUpdate(i); } catch (e0) {}
+        silentChanged = true;
+        continue;
+      }
       var toDrop = stack.copy();
       stack.setCount(0);
       try { inv.removeItemNoUpdate(i); } catch (e) {}
@@ -322,11 +375,16 @@ function sweepPlayerInventory(player) {
     if (carried && !carried.isEmpty()) {
       var carriedFaction = getStackFaction(carried);
       if (carriedFaction && (playerFaction === 'none' || playerFaction !== carriedFaction)) {
-        var carriedCopy = carried.copy();
-        carried.setCount(0);
-        dropStackSafely(player, carriedCopy);
-        ejectedFaction = carriedFaction;
-        changed = true;
+        if (isAutoGuidebook(carried)) {
+          carried.setCount(0);
+          silentChanged = true;
+        } else {
+          var carriedCopy = carried.copy();
+          carried.setCount(0);
+          dropStackSafely(player, carriedCopy);
+          ejectedFaction = carriedFaction;
+          changed = true;
+        }
       }
     }
   }
@@ -347,6 +405,11 @@ function sweepPlayerInventory(player) {
             if (!cStack || cStack.isEmpty()) continue;
             var cFaction = getStackFaction(cStack);
             if (cFaction && (playerFaction === 'none' || playerFaction !== cFaction)) {
+              if (isAutoGuidebook(cStack)) {
+                cStack.setCount(0);
+                silentChanged = true;
+                continue;
+              }
               var cCopy = cStack.copy();
               cStack.setCount(0);
               dropStackSafely(player, cCopy);
@@ -359,8 +422,10 @@ function sweepPlayerInventory(player) {
     } catch (e) {}
   }
 
-  if (changed) {
+  if (changed || silentChanged) {
     try { player.inventoryMenu.broadcastChanges(); } catch (e) {}
+  }
+  if (changed) {
     notifyEjection(player, ejectedFaction, playerFaction);
   }
 }
@@ -597,6 +662,272 @@ ServerEvents.recipes(function(event) {
       S: 'ars_nouveau:source_gem'
     }
   ).id('arcanum:arcane_ship_wing');
+
+  // ---------- 10. КОВКА ПЛАСТИН И АЛХИМИЧЕСКОЙ ЛАТУНИ БЕЗ ПРЕССА / МИКСЕРА CREATE ----------
+  // (В Thaumaturge уже есть рецепты 3 железных слитка -> 3 iron_sheet и 3 латунных -> 3 brass_sheet;
+  // добавляем выплавку самой латуни без миксера + медные/золотые/углеродные пластины)
+  event.shapeless(
+    Item.of('create:brass_ingot', 4),
+    [
+      'minecraft:copper_ingot',
+      'minecraft:copper_ingot',
+      '#c:ingots/zinc',
+      '#c:ingots/zinc',
+      'ars_nouveau:source_gem'
+    ]
+  ).id('arcanum:arcane_brass_ingot');
+
+  event.shaped(
+    Item.of('create:copper_sheet', 3),
+    ['NNN'],
+    { N: 'minecraft:copper_ingot' }
+  ).id('arcanum:forged_copper_sheet');
+
+  event.shaped(
+    Item.of('create:golden_sheet', 3),
+    ['NNN'],
+    { N: 'minecraft:gold_ingot' }
+  ).id('arcanum:forged_golden_sheet');
+
+  event.shaped(
+    Item.of('modern_industrialization:carbon_plate', 2),
+    ['CCC', 'CSC'],
+    {
+      C: '#minecraft:coals',
+      S: 'ars_nouveau:source_gem'
+    }
+  ).id('arcanum:arcane_carbon_plate');
+
+  // ---------- 11. ГЕНЕРАТОРЫ ВРАЩЕНИЯ, ПОВОРОТНЫЕ ПАРУСА И ВИНТОВАЯ ТЯГА ДЛЯ СУДОВ МАГОВ ----------
+  // Базовый вал и шестерни из архдревесины и кристаллов Истока (без андезитового сплава Техников)
+  event.shaped(
+    Item.of('create:shaft', 8),
+    [' P ', ' S ', ' P '],
+    {
+      P: 'ars_nouveau:archwood_planks',
+      S: 'minecraft:iron_ingot'
+    }
+  ).id('arcanum:arcane_shaft');
+
+  event.shapeless(
+    Item.of('create:cogwheel', 2),
+    ['create:shaft', 'ars_nouveau:archwood_planks', 'ars_nouveau:source_gem']
+  ).id('arcanum:arcane_cogwheel');
+
+  event.shapeless(
+    Item.of('create:large_cogwheel', 2),
+    ['create:cogwheel', 'ars_nouveau:archwood_planks', 'ars_nouveau:archwood_planks']
+  ).id('arcanum:arcane_large_cogwheel');
+
+  // Суперклей для сборки вращающихся мачт парусов и лопастей ветряка
+  event.shaped(
+    Item.of('create:super_glue', 1),
+    ['FS', 'IF'],
+    {
+      F: 'ars_nouveau:magebloom_fiber',
+      S: 'minecraft:slime_ball',
+      I: 'create:iron_sheet'
+    }
+  ).id('arcanum:arcane_super_glue');
+
+  // Генератор вращения №1: Эфирно-ветряной подшипник + паруса ветряка
+  event.shaped(
+    Item.of('create:windmill_bearing', 1),
+    [' W ', 'DAD', ' S '],
+    {
+      W: 'ars_nouveau:archwood_planks',
+      D: 'minecraft:polished_deepslate',
+      A: 'ars_nouveau:air_essence',
+      S: 'create:shaft'
+    }
+  ).id('arcanum:arcane_windmill_bearing');
+
+  event.shaped(
+    Item.of('create:white_sail', 8),
+    ['FWF', 'PAP', 'FWF'],
+    {
+      F: 'ars_nouveau:magebloom_fiber',
+      W: '#minecraft:wool',
+      P: 'minecraft:stick',
+      A: 'ars_nouveau:air_essence'
+    }
+  ).id('arcanum:arcane_white_sail');
+
+  // Генератор вращения №2: Эфирно-тепловой двигатель Стирлинга + жаровня под него
+  event.shaped(
+    Item.of('createpropulsion:solid_burner', 1),
+    ['ISI', 'DFD', 'DDD'],
+    {
+      I: 'create:iron_sheet',
+      S: 'ars_nouveau:source_gem',
+      D: 'minecraft:polished_deepslate',
+      F: 'ars_nouveau:fire_essence'
+    }
+  ).id('arcanum:arcane_solid_burner');
+
+  event.shaped(
+    Item.of('createpropulsion:stirling_engine', 1),
+    ['BSB', 'IFI', 'PHP'],
+    {
+      B: 'create:brass_sheet',
+      S: 'ars_nouveau:source_gem',
+      I: 'create:iron_sheet',
+      F: 'ars_nouveau:fire_essence',
+      P: 'minecraft:piston',
+      H: 'create:shaft'
+    }
+  ).id('arcanum:arcane_stirling_engine');
+
+  // Генератор вращения №3: Ручной ворот и штурвальный вентиль для точного доворота мачт
+  event.shaped(
+    Item.of('create:hand_crank', 1),
+    ['PPP', '  G'],
+    {
+      P: 'ars_nouveau:archwood_planks',
+      G: 'minecraft:gold_ingot'
+    }
+  ).id('arcanum:arcane_hand_crank');
+
+  event.shaped(
+    Item.of('create:copper_valve_handle', 1),
+    ['CCC', ' S '],
+    {
+      C: 'create:copper_sheet',
+      S: 'create:shaft'
+    }
+  ).id('arcanum:arcane_valve_handle');
+
+  // Поворотные подшипники и адаптеры наклона для поворотных парусов и рулей
+  event.shaped(
+    Item.of('create:mechanical_bearing', 1),
+    [' P ', 'GSG', ' H '],
+    {
+      P: 'ars_nouveau:archwood_planks',
+      G: 'minecraft:gold_ingot',
+      S: 'ars_nouveau:source_gem',
+      H: 'create:shaft'
+    }
+  ).id('arcanum:arcane_mechanical_bearing');
+
+  event.shaped(
+    Item.of('simulated:swivel_bearing', 1),
+    [' B ', 'GSG', ' M '],
+    {
+      B: 'create:brass_sheet',
+      G: 'minecraft:gold_ingot',
+      S: 'ars_nouveau:air_essence',
+      M: 'create:mechanical_bearing'
+    }
+  ).id('arcanum:arcane_swivel_bearing');
+
+  event.shaped(
+    Item.of('createpropulsion:tilt_adapter', 1),
+    ['BRB', 'GSG', 'PHP'],
+    {
+      B: 'create:brass_sheet',
+      R: 'minecraft:redstone',
+      G: 'minecraft:gold_ingot',
+      S: 'ars_nouveau:source_gem',
+      P: 'ars_nouveau:archwood_planks',
+      H: 'create:shaft'
+    }
+  ).id('arcanum:arcane_tilt_adapter');
+
+  // Корабельная трансмиссия (редуктор, реверс, сцепление, такелажный привод и лебёдка)
+  event.shaped(
+    Item.of('create:gearbox', 1),
+    [' C ', 'CPC', ' C '],
+    {
+      C: 'create:cogwheel',
+      P: 'ars_nouveau:archwood_planks'
+    }
+  ).id('arcanum:arcane_gearbox');
+
+  event.shapeless(
+    Item.of('create:clutch', 1),
+    ['ars_nouveau:archwood_planks', 'create:shaft', 'minecraft:redstone']
+  ).id('arcanum:arcane_clutch');
+
+  event.shapeless(
+    Item.of('create:gearshift', 1),
+    ['ars_nouveau:archwood_planks', 'create:cogwheel', 'minecraft:redstone']
+  ).id('arcanum:arcane_gearshift');
+
+  event.shaped(
+    Item.of('create:sequenced_gearshift', 1),
+    [' B ', 'CGC', ' R '],
+    {
+      B: 'create:brass_sheet',
+      C: 'create:cogwheel',
+      G: 'ars_nouveau:source_gem',
+      R: 'minecraft:comparator'
+    }
+  ).id('arcanum:arcane_sequenced_gearshift');
+
+  event.shapeless(
+    Item.of('simulated:directional_gearshift', 1),
+    ['create:gearshift', 'ars_nouveau:source_gem', 'minecraft:repeater']
+  ).id('arcanum:arcane_directional_gearshift');
+
+  event.shapeless(
+    Item.of('simulated:analog_transmission', 1),
+    ['create:gearbox', 'ars_nouveau:source_gem', 'minecraft:comparator']
+  ).id('arcanum:arcane_analog_transmission');
+
+  event.shaped(
+    Item.of('create:encased_chain_drive', 2),
+    [' P ', 'ISI', ' P '],
+    {
+      P: 'ars_nouveau:archwood_planks',
+      I: 'minecraft:iron_nugget',
+      S: 'create:shaft'
+    }
+  ).id('arcanum:arcane_chain_drive');
+
+  event.shaped(
+    Item.of('simulated:rope_winch', 1),
+    ['PPP', 'FSF', 'GGG'],
+    {
+      P: 'ars_nouveau:archwood_planks',
+      F: 'ars_nouveau:magebloom_fiber',
+      S: 'create:shaft',
+      G: 'minecraft:gold_ingot'
+    }
+  ).id('arcanum:arcane_rope_winch');
+
+  // Вращательная воздушная тяга для судов Магов (винтовой подшипник и эфирный ротор)
+  event.shaped(
+    Item.of('aeronautics:propeller_bearing', 1),
+    [' I ', 'LAM', ' H '],
+    {
+      I: 'create:iron_sheet',
+      L: 'aeronautics:levitite',
+      A: 'ars_nouveau:air_essence',
+      M: 'create:mechanical_bearing',
+      H: 'create:shaft'
+    }
+  ).id('arcanum:arcane_propeller_bearing');
+
+  event.shaped(
+    Item.of('aeronautics:gyroscopic_propeller_bearing', 1),
+    [' B ', 'GPG', ' S '],
+    {
+      B: 'create:brass_sheet',
+      G: 'minecraft:gold_ingot',
+      P: 'aeronautics:propeller_bearing',
+      S: 'ars_nouveau:source_gem_block'
+    }
+  ).id('arcanum:arcane_gyro_propeller_bearing');
+
+  event.shaped(
+    Item.of('aeronautics:andesite_propeller', 2),
+    [' I ', 'IAI', ' S '],
+    {
+      I: 'create:iron_sheet',
+      A: 'ars_nouveau:air_essence',
+      S: 'ars_nouveau:source_gem'
+    }
+  ).id('arcanum:arcane_propeller');
 });
 
 // ---------- 4. СИСТЕМА 5 ОСТРОВОВ (1 НЕЙТРАЛЬНЫЙ + 2 МАГИ + 2 ТЕХНИКИ) ----------
@@ -1230,10 +1561,13 @@ function grantStarterKit(player, faction) {
     try { player.give(Item.of('ars_nouveau:novice_spell_book', 1)); } catch (e) {}
     try { player.give(Item.of('minecraft:amethyst_shard', 4)); } catch (e) {}
     try { player.give(Item.of('aeronautics:levitite', 2)); } catch (e) {}
+    // Сбрасываем авто-ачивку Hex Casting, чтобы Маг гарантированно получил Хекс-Учебник после выбора пути
+    try { player.server.runCommandSilent('advancement revoke ' + player.username + ' only hexcasting:grant_patchi_book'); } catch (e) {}
   } else if (faction === 'tech') {
     try { player.give(Item.of('create:wrench', 1)); } catch (e) {}
     try { player.give(Item.of('create:goggles', 1)); } catch (e) {}
     try { player.give(Item.of('create:andesite_alloy', 8)); } catch (e) {}
+    try { player.give(Item.of('modern_industrialization:guidebook', 1)); } catch (e) {}
   }
 }
 
@@ -1361,12 +1695,24 @@ PlayerEvents.loggedIn(function(event) {
   } else {
     removeSelectorStars(player);
     sweepPlayerInventory(player);
+    event.server.scheduleInTicks(2, function() {
+      if (player.isAlive()) sweepPlayerInventory(player);
+    });
+    event.server.scheduleInTicks(15, function() {
+      if (player.isAlive()) sweepPlayerInventory(player);
+    });
   }
 });
 
 PlayerEvents.respawned(function(event) {
   var player = event.player;
   if (!player) return;
+  event.server.scheduleInTicks(1, function() {
+    if (player.isAlive()) sweepPlayerInventory(player);
+  });
+  event.server.scheduleInTicks(10, function() {
+    if (player.isAlive()) sweepPlayerInventory(player);
+  });
   var faction = getPlayerFaction(player);
   if (faction === 'none') {
     if (!player.stages.has('spawn_tools_cleared')) {

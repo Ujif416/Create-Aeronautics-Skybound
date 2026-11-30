@@ -3892,8 +3892,8 @@
     },
     {
       "path": "config/modern_industrialization-server.toml",
-      "size": 894,
-      "sha256": "a2f5ab9de4db22eb0520969cc265d3c53f154cd506d0a8e8c4eca6aea2c580bd"
+      "size": 896,
+      "sha256": "6fdc3c118b1986026f3c226edb7ebd36d059c4ee58d2f2f9f81a959912a40828"
     },
     {
       "path": "config/modern_industrialization-startup.toml",
@@ -4942,8 +4942,8 @@
     },
     {
       "path": "config/waystones-common.toml",
-      "size": 6646,
-      "sha256": "9a90457cf3f302321903af3c9aa0bafbe1cf9bf180f6621106c061beaf8bebba"
+      "size": 6690,
+      "sha256": "ba96ff8987d5571a734a260cd5351f945ebf2b7a92428021497832b1ac68f8cb"
     },
     {
       "path": "config/weaponmaster_ydm-common.toml",
@@ -4992,8 +4992,8 @@
     },
     {
       "path": "kubejs/server_scripts/01_factions_and_islands.js",
-      "size": 70684,
-      "sha256": "1c1453e91453ea3282f66017140a9af7f86d389d98cf13fc1394b4b6be5f4208"
+      "size": 82603,
+      "sha256": "147bb31f723470b50df277cc18a2e5c4c1dd8f07cb90d99f08bf8ea7808ad604"
     },
     {
       "path": "kubejs/startup_scripts/main.js",
@@ -5871,6 +5871,11 @@
       "sha256": "e0953f9eb0aa9871ac0a913cebdf21a7d6cd413bb705fb4597f9e0a7d1ee628e"
     },
     {
+      "path": "mods/fivecelestialpillars-1.18.4.jar",
+      "size": 15596329,
+      "sha256": "e651a4e73c214d35f5fe12799e3bfe5b5ae736fec39370ddb0f16a5e0f25a834"
+    },
+    {
       "path": "mods/FluxNetworks-1.21.1-8.0.0.jar",
       "size": 535938,
       "sha256": "29e511b2d76f85bd247aa213a92bb059ecc037fcc3fed82baffcff97b638d3a6"
@@ -6576,6 +6581,11 @@
       "sha256": "bb0f482c43156e9fbdea8e6309c707c62f301d673e5e5e5b268315d0b9272276"
     },
     {
+      "path": "mods/pneumaticcraft-repressurized-8.2.24+mc1.21.1.jar",
+      "size": 11885688,
+      "sha256": "03fa26883002b4252ec669a277b6fecf3367284e333a2165178fd236056f0b15"
+    },
+    {
       "path": "mods/polymorph-neoforge-1.1.0+1.21.1.jar",
       "size": 174972,
       "sha256": "bec8118978adeb052de9c4eaf9a595830621d82515a764f32f9c8a4dd52ab94b"
@@ -6609,6 +6619,11 @@
       "path": "mods/prickle-neoforge-1.21.1-21.1.11.jar",
       "size": 84812,
       "sha256": "ccf46c442ed3c7fe41ad056f0940560829ec4dd88360985dfacd78f4614eb167"
+    },
+    {
+      "path": "mods/protection_pixel-2.2.1-neoforge-1.21.1.jar",
+      "size": 2608196,
+      "sha256": "a496e6263a0c2cd4341f05a1a71085e467cfe85b453a6aef1c38f614b61129f4"
     },
     {
       "path": "mods/puffish_attributes-0.8.3-1.21-neoforge.jar",

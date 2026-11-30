@@ -10,8 +10,36 @@ from pathlib import Path
 
 import boto3
 from botocore.config import Config
+from botocore.exceptions import ClientError
 
 BUCKET = '16ea7843-721c-40d2-8233-7e888b857134'
+
+
+def publish_server_archives(s3, commit, server_id):
+    if not re.fullmatch(r'[a-z0-9-]+', server_id):
+        raise ValueError('Invalid server ID')
+    prefix = f'server-updates/{server_id}/'
+    paths = subprocess.check_output(['git', 'ls-tree', '-rz', '--name-only', commit, '--', prefix])
+    for raw_path in paths.split(b'\0'):
+        if not raw_path:
+            continue
+        key = raw_path.decode('utf-8')
+        if not re.fullmatch(re.escape(prefix) + r'[0-9]+(?:\.[0-9]+)+/[a-z0-9.-]+\.zip', key):
+            raise ValueError('Unexpected server archive: ' + key)
+        content = subprocess.check_output(['git', 'cat-file', 'blob', commit + ':' + key])
+        digest = hashlib.sha256(content).hexdigest()
+        try:
+            current = s3.head_object(Bucket=BUCKET, Key=key)
+        except ClientError as error:
+            if error.response['ResponseMetadata']['HTTPStatusCode'] != 404:
+                raise
+        else:
+            if current['ContentLength'] != len(content) or current['Metadata'].get('sha256') != digest:
+                raise ValueError('A different server archive already uses ' + key)
+            continue
+        s3.put_object(Bucket=BUCKET, Key=key, Body=content, ContentType='application/zip',
+                      Metadata={'sha256': digest})
+        print('Published server archive', key, digest)
 
 
 def publish():
@@ -53,6 +81,7 @@ def publish():
         index = subprocess.check_output(['git', 'cat-file', 'blob', commit + ':pack-index.json'])
         if hashlib.sha256(index).hexdigest() != pack['indexSha256']:
             raise ValueError('Invalid index for ' + server['id'])
+        publish_server_archives(s3, commit, server['id'])
         indexes[commit] = index
         for entry in json.loads(index)['files']:
             objects[entry['sha256']] = (commit, entry)

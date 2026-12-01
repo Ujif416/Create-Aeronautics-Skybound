@@ -81,7 +81,6 @@ var TECH_MODS = {
   createoreexcavation: true,
   createpropulsion: true,
   create_hypertube: true,
-  create_power_loader: true,
   create_submarine: true,
   create_abyss: true,
   create_high_seas: true,

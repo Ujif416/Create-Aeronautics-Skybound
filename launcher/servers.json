@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogRevision": "arcanum-1.1.1",
+  "catalogRevision": "arcanum-1.1.2",
   "servers": [
     {
       "id": "create-skybound",
@@ -44,14 +44,14 @@
       "minecraft": "1.21.1",
       "loader": {
         "type": "neoforge",
-        "version": "21.1.266"
+        "version": "21.1.268"
       },
       "java": 21,
-      "packRevision": "arcanum-1.1.1",
+      "packRevision": "arcanum-1.1.2",
       "pack": {
         "repository": "Ujif416/Create-Aeronautics-Skybound",
-        "commit": "279dd2b244e5967bd6e7d9dc8e317b38f0e60d2f",
-        "indexSha256": "ccedb4c30329827ecca159c3cab960ba8e86a6654f393777440862774bddaca9",
+        "commit": "2153d9dc3a3e2f8aa0724c3562084c49ff041a9c",
+        "indexSha256": "6688fe9a6f5a4bb4d34c35eb5e2f4c8b112f5d253bc54cb3e3fef75150a2e506",
         "exclude": []
       }
     }

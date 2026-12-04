@@ -38,8 +38,8 @@
       "name": "Arcanum & Machina",
       "description": "Маги против Техников — биомные парящие континенты, раздельные пути Арканы и Механики, воздушные корабли.",
       "address": {
-        "host": "195.58.152.32",
-        "port": 25603
+        "host": "nightfall.vanilla.men",
+        "port": 25565
       },
       "minecraft": "1.21.1",
       "loader": {

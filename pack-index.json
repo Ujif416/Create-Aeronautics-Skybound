@@ -3491,6 +3491,51 @@
       "sha256": "4a98161835ae188156dbc1f1015287c0c17aa91db082a083ba6a505de99923f1"
     },
     {
+      "path": "config/ftbquests/quests/chapter_groups.snbt",
+      "size": 125,
+      "sha256": "401fdd701a96bf865b330bb20f6fcb21f246737ac6a8830c6b7fafa94adc7f89"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/air.snbt",
+      "size": 16228,
+      "sha256": "e4f0a89a2f24e21d3659d1d35a019645855273cfad9a96720cfe34a310b67df6"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/ars.snbt",
+      "size": 13203,
+      "sha256": "b2f5828ae4da8294f8408d3319c2fd60b3619f03f7fd287f88e3f74c12c6e144"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/create.snbt",
+      "size": 14134,
+      "sha256": "2d9fe42e0ab43a2b44012f14bad6ad39600b96d2763f4f78a18665f4d20974af"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/diesel.snbt",
+      "size": 14038,
+      "sha256": "cdfb0fa30ac21cb015a918afe3fd09b32feaaf227598d71fadba89ab7b185913"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/ink.snbt",
+      "size": 14510,
+      "sha256": "997d00e03c76506473db7fc2f94ecdf382d88a587dbeb6f0dc1b73a11e546693"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/occult.snbt",
+      "size": 13737,
+      "sha256": "081975d513707062bf4ea826619d572e29e607e3b331cd6fb20e2406bb03127a"
+    },
+    {
+      "path": "config/ftbquests/quests/data.snbt",
+      "size": 164,
+      "sha256": "4ffe92308f93d6456caec18c56dc1d0ad2a70a27713f13e0947baf49c767f999"
+    },
+    {
+      "path": "config/ftbquests/quests/lang/ru_ru.snbt",
+      "size": 67891,
+      "sha256": "e665ab584b762dcabda89a743a9149d243523cb8ce0e87b54241004a477889cb"
+    },
+    {
       "path": "config/ftbteams-server.snbt",
       "size": 742,
       "sha256": "2ef5e2dca3a653ced3f3981a85a32832fb3716caa5fa05e233f50ab16044a2c4"
@@ -6264,6 +6309,21 @@
       "path": "mods/fruitsdelight-1.2.14+2.jar",
       "size": 1929472,
       "sha256": "d232020cd52323d90b4611b2e919ae64f5f10031bc0c428a26ea8a5de30149c7"
+    },
+    {
+      "path": "mods/ftb-library-neoforge-2101.1.40.jar",
+      "size": 1643436,
+      "sha256": "d97d8ae91b5049406f1bac5634ecbceafe7ff0f00e850047792deef4aec05d50"
+    },
+    {
+      "path": "mods/ftb-quests-neoforge-2101.1.39.jar",
+      "size": 1670999,
+      "sha256": "40f9bea7bb96e8129303b0dc1b9e47b38234f52018ff332f967be03df07a466e"
+    },
+    {
+      "path": "mods/ftb-teams-neoforge-2101.1.12.jar",
+      "size": 308430,
+      "sha256": "b3f33436070b7ae4a706280561f1d2f1d1eb1a089cb13ec9851e99646165aed2"
     },
     {
       "path": "mods/fzzy_config-0.7.7+1.21+neoforge.jar",

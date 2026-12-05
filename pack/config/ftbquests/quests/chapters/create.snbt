@@ -1,0 +1,671 @@
+{
+  "id": "4FA8847B0C331832",
+  "group": "42283659F27F9033",
+  "filename": "create",
+  "order_index": 3,
+  "icon": {
+    "id": "create:water_wheel",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "4BBEF5A36326EC9E",
+      "x": 0.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "49B147EDA18480F5",
+          "type": "item",
+          "item": {
+            "id": "create:andesite_alloy",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "485A41E54A46A7D2",
+          "type": "item",
+          "item": {
+            "id": "minecraft:andesite",
+            "count": 1
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "407E49D27EF05EFA",
+      "x": 2.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4179E63624DE0BA4",
+          "type": "item",
+          "item": {
+            "id": "create:water_wheel",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4C8966CE27F53920",
+          "type": "item",
+          "item": {
+            "id": "create:shaft",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4BBEF5A36326EC9E"
+      ]
+    },
+    {
+      "id": "4DF62F057A3EE748",
+      "x": 5.0,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "49A23B0CA5DF2F94",
+          "type": "item",
+          "item": {
+            "id": "create:cogwheel",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4241D2EE4D962C1B",
+          "type": "item",
+          "item": {
+            "id": "minecraft:redstone",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "407E49D27EF05EFA"
+      ]
+    },
+    {
+      "id": "480E637896492017",
+      "x": 5.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4C45C26048545588",
+          "type": "item",
+          "item": {
+            "id": "create:mechanical_press",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "408F31376A730C02",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_ingot",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "407E49D27EF05EFA"
+      ]
+    },
+    {
+      "id": "415F3A1C3E7DAF9B",
+      "x": 7.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "468331836BE7DBBE",
+          "type": "item",
+          "item": {
+            "id": "create:iron_sheet",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4A8BE97F05A21DBD",
+          "type": "item",
+          "item": {
+            "id": "minecraft:andesite",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "480E637896492017"
+      ]
+    },
+    {
+      "id": "4BF976BDF0B09B22",
+      "x": 7.5,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "4013C86C1065BF10",
+          "type": "item",
+          "item": {
+            "id": "create:belt_connector",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "478CDCC8D7E0047A",
+          "type": "item",
+          "item": {
+            "id": "minecraft:redstone",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4DF62F057A3EE748"
+      ]
+    },
+    {
+      "id": "466200424BC71701",
+      "x": 10.0,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "458B49A124A5A36A",
+          "type": "item",
+          "item": {
+            "id": "create:andesite_funnel",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "45E6DADDCDF34AD3",
+          "type": "item",
+          "item": {
+            "id": "minecraft:andesite",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4BF976BDF0B09B22"
+      ]
+    },
+    {
+      "id": "447B5C72EA6C6DB0",
+      "x": 10.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4F81A6F484368029",
+          "type": "item",
+          "item": {
+            "id": "create:mechanical_mixer",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4A875037FA819B4F",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "415F3A1C3E7DAF9B"
+      ]
+    },
+    {
+      "id": "478C2C544B2C735A",
+      "x": 12.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4839B4CE3BB637FE",
+          "type": "item",
+          "item": {
+            "id": "create:blaze_burner",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "41531263A338FDA1",
+          "type": "item",
+          "item": {
+            "id": "minecraft:redstone",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "447B5C72EA6C6DB0"
+      ]
+    },
+    {
+      "id": "4BA2F8229E1339D4",
+      "x": 15.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4B0176ED931B6DB2",
+          "type": "item",
+          "item": {
+            "id": "create:brass_ingot",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4558ED14EFB75402",
+          "type": "item",
+          "item": {
+            "id": "minecraft:andesite",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "478C2C544B2C735A"
+      ]
+    },
+    {
+      "id": "4F7401C055531B4D",
+      "x": 17.5,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "47CAB5FB4ECBDBA8",
+          "type": "item",
+          "item": {
+            "id": "create:deployer",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "424BDD8D6FA7E7B3",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4BA2F8229E1339D4"
+      ]
+    },
+    {
+      "id": "49A3855AB8C2D2C2",
+      "x": 20.0,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "48FEB8ABE9E36634",
+          "type": "item",
+          "item": {
+            "id": "create:precision_mechanism",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "45EA8098C4ED7D2F",
+          "type": "item",
+          "item": {
+            "id": "minecraft:redstone",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4F7401C055531B4D",
+        "466200424BC71701"
+      ]
+    },
+    {
+      "id": "4876AACA2C41BC42",
+      "x": 17.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "42CA93468C976123",
+          "type": "item",
+          "item": {
+            "id": "create:mechanical_crafter",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4110B0771E8DDC1E",
+          "type": "item",
+          "item": {
+            "id": "minecraft:andesite",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4BA2F8229E1339D4"
+      ]
+    },
+    {
+      "id": "43CD00399901E846",
+      "x": 20.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "41AEA53682067A85",
+          "type": "item",
+          "item": {
+            "id": "create:crushing_wheel",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "41C0EF17F1124D2F",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4876AACA2C41BC42"
+      ]
+    },
+    {
+      "id": "4726AF429AB298AC",
+      "x": 10.0,
+      "y": 2.6,
+      "tasks": [
+        {
+          "id": "46AABC0E51115F9A",
+          "type": "item",
+          "item": {
+            "id": "create:mechanical_pump",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "466267F5329408A0",
+          "type": "item",
+          "item": {
+            "id": "minecraft:redstone",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "415F3A1C3E7DAF9B"
+      ]
+    },
+    {
+      "id": "4953437E5EBFC2EA",
+      "x": 12.5,
+      "y": 2.6,
+      "tasks": [
+        {
+          "id": "41193662D01AF3A8",
+          "type": "item",
+          "item": {
+            "id": "create:steam_engine",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "400C75F326E13AB9",
+          "type": "item",
+          "item": {
+            "id": "minecraft:andesite",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4726AF429AB298AC"
+      ]
+    },
+    {
+      "id": "4DE279751FFD1CD8",
+      "x": 22.5,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "45CEF6F40988CC89",
+          "type": "item",
+          "item": {
+            "id": "create:rotation_speed_controller",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "43C08C523785232E",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "49A3855AB8C2D2C2"
+      ]
+    },
+    {
+      "id": "493A4A4D0E7E579D",
+      "x": 17.5,
+      "y": 5.2,
+      "tasks": [
+        {
+          "id": "4212E912E55F26CE",
+          "type": "item",
+          "item": {
+            "id": "create:railway_casing",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "493548060039219E",
+          "type": "item",
+          "item": {
+            "id": "minecraft:redstone",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4BA2F8229E1339D4"
+      ]
+    },
+    {
+      "id": "4837939416831D10",
+      "x": 20.0,
+      "y": 5.2,
+      "tasks": [
+        {
+          "id": "4AE382C6F38D4AE9",
+          "type": "item",
+          "item": {
+            "id": "create:track",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4E9F44749EA19C36",
+          "type": "item",
+          "item": {
+            "id": "minecraft:andesite",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "493A4A4D0E7E579D"
+      ]
+    },
+    {
+      "id": "4BACE5EC92B02B6C",
+      "x": 22.5,
+      "y": 5.2,
+      "tasks": [
+        {
+          "id": "47DEA9FB582F62D8",
+          "type": "advancement",
+          "advancement": "create:train",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "40335EB9DA353B58",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4837939416831D10"
+      ]
+    },
+    {
+      "id": "44132841A6BE6010",
+      "x": 25.0,
+      "y": 5.2,
+      "tasks": [
+        {
+          "id": "4FADADFBF42E04EF",
+          "type": "item",
+          "item": {
+            "id": "create:schedule",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "40A779A7690C7297",
+          "type": "item",
+          "item": {
+            "id": "minecraft:redstone",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4BACE5EC92B02B6C"
+      ]
+    },
+    {
+      "id": "43725D18B1B77BD8",
+      "x": 27.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4B4D3F1CDD542F9B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4964412D09861263",
+          "type": "item",
+          "item": {
+            "id": "minecraft:redstone",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "44132841A6BE6010",
+        "43CD00399901E846",
+        "4DE279751FFD1CD8",
+        "4953437E5EBFC2EA"
+      ],
+      "shape": "hexagon",
+      "size": 1.4,
+      "icon": {
+        "id": "create:water_wheel",
+        "count": 1
+      }
+    }
+  ]
+}

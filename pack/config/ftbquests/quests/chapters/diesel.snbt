@@ -1,0 +1,646 @@
+{
+  "id": "4F83CFF8066AF378",
+  "group": "42283659F27F9033",
+  "filename": "diesel",
+  "order_index": 5,
+  "icon": {
+    "id": "createdieselgenerators:canister",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "4CE082DFEB470143",
+      "x": 0.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "44CFC43EE93452E2",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:canister",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "410A5AF4F4BA6548",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 6
+        }
+      ]
+    },
+    {
+      "id": "4E1BF72F6D01702C",
+      "x": 2.5,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "4084CAE66F81FD4B",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:engine_piston",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4356689C4FA5AD9B",
+          "type": "item",
+          "item": {
+            "id": "create:shaft",
+            "count": 1
+          },
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "4CE082DFEB470143"
+      ]
+    },
+    {
+      "id": "4FC30B1A303EC39C",
+      "x": 5.0,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "4C4DF67A40F83A6B",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:diesel_engine",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4BBDD327C01C9DEC",
+          "type": "item",
+          "item": {
+            "id": "minecraft:copper_ingot",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4E1BF72F6D01702C"
+      ]
+    },
+    {
+      "id": "49F68052ECF2ABFD",
+      "x": 2.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "47AA03DD9B1FDE3E",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:basin_lid",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "41462E078E0F7A4B",
+          "type": "item",
+          "item": {
+            "id": "minecraft:copper_ingot",
+            "count": 1
+          },
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "4CE082DFEB470143"
+      ]
+    },
+    {
+      "id": "46BB02AA7EAD7E61",
+      "x": 5.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "48F23E9E7E55BD03",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:ethanol_bucket",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4B0015DAE02F1BF4",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "49F68052ECF2ABFD"
+      ]
+    },
+    {
+      "id": "41F58CCBC046F167",
+      "x": 2.5,
+      "y": 2.6,
+      "tasks": [
+        {
+          "id": "41DACD2E9D5C8503",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:plant_oil_bucket",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4C7A5314C5521ED3",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bone_meal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4CE082DFEB470143"
+      ]
+    },
+    {
+      "id": "4AE3A7C016849EEA",
+      "x": 7.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4E2911927240A8A8",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:biodiesel_bucket",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "45E3C32A5516D610",
+          "type": "item",
+          "item": {
+            "id": "minecraft:copper_ingot",
+            "count": 1
+          },
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "46BB02AA7EAD7E61",
+        "41F58CCBC046F167"
+      ]
+    },
+    {
+      "id": "4C83A4887B0666D2",
+      "x": 7.5,
+      "y": 2.6,
+      "tasks": [
+        {
+          "id": "44DDF4B0B0481310",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:bulk_fermenter",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4AD0EA7D8CC2D6EA",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "46BB02AA7EAD7E61"
+      ]
+    },
+    {
+      "id": "4830A365157EB330",
+      "x": 2.5,
+      "y": 5.2,
+      "tasks": [
+        {
+          "id": "4EE343D75581DFA3",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:oil_scanner",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4671F373F78507AA",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bone_meal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4CE082DFEB470143"
+      ]
+    },
+    {
+      "id": "43E7358E333B1D52",
+      "x": 5.0,
+      "y": 5.2,
+      "tasks": [
+        {
+          "id": "4536E11A727FF797",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:pumpjack_hole",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "44E928A0F749EB76",
+          "type": "item",
+          "item": {
+            "id": "minecraft:copper_ingot",
+            "count": 1
+          },
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "4830A365157EB330"
+      ]
+    },
+    {
+      "id": "4CC7E839B38AA1E6",
+      "x": 7.5,
+      "y": 5.2,
+      "tasks": [
+        {
+          "id": "4EAB0503DA954805",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:pumpjack_head",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4574A9E48178BE10",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "43E7358E333B1D52"
+      ]
+    },
+    {
+      "id": "4043A945F9E6BD60",
+      "x": 10.0,
+      "y": 5.2,
+      "tasks": [
+        {
+          "id": "481E01D5EC493B4F",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:pumpjack_crank",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "420F0F875550E303",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bone_meal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4CC7E839B38AA1E6"
+      ]
+    },
+    {
+      "id": "41F8D642779243D5",
+      "x": 12.5,
+      "y": 5.2,
+      "tasks": [
+        {
+          "id": "414511CAD6DE86B6",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:crude_oil_bucket",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "43FBEA3C2AE73474",
+          "type": "item",
+          "item": {
+            "id": "minecraft:copper_ingot",
+            "count": 1
+          },
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "4043A945F9E6BD60"
+      ]
+    },
+    {
+      "id": "4B76544F38939F35",
+      "x": 15.0,
+      "y": 5.2,
+      "tasks": [
+        {
+          "id": "460DB5DF86947C91",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:distillation_controller",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "44DC3322C3B427A5",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "41F8D642779243D5"
+      ]
+    },
+    {
+      "id": "4F27E708A47BDB11",
+      "x": 17.5,
+      "y": 5.2,
+      "tasks": [
+        {
+          "id": "417D353ED1DFD68D",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:diesel_bucket",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4231F2C04DBA24C0",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bone_meal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4B76544F38939F35"
+      ]
+    },
+    {
+      "id": "4F1E15577769FBCA",
+      "x": 17.5,
+      "y": 7.800000000000001,
+      "tasks": [
+        {
+          "id": "4DF828509E5DF974",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:gasoline_bucket",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4E043B292D004CA9",
+          "type": "item",
+          "item": {
+            "id": "minecraft:copper_ingot",
+            "count": 1
+          },
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "4B76544F38939F35"
+      ]
+    },
+    {
+      "id": "4F36C64CD9A409BE",
+      "x": 10.0,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "42CA8E9E8B6BA237",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:large_diesel_engine",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "499CD861DF393C42",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4FC30B1A303EC39C",
+        "4AE3A7C016849EEA"
+      ]
+    },
+    {
+      "id": "4BCA0E4B89A91F08",
+      "x": 12.5,
+      "y": -5.2,
+      "tasks": [
+        {
+          "id": "476F7B9DBEE2C2D8",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:engine_silencer",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "44723FB5C2EE8154",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bone_meal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4F36C64CD9A409BE"
+      ]
+    },
+    {
+      "id": "47F57DFD83691D70",
+      "x": 12.5,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "438502751722007B",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:engine_turbocharger",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4319837DBAAC3F1B",
+          "type": "item",
+          "item": {
+            "id": "minecraft:copper_ingot",
+            "count": 1
+          },
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "4F36C64CD9A409BE"
+      ]
+    },
+    {
+      "id": "4381BC5FBC8287E1",
+      "x": 20.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "48AE67FF132298E4",
+          "type": "item",
+          "item": {
+            "id": "createdieselgenerators:huge_diesel_engine",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "48DBBEE2A9F2F7AE",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4F36C64CD9A409BE",
+        "4F27E708A47BDB11"
+      ]
+    },
+    {
+      "id": "43F662B47E9EF6AA",
+      "x": 22.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4F46B33FC3B6CC5B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4D176D5BB7F9CE1C",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bone_meal",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "4381BC5FBC8287E1",
+        "4F1E15577769FBCA",
+        "4C83A4887B0666D2",
+        "47F57DFD83691D70"
+      ],
+      "shape": "hexagon",
+      "size": 1.4,
+      "icon": {
+        "id": "createdieselgenerators:canister",
+        "count": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,672 @@
+{
+  "id": "4B728B7E775F708F",
+  "group": "42FF8AD4DA2D7AFA",
+  "filename": "ink",
+  "order_index": 2,
+  "icon": {
+    "id": "irons_spellbooks:alchemist_cauldron",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "41812085331FC4C4",
+      "x": 0.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4623BB51871B5952",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:common_ink",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "44791E184B454B82",
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 2
+        }
+      ]
+    },
+    {
+      "id": "49F0EBF3E6302990",
+      "x": 2.5,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "4AFF3CE574B212A7",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:inscription_table",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "45F68B4E6127BF27",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass_bottle",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "41812085331FC4C4"
+      ]
+    },
+    {
+      "id": "44F0A2A36E779A70",
+      "x": 5.0,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "4D47B534B9BF4BFF",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:copper_spell_book",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "46B5C300DC5D4BF0",
+          "type": "item",
+          "item": {
+            "id": "minecraft:lapis_lazuli",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "49F0EBF3E6302990"
+      ]
+    },
+    {
+      "id": "4864DF0E098651FA",
+      "x": 2.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4426315297B47DAB",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:alchemist_cauldron",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4C3DE1FC9BEB9411",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass_bottle",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "41812085331FC4C4"
+      ]
+    },
+    {
+      "id": "4C0F25506CAA44B6",
+      "x": 5.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "48A8A8B9C119C3A5",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:uncommon_ink",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4BAF65A702A14C05",
+          "type": "item",
+          "item": {
+            "id": "minecraft:copper_ingot",
+            "count": 1
+          },
+          "count": 1
+        }
+      ],
+      "dependencies": [
+        "4864DF0E098651FA"
+      ]
+    },
+    {
+      "id": "4EC6322FCCCD81A7",
+      "x": 7.5,
+      "y": 2.6,
+      "tasks": [
+        {
+          "id": "4C5530D2AA5A03F1",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:scroll_forge",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "463F7322BBE6A168",
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "4C0F25506CAA44B6"
+      ]
+    },
+    {
+      "id": "4F9B64095E8C3037",
+      "x": 7.5,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "4C43455BA86BBFE2",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:iron_spell_book",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "44099AF8F589BAB6",
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "44F0A2A36E779A70"
+      ]
+    },
+    {
+      "id": "4BB9B2CC885188D1",
+      "x": 7.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4E1A86D5D5748E36",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:rare_ink",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4F8FBB3CD1EA8E97",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass_bottle",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4C0F25506CAA44B6"
+      ]
+    },
+    {
+      "id": "4C0C34FA2917951B",
+      "x": 10.0,
+      "y": 2.6,
+      "tasks": [
+        {
+          "id": "41F7F53DE8A4352F",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:arcane_anvil",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4B7823BA7AF57D09",
+          "type": "item",
+          "item": {
+            "id": "minecraft:lapis_lazuli",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4EC6322FCCCD81A7"
+      ]
+    },
+    {
+      "id": "449A44C88C977DAC",
+      "x": 12.5,
+      "y": 5.2,
+      "tasks": [
+        {
+          "id": "4D3BA29323E882E2",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:blank_rune",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4907A59193CB3C3A",
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4C0C34FA2917951B"
+      ]
+    },
+    {
+      "id": "4FF235F85B92C5D5",
+      "x": 15.0,
+      "y": 5.2,
+      "tasks": [
+        {
+          "id": "4161F5B330751651",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:fire_rune",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "48F3B02E3AB10890",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass_bottle",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "449A44C88C977DAC"
+      ]
+    },
+    {
+      "id": "4FC2795E678E7258",
+      "x": 10.0,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "449E0B5AEFA6102A",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:gold_spell_book",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "46FEBF82AE8A2BA5",
+          "type": "item",
+          "item": {
+            "id": "minecraft:lapis_lazuli",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4F9B64095E8C3037"
+      ]
+    },
+    {
+      "id": "4B99FE87557BD036",
+      "x": 10.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "457DCBD6B6BC4721",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:epic_ink",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4C3DFFF62C8E06F0",
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4BB9B2CC885188D1"
+      ]
+    },
+    {
+      "id": "4D3285AF5D970FE2",
+      "x": 10.0,
+      "y": 7.800000000000001,
+      "tasks": [
+        {
+          "id": "4DBF27B590F82C34",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:wayward_compass",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4F951BBE82685005",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass_bottle",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4EC6322FCCCD81A7"
+      ]
+    },
+    {
+      "id": "4973B76EC61EBEA4",
+      "x": 12.5,
+      "y": 2.6,
+      "tasks": [
+        {
+          "id": "4206BB4B890A5EB1",
+          "type": "advancement",
+          "advancement": "irons_spellbooks:irons_spellbooks/enter_catacombs",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "43FAE93AEECE1C26",
+          "type": "item",
+          "item": {
+            "id": "minecraft:lapis_lazuli",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4D3285AF5D970FE2"
+      ]
+    },
+    {
+      "id": "4CB180CD481EC656",
+      "x": 12.5,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "4C9D51D3E26CC3A4",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:diamond_spell_book",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "42A9CDBAAB63A006",
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4FC2795E678E7258"
+      ]
+    },
+    {
+      "id": "4A21EBDD0538A793",
+      "x": 12.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "453A7DD122039CFF",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:legendary_ink",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4E77B7A067646D22",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass_bottle",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4B99FE87557BD036"
+      ]
+    },
+    {
+      "id": "4EEE08806F14362F",
+      "x": 17.5,
+      "y": 5.2,
+      "tasks": [
+        {
+          "id": "42D20BA6E46AB5DC",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:fire_upgrade_orb",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "44AADCDD42963ABF",
+          "type": "item",
+          "item": {
+            "id": "minecraft:lapis_lazuli",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4FF235F85B92C5D5"
+      ]
+    },
+    {
+      "id": "4354C142FAB42B0D",
+      "x": 15.0,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "46DB289E8BD97FAA",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:netherite_spell_book",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4FC613DEC46A4A42",
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4CB180CD481EC656",
+        "4973B76EC61EBEA4"
+      ]
+    },
+    {
+      "id": "4FC662B86757416C",
+      "x": 15.0,
+      "y": 7.800000000000001,
+      "tasks": [
+        {
+          "id": "4D0AB9F9462EE506",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:bone_key",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "413103300940D990",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass_bottle",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4973B76EC61EBEA4"
+      ]
+    },
+    {
+      "id": "4600A5A433F62E12",
+      "x": 17.5,
+      "y": 7.800000000000001,
+      "tasks": [
+        {
+          "id": "40B3196EAFA579EB",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:necronomicon_spell_book",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4D779A56810D7F60",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass_bottle",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4FC662B86757416C",
+        "4A21EBDD0538A793"
+      ]
+    },
+    {
+      "id": "4AD0F9DB1ED34286",
+      "x": 20.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4EB70950372D4540",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "467AE26779633C46",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass_bottle",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "4354C142FAB42B0D",
+        "4FC662B86757416C",
+        "4A21EBDD0538A793",
+        "4EEE08806F14362F"
+      ],
+      "shape": "hexagon",
+      "size": 1.4,
+      "icon": {
+        "id": "irons_spellbooks:alchemist_cauldron",
+        "count": 1
+      }
+    }
+  ]
+}

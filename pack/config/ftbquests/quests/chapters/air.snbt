@@ -1,0 +1,759 @@
+{
+  "id": "49FE430E5274621B",
+  "group": "42283659F27F9033",
+  "filename": "air",
+  "order_index": 4,
+  "icon": {
+    "id": "pneumaticcraft:ingot_iron_compressed",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "4EBBB7A75DF7D45E",
+      "x": 0.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "483165AFB32BDACB",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:ingot_iron_compressed",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4FD031962717D0E6",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 6
+        }
+      ]
+    },
+    {
+      "id": "47421DADB3D0F03E",
+      "x": 2.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "46B5F963334934C3",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:air_compressor",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4439FFE7A96FC753",
+          "type": "item",
+          "item": {
+            "id": "minecraft:coal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4EBBB7A75DF7D45E"
+      ]
+    },
+    {
+      "id": "488FAC55077DADCC",
+      "x": 5.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4433F3A469857762",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:pressure_tube",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4857E76C8E3E0662",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass",
+            "count": 1
+          },
+          "count": 3
+        }
+      ],
+      "dependencies": [
+        "47421DADB3D0F03E"
+      ]
+    },
+    {
+      "id": "4B52800736B762D8",
+      "x": 7.5,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "4F2D821BFC187742",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:charging_station",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4051E6B2196E7979",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "488FAC55077DADCC"
+      ]
+    },
+    {
+      "id": "44F78FDF54B7FD32",
+      "x": 10.0,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "43184DD0821FB09C",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:pneumatic_wrench",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "40A9C264B138901D",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4B52800736B762D8"
+      ]
+    },
+    {
+      "id": "4F8486C2A20EA247",
+      "x": 7.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "479EFA17B38B5448",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:pressure_chamber_wall",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "458C78036314BA90",
+          "type": "item",
+          "item": {
+            "id": "minecraft:coal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "488FAC55077DADCC"
+      ]
+    },
+    {
+      "id": "459E3C522422941F",
+      "x": 10.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4C172287083F6A4B",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:pressure_chamber_valve",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "45176CE8E7C43E48",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4F8486C2A20EA247"
+      ]
+    },
+    {
+      "id": "453BC3E1EBAAD6D3",
+      "x": 12.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "45FC0F341180109B",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:pressure_chamber_interface",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "46183BFB2FE5B8C3",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "459E3C522422941F"
+      ]
+    },
+    {
+      "id": "4ABCF7366E376554",
+      "x": 7.5,
+      "y": 2.6,
+      "tasks": [
+        {
+          "id": "494E3FDBB10B3A6E",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:oil_bucket",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4E031E885C59C4AB",
+          "type": "item",
+          "item": {
+            "id": "minecraft:coal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "488FAC55077DADCC"
+      ]
+    },
+    {
+      "id": "4A3BA78BB6174667",
+      "x": 10.0,
+      "y": 2.6,
+      "tasks": [
+        {
+          "id": "422E1835E93051B4",
+          "type": "advancement",
+          "advancement": "pneumaticcraft:refinery",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "48AF6E7B91E2F46C",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4ABCF7366E376554"
+      ]
+    },
+    {
+      "id": "43805B6BF242A167",
+      "x": 12.5,
+      "y": 2.6,
+      "tasks": [
+        {
+          "id": "4812F6D494ACEA7A",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:lpg_bucket",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4B1EDA9C0D587ED4",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4A3BA78BB6174667"
+      ]
+    },
+    {
+      "id": "4ADCC802C37DBBBF",
+      "x": 15.0,
+      "y": 2.6,
+      "tasks": [
+        {
+          "id": "4046EFEC003083F3",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:plastic",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "40C5C322EE225846",
+          "type": "item",
+          "item": {
+            "id": "minecraft:coal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "43805B6BF242A167"
+      ]
+    },
+    {
+      "id": "4A9997280DB3BBBF",
+      "x": 17.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "476732ABDBF82EE2",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:empty_pcb",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4D1DD83331F92ABE",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4ADCC802C37DBBBF",
+        "453BC3E1EBAAD6D3"
+      ]
+    },
+    {
+      "id": "44B367225698DB96",
+      "x": 17.5,
+      "y": 5.2,
+      "tasks": [
+        {
+          "id": "438B328342915D73",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:amadron_tablet",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "48996EA861B56226",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4ADCC802C37DBBBF"
+      ]
+    },
+    {
+      "id": "4AF32A4539373334",
+      "x": 20.0,
+      "y": 5.2,
+      "tasks": [
+        {
+          "id": "49C6D24C714C3693",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:pcb_blueprint",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "44F8553B40E86A46",
+          "type": "item",
+          "item": {
+            "id": "minecraft:coal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "44B367225698DB96"
+      ]
+    },
+    {
+      "id": "4EA59E0FD5B9BE7C",
+      "x": 22.5,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "4631D8C1B881349A",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:uv_light_box",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4D4F90375E866714",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4A9997280DB3BBBF",
+        "4AF32A4539373334"
+      ]
+    },
+    {
+      "id": "4DD15401FB1B7F78",
+      "x": 20.0,
+      "y": 2.6,
+      "tasks": [
+        {
+          "id": "470F49EE7D5E9616",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:etching_acid_bucket",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4D96CED31615ADA8",
+          "type": "item",
+          "item": {
+            "id": "minecraft:coal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4A9997280DB3BBBF"
+      ]
+    },
+    {
+      "id": "45D6A0FA211ABF09",
+      "x": 25.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4A5A8C09906C537F",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:unassembled_pcb",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "42C9FEC0DFD143CF",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4EA59E0FD5B9BE7C",
+        "4DD15401FB1B7F78"
+      ]
+    },
+    {
+      "id": "45D11DA2DC31EE57",
+      "x": 27.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4050AED112AACAE8",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:printed_circuit_board",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4CA76CF34A3797EE",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "45D6A0FA211ABF09"
+      ]
+    },
+    {
+      "id": "4F47ECB4757B7392",
+      "x": 30.0,
+      "y": 2.6,
+      "tasks": [
+        {
+          "id": "427A8326D9E0BD74",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:assembly_controller",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "475D63D3DB11DDCE",
+          "type": "item",
+          "item": {
+            "id": "minecraft:coal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "45D11DA2DC31EE57"
+      ]
+    },
+    {
+      "id": "44289351E816BA06",
+      "x": 32.5,
+      "y": 2.6,
+      "tasks": [
+        {
+          "id": "4288D07CC77D9794",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:assembly_laser",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "427E8FA994C2D8B8",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4F47ECB4757B7392"
+      ]
+    },
+    {
+      "id": "4FE90F02A4052B3A",
+      "x": 30.0,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "4FDCBDC74D48BA7F",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:programmer",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4AAA52EEC356E5EF",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "45D11DA2DC31EE57"
+      ]
+    },
+    {
+      "id": "48AF9DFD63718A84",
+      "x": 32.5,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "4645517390249045",
+          "type": "item",
+          "item": {
+            "id": "pneumaticcraft:drone",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4ABA7B8C570D6E95",
+          "type": "item",
+          "item": {
+            "id": "minecraft:coal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4FE90F02A4052B3A"
+      ]
+    },
+    {
+      "id": "499989C7792E496C",
+      "x": 35.0,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "452B6D344E7C4055",
+          "type": "advancement",
+          "advancement": "pneumaticcraft:program_drone",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "45FE68B8D867BAAB",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_nugget",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "48AF9DFD63718A84"
+      ]
+    },
+    {
+      "id": "4A246D2167461A37",
+      "x": 37.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "40BE6B20CBC6FB0A",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "437B10AD86E2A867",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "499989C7792E496C",
+        "44289351E816BA06",
+        "44F78FDF54B7FD32"
+      ],
+      "shape": "hexagon",
+      "size": 1.4,
+      "icon": {
+        "id": "pneumaticcraft:ingot_iron_compressed",
+        "count": 1
+      }
+    }
+  ]
+}

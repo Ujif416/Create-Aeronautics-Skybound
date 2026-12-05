@@ -1,0 +1,642 @@
+{
+  "id": "42F34A4663BB7802",
+  "group": "42FF8AD4DA2D7AFA",
+  "filename": "occult",
+  "order_index": 1,
+  "icon": {
+    "id": "occultism:dictionary_of_spirits",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "43EC67B77CAE8D3F",
+      "x": 0.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4E44EBEA67C9E057",
+          "type": "item",
+          "item": {
+            "id": "occultism:dictionary_of_spirits",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4C5C74C0C22224C5",
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 3
+        }
+      ]
+    },
+    {
+      "id": "44E078912FCA791B",
+      "x": 2.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "497FF58046318024",
+          "type": "item",
+          "item": {
+            "id": "occultism:chalk_white",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "497D8A9D4404D046",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bone_meal",
+            "count": 1
+          },
+          "count": 3
+        }
+      ],
+      "dependencies": [
+        "43EC67B77CAE8D3F"
+      ]
+    },
+    {
+      "id": "450ECBFC0D99B185",
+      "x": 5.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "41BF65088D072D81",
+          "type": "item",
+          "item": {
+            "id": "occultism:spirit_attuned_gem",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "43ABC5A7F013B49C",
+          "type": "item",
+          "item": {
+            "id": "minecraft:candle",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "44E078912FCA791B"
+      ]
+    },
+    {
+      "id": "49D2C85F5AB6B083",
+      "x": 5.0,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "4B005BFFF20B7CB5",
+          "type": "item",
+          "item": {
+            "id": "occultism:sacrificial_bowl",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4164E1CEE9E0A32E",
+          "type": "item",
+          "item": {
+            "id": "minecraft:candle",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "44E078912FCA791B"
+      ]
+    },
+    {
+      "id": "4AAE7B65608D5D0E",
+      "x": 7.5,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "4C447202588B6142",
+          "type": "item",
+          "item": {
+            "id": "occultism:golden_sacrificial_bowl",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "41A2C5C50664D4CE",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bone_meal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "49D2C85F5AB6B083"
+      ]
+    },
+    {
+      "id": "478ECB56BF84F43D",
+      "x": 10.0,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "4EEC6FA593FD88C5",
+          "type": "item",
+          "item": {
+            "id": "occultism:book_of_binding_foliot",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "48893C02A679E9CD",
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4AAE7B65608D5D0E"
+      ]
+    },
+    {
+      "id": "42367134457257F5",
+      "x": 12.5,
+      "y": -2.6,
+      "tasks": [
+        {
+          "id": "4F7BDB548CFB440F",
+          "type": "advancement",
+          "advancement": "occultism:occultism/summon_foliot_crusher",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "432970F1B9B14079",
+          "type": "item",
+          "item": {
+            "id": "minecraft:candle",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "478ECB56BF84F43D"
+      ]
+    },
+    {
+      "id": "45B1CAE23D42305A",
+      "x": 7.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4FE543471650854C",
+          "type": "item",
+          "item": {
+            "id": "occultism:dimensional_matrix",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4A22843D36004F8D",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bone_meal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "450ECBFC0D99B185"
+      ]
+    },
+    {
+      "id": "47967471113DAA48",
+      "x": 10.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4F790F3B3E291A17",
+          "type": "item",
+          "item": {
+            "id": "occultism:storage_controller_base",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4DA91B8B70E39990",
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "45B1CAE23D42305A"
+      ]
+    },
+    {
+      "id": "4FD891BC644F7B4C",
+      "x": 12.5,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4108A2508B4BD301",
+          "type": "item",
+          "item": {
+            "id": "occultism:storage_controller",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4DADB5D67C3CF26C",
+          "type": "item",
+          "item": {
+            "id": "minecraft:candle",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "47967471113DAA48"
+      ]
+    },
+    {
+      "id": "4EA6B82225AB569E",
+      "x": 15.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "494878F6347C2D25",
+          "type": "item",
+          "item": {
+            "id": "occultism:storage_stabilizer_tier1",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "44FE8C688A6AB905",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bone_meal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4FD891BC644F7B4C"
+      ]
+    },
+    {
+      "id": "4898E6BFB8E78106",
+      "x": 17.5,
+      "y": 2.6,
+      "tasks": [
+        {
+          "id": "44D0D64DB61E55C6",
+          "type": "item",
+          "item": {
+            "id": "occultism:storage_remote",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "42B81678CDE86E4F",
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4EA6B82225AB569E"
+      ]
+    },
+    {
+      "id": "47334E8AB7582A38",
+      "x": 12.5,
+      "y": -5.2,
+      "tasks": [
+        {
+          "id": "45903014F0BF2A8C",
+          "type": "item",
+          "item": {
+            "id": "occultism:book_of_binding_djinni",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4C1B7C5853821DAB",
+          "type": "item",
+          "item": {
+            "id": "minecraft:candle",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "478ECB56BF84F43D"
+      ]
+    },
+    {
+      "id": "4BE2B3B6BC97D69E",
+      "x": 12.5,
+      "y": 4.680000000000001,
+      "tasks": [
+        {
+          "id": "4B32F0E5698D2E9D",
+          "type": "item",
+          "item": {
+            "id": "occultism:miner_foliot_unspecialized",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "476FD61B444672DB",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bone_meal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "478ECB56BF84F43D"
+      ]
+    },
+    {
+      "id": "403F0D635D2919A8",
+      "x": 15.0,
+      "y": 2.6,
+      "tasks": [
+        {
+          "id": "4F75CFCC52E50462",
+          "type": "item",
+          "item": {
+            "id": "occultism:dimensional_mineshaft",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4ECA081C8F5E4EF6",
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4BE2B3B6BC97D69E"
+      ]
+    },
+    {
+      "id": "4118CBDB20BFFF84",
+      "x": 17.5,
+      "y": 5.2,
+      "tasks": [
+        {
+          "id": "435B99E5EB30BB9A",
+          "type": "item",
+          "item": {
+            "id": "occultism:miner_djinni_ores",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "40532C6E7C67AB15",
+          "type": "item",
+          "item": {
+            "id": "minecraft:candle",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "47334E8AB7582A38",
+        "403F0D635D2919A8"
+      ]
+    },
+    {
+      "id": "4894F07DE7AB1656",
+      "x": 15.0,
+      "y": -5.2,
+      "tasks": [
+        {
+          "id": "403C7555BAEA2F8F",
+          "type": "item",
+          "item": {
+            "id": "occultism:book_of_binding_afrit",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4D89D6B5BA1C9878",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bone_meal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "47334E8AB7582A38"
+      ]
+    },
+    {
+      "id": "4486159085EB5CC8",
+      "x": 20.0,
+      "y": 2.6,
+      "tasks": [
+        {
+          "id": "435F42C9EE30C252",
+          "type": "item",
+          "item": {
+            "id": "occultism:miner_afrit_deeps",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4B3BC931411BDB5B",
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4894F07DE7AB1656",
+        "4118CBDB20BFFF84"
+      ]
+    },
+    {
+      "id": "4A58466368A64C4C",
+      "x": 17.5,
+      "y": -5.2,
+      "tasks": [
+        {
+          "id": "4F48F70807B75F26",
+          "type": "item",
+          "item": {
+            "id": "occultism:book_of_binding_marid",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4D8F33BA1556C1B8",
+          "type": "item",
+          "item": {
+            "id": "minecraft:candle",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4894F07DE7AB1656"
+      ]
+    },
+    {
+      "id": "4A584CE69CCFF609",
+      "x": 22.5,
+      "y": 2.6,
+      "tasks": [
+        {
+          "id": "4229AC90BE524B91",
+          "type": "item",
+          "item": {
+            "id": "occultism:miner_marid_master",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "4C90A093F2D68569",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bone_meal",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "4A58466368A64C4C",
+        "4486159085EB5CC8"
+      ]
+    },
+    {
+      "id": "438F451F554DBB45",
+      "x": 25.0,
+      "y": 0.0,
+      "tasks": [
+        {
+          "id": "4BCD1D228E7FA8A5",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "43F6BD511F4CFD7A",
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "4A584CE69CCFF609",
+        "4898E6BFB8E78106",
+        "42367134457257F5"
+      ],
+      "shape": "hexagon",
+      "size": 1.4,
+      "icon": {
+        "id": "occultism:dictionary_of_spirits",
+        "count": 1
+      }
+    }
+  ]
+}

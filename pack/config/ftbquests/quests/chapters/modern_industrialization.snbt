@@ -1,0 +1,736 @@
+{
+  "id": "70036FD3EFE119A2",
+  "group": "42283659F27F9033",
+  "filename": "modern_industrialization",
+  "order_index": 2,
+  "icon": {
+    "id": "modern_industrialization:bronze_boiler",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "698FD0AAA2B01ECD",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "modern_industrialization:bronze_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6839A6F2D38D7CFE",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:bronze_ingot",
+            "count": 1
+          },
+          "consume_items": false,
+          "count": 8
+        }
+      ],
+      "rewards": [
+        {
+          "id": "61787EEAF85198D2",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:tin_ingot",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "57E9D072D9BD5640"
+      ]
+    },
+    {
+      "id": "79E190FE8322EB40",
+      "x": 2.5,
+      "y": 0.0,
+      "icon": {
+        "id": "modern_industrialization:forge_hammer",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "68CC4DB341AFBABA",
+          "type": "advancement",
+          "advancement": "modern_industrialization:forge_hammer",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "65B7CCDE47FBF4AD",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:wrench",
+            "count": 1
+          }
+        }
+      ],
+      "dependencies": [
+        "698FD0AAA2B01ECD"
+      ]
+    },
+    {
+      "id": "65BA2E37A6EA0E95",
+      "x": 5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "modern_industrialization:bronze_machine_casing",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "692D29F020639640",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:bronze_machine_casing",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "70A43EE3B9325982",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:bronze_plate",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "79E190FE8322EB40"
+      ]
+    },
+    {
+      "id": "584D944C0124B76C",
+      "x": 7.5,
+      "y": 0.0,
+      "icon": {
+        "id": "modern_industrialization:bronze_boiler",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "569AEEADB71FA721",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:bronze_boiler",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7629F569CF881BCF",
+          "type": "item",
+          "item": {
+            "id": "minecraft:coal",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "65BA2E37A6EA0E95"
+      ]
+    },
+    {
+      "id": "641C3301A9605525",
+      "x": 10.0,
+      "y": 0.0,
+      "icon": {
+        "id": "modern_industrialization:fluid_pipe",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "66F925268A26DE88",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:fluid_pipe",
+            "count": 1
+          },
+          "consume_items": false,
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "id": "521145C1EB717E0C",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:fluid_pipe",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "584D944C0124B76C"
+      ]
+    },
+    {
+      "id": "7199119C1B22AA2E",
+      "x": 12.5,
+      "y": -1.5,
+      "icon": {
+        "id": "modern_industrialization:bronze_macerator",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5725192A2E28DDD2",
+          "type": "advancement",
+          "advancement": "modern_industrialization:bronze_macerator",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6DFE077A28BCE10F",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:bronze_ingot",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "641C3301A9605525"
+      ]
+    },
+    {
+      "id": "5471F167A23F6BD3",
+      "x": 12.5,
+      "y": 1.5,
+      "icon": {
+        "id": "modern_industrialization:bronze_compressor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E8CAB3DFC10582B",
+          "type": "advancement",
+          "advancement": "modern_industrialization:bronze_compressor",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "549417C9941E72C7",
+          "type": "item",
+          "item": {
+            "id": "minecraft:iron_ingot",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "641C3301A9605525"
+      ]
+    },
+    {
+      "id": "79F45BAC242E521E",
+      "x": 15.0,
+      "y": 0.0,
+      "icon": {
+        "id": "modern_industrialization:item_pipe",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7124E18537C1620B",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:item_pipe",
+            "count": 1
+          },
+          "consume_items": false,
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "id": "756B465D204C9A78",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:item_pipe",
+            "count": 1
+          },
+          "count": 6
+        }
+      ],
+      "dependencies": [
+        "7199119C1B22AA2E",
+        "5471F167A23F6BD3"
+      ]
+    },
+    {
+      "id": "59E8642ECB4FCA3A",
+      "x": 15.0,
+      "y": 2.0,
+      "icon": {
+        "id": "modern_industrialization:coke_oven",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7C2C00EA7FAE8178",
+          "type": "advancement",
+          "advancement": "modern_industrialization:coke_oven",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "73F115EE2AFFF652",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:fire_clay_bricks",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "7199119C1B22AA2E",
+        "5471F167A23F6BD3"
+      ]
+    },
+    {
+      "id": "62E924DA5ED09ABE",
+      "x": 17.5,
+      "y": 2.0,
+      "icon": {
+        "id": "modern_industrialization:steam_blast_furnace",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "62CE1B650C21F877",
+          "type": "advancement",
+          "advancement": "modern_industrialization:steam_blast_furnace",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6A58B241C9BCA618",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:steel_ingot",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "59E8642ECB4FCA3A"
+      ]
+    },
+    {
+      "id": "5CC2C6178324C743",
+      "x": 20.0,
+      "y": 0.0,
+      "icon": {
+        "id": "modern_industrialization:large_steam_boiler",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "71FDBF20152D2FF4",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6DF11E481A8A723F",
+          "type": "xp",
+          "xp": 70
+        }
+      ],
+      "dependencies": [
+        "79F45BAC242E521E",
+        "62E924DA5ED09ABE"
+      ]
+    },
+    {
+      "id": "6F1939E61C2C81C5",
+      "x": 20.0,
+      "y": 2.0,
+      "icon": {
+        "id": "modern_industrialization:analog_circuit",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5A44CF3E0959BAA2",
+          "type": "advancement",
+          "advancement": "modern_industrialization:analog_circuit",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6FC48DFE273CF0A2",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:copper_wire",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "59E8642ECB4FCA3A"
+      ]
+    },
+    {
+      "id": "727DB9F9B893D29C",
+      "x": 22.5,
+      "y": 2.0,
+      "icon": {
+        "id": "modern_industrialization:lv_steam_turbine",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "677FC106315F4AFF",
+          "type": "advancement",
+          "advancement": "modern_industrialization:lv_steam_turbine",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "677F54DB76756664",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:tin_cable",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "6F1939E61C2C81C5"
+      ]
+    },
+    {
+      "id": "7128A7D60B563035",
+      "x": 25.0,
+      "y": 2.0,
+      "icon": {
+        "id": "modern_industrialization:electric_macerator",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "684BF9564618693A",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:electric_macerator",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "766FED1E4C7FC301",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:steel_ingot",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "727DB9F9B893D29C"
+      ]
+    },
+    {
+      "id": "63833B9087A3F48F",
+      "x": 27.5,
+      "y": 2.0,
+      "icon": {
+        "id": "modern_industrialization:assembler",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5F28874D068AA845",
+          "type": "advancement",
+          "advancement": "modern_industrialization:assembler",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "768A73E12E9614C6",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:item_pipe",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "7128A7D60B563035"
+      ]
+    },
+    {
+      "id": "637CBC46332BB070",
+      "x": 27.5,
+      "y": 0.0,
+      "icon": {
+        "id": "modern_industrialization:basic_upgrade",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5B6AAAB8EE27E294",
+          "type": "advancement",
+          "advancement": "modern_industrialization:basic_upgrade",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "68B0CF6ED94A94DB",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:basic_upgrade",
+            "count": 1
+          }
+        }
+      ],
+      "dependencies": [
+        "7128A7D60B563035"
+      ]
+    },
+    {
+      "id": "62D4EEF6B6233DFB",
+      "x": 25.0,
+      "y": 4.0,
+      "icon": {
+        "id": "modern_industrialization:electric_mixer",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E54AAF796EDE063",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:electric_mixer",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5F0CD4985FCCEF02",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:fluid_pipe",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "62E924DA5ED09ABE",
+        "7128A7D60B563035"
+      ]
+    },
+    {
+      "id": "5422C9C4D66034D8",
+      "x": 27.5,
+      "y": 4.0,
+      "icon": {
+        "id": "modern_industrialization:chemical_reactor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6E4F4C009B3BEE27",
+          "type": "advancement",
+          "advancement": "modern_industrialization:chemical_reactor",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6B00C5C957BABB36",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:electronic_circuit",
+            "count": 1
+          }
+        }
+      ],
+      "dependencies": [
+        "62D4EEF6B6233DFB"
+      ]
+    },
+    {
+      "id": "619B991CB33F4C27",
+      "x": 30.0,
+      "y": 3.0,
+      "icon": {
+        "id": "modern_industrialization:mv_steam_turbine",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6DD370B89D6220E3",
+          "type": "advancement",
+          "advancement": "modern_industrialization:mv_steam_turbine",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B16666EE2267CB0",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:aluminum_ingot",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "63833B9087A3F48F",
+        "5422C9C4D66034D8"
+      ]
+    },
+    {
+      "id": "6FFC7655B7B8B4BC",
+      "x": 32.5,
+      "y": 2.0,
+      "icon": {
+        "id": "modern_industrialization:lv_storage_unit",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "736F7A41E72C4DEB",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "64972C3F56DE5D44",
+          "type": "xp",
+          "xp": 90
+        }
+      ],
+      "dependencies": [
+        "619B991CB33F4C27"
+      ]
+    },
+    {
+      "id": "789F00AC68F11584",
+      "x": 32.5,
+      "y": 4.0,
+      "icon": {
+        "id": "modern_industrialization:electric_blast_furnace",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "57B30E39E0644721",
+          "type": "advancement",
+          "advancement": "modern_industrialization:electric_blast_furnace",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5BD230B97B3613A8",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:stainless_steel_ingot",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "619B991CB33F4C27"
+      ],
+      "optional": true
+    },
+    {
+      "id": "64D568E69BDA4DAB",
+      "x": 32.5,
+      "y": 5.5,
+      "icon": {
+        "id": "modern_industrialization:mv_diesel_generator",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6409230793546BF3",
+          "type": "advancement",
+          "advancement": "modern_industrialization:mv_diesel_generator",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5F08AB6D216B05A4",
+          "type": "xp",
+          "xp": 100
+        }
+      ],
+      "dependencies": [
+        "619B991CB33F4C27"
+      ],
+      "optional": true
+    },
+    {
+      "id": "52DF7C15BDB4C2AC",
+      "x": 35.0,
+      "y": 1.0,
+      "icon": {
+        "id": "modern_industrialization:electronic_circuit",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "722EC7EF1FDF9584",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "54C59B9329BB4991",
+          "type": "item",
+          "item": {
+            "id": "modern_industrialization:diesel_chainsaw",
+            "count": 1
+          }
+        }
+      ],
+      "dependencies": [
+        "6FFC7655B7B8B4BC",
+        "637CBC46332BB070"
+      ],
+      "shape": "gear"
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "id": "575AB9FE9D4206C4",
+  "group": "7436E564DCD922E3",
+  "filename": "start",
+  "order_index": 0,
+  "icon": {
+    "id": "minecraft:writable_book",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "737670D90CFE8791",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:book",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7623B25618753A09",
+          "type": "checkmark"
+        }
+      ],
+      "shape": "hexagon"
+    },
+    {
+      "id": "712F9CF374FF4A05",
+      "x": 3.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:crafting_table",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "51034C22F6065F5E",
+          "type": "checkmark"
+        }
+      ],
+      "dependencies": [
+        "737670D90CFE8791"
+      ]
+    },
+    {
+      "id": "52E5A7E62958E3AE",
+      "x": 6.0,
+      "y": -1.5,
+      "icon": {
+        "id": "ars_nouveau:source_gem",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "71AC4FBD07FD1BA5",
+          "type": "checkmark"
+        }
+      ],
+      "dependencies": [
+        "712F9CF374FF4A05"
+      ],
+      "shape": "diamond"
+    },
+    {
+      "id": "57E9D072D9BD5640",
+      "x": 6.0,
+      "y": 1.5,
+      "icon": {
+        "id": "create:andesite_alloy",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "717E9FD3C7178C92",
+          "type": "checkmark"
+        }
+      ],
+      "dependencies": [
+        "712F9CF374FF4A05"
+      ],
+      "shape": "diamond"
+    }
+  ]
+}

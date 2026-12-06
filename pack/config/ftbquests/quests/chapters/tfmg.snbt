@@ -1,0 +1,664 @@
+{
+  "id": "6E4D9CB8331BD8C6",
+  "group": "42283659F27F9033",
+  "filename": "tfmg",
+  "order_index": 3,
+  "icon": {
+    "id": "tfmg:steel_mechanism",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "6E937DDE5C15E0E0",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "tfmg:fireproof_bricks",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7659FFBA5CAA1B51",
+          "type": "item",
+          "item": {
+            "id": "tfmg:fireproof_bricks",
+            "count": 1
+          },
+          "consume_items": false,
+          "count": 8
+        }
+      ],
+      "rewards": [
+        {
+          "id": "50F724C65120B557",
+          "type": "item",
+          "item": {
+            "id": "tfmg:fireclay_ball",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "57BB3C005104E8DC"
+      ]
+    },
+    {
+      "id": "630D036DDC4CC9C9",
+      "x": 2.5,
+      "y": 0.0,
+      "icon": {
+        "id": "tfmg:coke_oven",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "69DA6B9CF95E2005",
+          "type": "item",
+          "item": {
+            "id": "tfmg:coal_coke",
+            "count": 1
+          },
+          "consume_items": false,
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "id": "59AB23B519F325D6",
+          "type": "item",
+          "item": {
+            "id": "tfmg:coke_oven",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "6E937DDE5C15E0E0"
+      ]
+    },
+    {
+      "id": "510DEC90C9215EFA",
+      "x": 5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "tfmg:blast_furnace_output",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65ED05951AEFEAAD",
+          "type": "item",
+          "item": {
+            "id": "tfmg:blast_furnace_output",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "64F1AD81A3991311",
+          "type": "item",
+          "item": {
+            "id": "tfmg:blast_furnace_reinforcement",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "630D036DDC4CC9C9"
+      ]
+    },
+    {
+      "id": "6D820E3627CC4B2B",
+      "x": 7.5,
+      "y": 0.0,
+      "icon": {
+        "id": "tfmg:steel_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7B852A8CA2A29AA1",
+          "type": "item",
+          "item": {
+            "id": "tfmg:steel_ingot",
+            "count": 1
+          },
+          "consume_items": false,
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "id": "70935A646A8C47FC",
+          "type": "item",
+          "item": {
+            "id": "tfmg:casting_basin",
+            "count": 1
+          }
+        }
+      ],
+      "dependencies": [
+        "510DEC90C9215EFA"
+      ]
+    },
+    {
+      "id": "7E16B52C638A0160",
+      "x": 10.0,
+      "y": 0.0,
+      "icon": {
+        "id": "tfmg:steel_mechanism",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D9A05D45447191E",
+          "type": "item",
+          "item": {
+            "id": "tfmg:steel_mechanism",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "700F5BEC88DA28AE",
+          "type": "item",
+          "item": {
+            "id": "tfmg:steel_casing",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "6D820E3627CC4B2B"
+      ]
+    },
+    {
+      "id": "6F096031F8F9AB9F",
+      "x": 12.5,
+      "y": 0.0,
+      "icon": {
+        "id": "tfmg:steel_pipe",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "593A2868B0F7A407",
+          "type": "item",
+          "item": {
+            "id": "tfmg:steel_pipe",
+            "count": 1
+          },
+          "consume_items": false,
+          "count": 8
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7499EBE67E4D1854",
+          "type": "item",
+          "item": {
+            "id": "tfmg:steel_pipe",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "7E16B52C638A0160"
+      ]
+    },
+    {
+      "id": "7DB0147795030E7D",
+      "x": 12.5,
+      "y": 2.0,
+      "icon": {
+        "id": "tfmg:surface_scanner",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "764D02934AA1CBCE",
+          "type": "item",
+          "item": {
+            "id": "tfmg:surface_scanner",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "712EF00300E4FF42",
+          "type": "item",
+          "item": {
+            "id": "minecraft:compass",
+            "count": 1
+          }
+        }
+      ],
+      "dependencies": [
+        "7E16B52C638A0160"
+      ]
+    },
+    {
+      "id": "690852350D073873",
+      "x": 15.0,
+      "y": 1.0,
+      "icon": {
+        "id": "tfmg:pumpjack_base",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "57FE25D6A308BF19",
+          "type": "item",
+          "item": {
+            "id": "tfmg:crude_oil_bucket",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5497C82F07497776",
+          "type": "item",
+          "item": {
+            "id": "tfmg:industrial_pipe",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "7DB0147795030E7D",
+        "6F096031F8F9AB9F"
+      ]
+    },
+    {
+      "id": "7146C4CF01761CB4",
+      "x": 17.5,
+      "y": 1.0,
+      "icon": {
+        "id": "tfmg:steel_distillation_controller",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5A71E4EC6F6CB6DC",
+          "type": "item",
+          "item": {
+            "id": "tfmg:steel_distillation_controller",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5BE601496F3C4938",
+          "type": "item",
+          "item": {
+            "id": "tfmg:steel_distillation_output",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "690852350D073873"
+      ]
+    },
+    {
+      "id": "5B95182F81D5FF95",
+      "x": 20.0,
+      "y": 0.0,
+      "icon": {
+        "id": "tfmg:diesel_bucket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "72D46F7B29C00666",
+          "type": "item",
+          "item": {
+            "id": "tfmg:diesel_bucket",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "77A47D4536A93F9C",
+          "type": "item",
+          "item": {
+            "id": "tfmg:steel_pipe",
+            "count": 1
+          },
+          "count": 6
+        }
+      ],
+      "dependencies": [
+        "7146C4CF01761CB4"
+      ]
+    },
+    {
+      "id": "5A72EC9590F8F20B",
+      "x": 20.0,
+      "y": 2.0,
+      "icon": {
+        "id": "tfmg:naphtha_bucket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D47435E9FC8CD64",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6A85DCFB9378786D",
+          "type": "item",
+          "item": {
+            "id": "tfmg:steel_pipe",
+            "count": 1
+          },
+          "count": 6
+        }
+      ],
+      "dependencies": [
+        "7146C4CF01761CB4"
+      ]
+    },
+    {
+      "id": "51D604B9AE609FE7",
+      "x": 20.0,
+      "y": 3.5,
+      "icon": {
+        "id": "tfmg:steel_chemical_vat",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65BC6864244B0783",
+          "type": "item",
+          "item": {
+            "id": "tfmg:steel_chemical_vat",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "51C20AC17BD5C6DF",
+          "type": "item",
+          "item": {
+            "id": "tfmg:heavy_machinery_casing",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "6F096031F8F9AB9F",
+        "7146C4CF01761CB4"
+      ]
+    },
+    {
+      "id": "5C1FFE639199F253",
+      "x": 22.5,
+      "y": 0.0,
+      "icon": {
+        "id": "tfmg:regular_engine",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A2478A6E5BFE464",
+          "type": "item",
+          "item": {
+            "id": "tfmg:regular_engine",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6767422495AB6889",
+          "type": "item",
+          "item": {
+            "id": "tfmg:steel_ingot",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "5B95182F81D5FF95"
+      ]
+    },
+    {
+      "id": "6CF5947ED71A9066",
+      "x": 25.0,
+      "y": 0.0,
+      "icon": {
+        "id": "tfmg:generator",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "70B8B1ABBB178C6B",
+          "type": "item",
+          "item": {
+            "id": "tfmg:generator",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6241824070B94FA6",
+          "type": "item",
+          "item": {
+            "id": "tfmg:cable_connector",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "5C1FFE639199F253"
+      ]
+    },
+    {
+      "id": "5F6FD498F0D91C6F",
+      "x": 27.5,
+      "y": 0.0,
+      "icon": {
+        "id": "tfmg:voltmeter",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A6E34177EE9A068",
+          "type": "item",
+          "item": {
+            "id": "tfmg:voltmeter",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7BAAB26E14626BD3",
+          "type": "item",
+          "item": {
+            "id": "tfmg:resistor",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "6CF5947ED71A9066"
+      ]
+    },
+    {
+      "id": "6518FE456058362B",
+      "x": 17.5,
+      "y": -2.0,
+      "icon": {
+        "id": "tfmg:heavy_machinery_casing",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7A016AA8283CBF17",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6590DBE9EBF8BE52",
+          "type": "xp",
+          "xp": 70
+        }
+      ],
+      "dependencies": [
+        "7E16B52C638A0160"
+      ]
+    },
+    {
+      "id": "5A8D755AEEDDD3D0",
+      "x": 22.5,
+      "y": 2.5,
+      "icon": {
+        "id": "tfmg:aluminum_fluid_tank",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "57E6E562BA874A68",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6409458D98BDDE18",
+          "type": "item",
+          "item": {
+            "id": "tfmg:aluminum_fluid_tank",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "5A72EC9590F8F20B",
+        "51D604B9AE609FE7",
+        "6518FE456058362B"
+      ]
+    },
+    {
+      "id": "64EE6FEB276EE5BF",
+      "x": 27.5,
+      "y": -2.0,
+      "icon": {
+        "id": "tfmg:transformer",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B0A02ABF8731B0E",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5930A49954E17453",
+          "type": "xp",
+          "xp": 80
+        }
+      ],
+      "dependencies": [
+        "6CF5947ED71A9066",
+        "727DB9F9B893D29C"
+      ],
+      "optional": true
+    },
+    {
+      "id": "593FC8B0ADEA20F0",
+      "x": 25.0,
+      "y": 2.0,
+      "icon": {
+        "id": "tfmg:aluminum_fluid_valve",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "676AAD2687399FCD",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6241600A51055DB8",
+          "type": "item",
+          "item": {
+            "id": "tfmg:aluminum_fluid_valve",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "5C1FFE639199F253",
+        "5A8D755AEEDDD3D0"
+      ]
+    },
+    {
+      "id": "6FD78658FFD631D6",
+      "x": 30.0,
+      "y": 1.0,
+      "icon": {
+        "id": "tfmg:steel_mechanism",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "54D99B9D724E6320",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5636201C1C41B4C1",
+          "type": "item",
+          "item": {
+            "id": "tfmg:advanced_potato_cannon",
+            "count": 1
+          }
+        }
+      ],
+      "dependencies": [
+        "5F6FD498F0D91C6F",
+        "593FC8B0ADEA20F0"
+      ],
+      "shape": "gear"
+    }
+  ]
+}

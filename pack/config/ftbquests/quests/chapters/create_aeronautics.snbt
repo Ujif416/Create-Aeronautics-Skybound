@@ -1,0 +1,574 @@
+{
+  "id": "5F56C0503F8C4853",
+  "group": "42283659F27F9033",
+  "filename": "create_aeronautics",
+  "order_index": 1,
+  "icon": {
+    "id": "aeronautics:propeller_bearing",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "75135954A7A0B014",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "aeronautics:aviators_goggles",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6F960062D7C5B8D8",
+          "type": "checkmark"
+        }
+      ],
+      "dependencies": [
+        "6A07F96B01470DC6"
+      ]
+    },
+    {
+      "id": "6EE0304FE98C44CD",
+      "x": 2.5,
+      "y": 0.0,
+      "icon": {
+        "id": "simulated:physics_assembler",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5858105340D13597",
+          "type": "item",
+          "item": {
+            "id": "simulated:physics_assembler",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5A994054257BA00B",
+          "type": "item",
+          "item": {
+            "id": "simulated:honey_glue",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "75135954A7A0B014"
+      ]
+    },
+    {
+      "id": "6B33CE5A479220C9",
+      "x": 5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "simulated:honey_glue",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "60FA1310EC1B59FA",
+          "type": "advancement",
+          "advancement": "simulated:measure_once_build_twice",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "72219ED9AD1860FB",
+          "type": "item",
+          "item": {
+            "id": "minecraft:scaffolding",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "6EE0304FE98C44CD"
+      ]
+    },
+    {
+      "id": "748EB074AD79A335",
+      "x": 7.5,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:oak_planks",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "78ADF6D84B471C5C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6C72A229E529505F",
+          "type": "xp",
+          "xp": 40
+        }
+      ],
+      "dependencies": [
+        "6B33CE5A479220C9"
+      ]
+    },
+    {
+      "id": "52E9E586E97D3574",
+      "x": 7.5,
+      "y": 2.0,
+      "icon": {
+        "id": "aeronautics:propeller_bearing",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5D5E50A02566AB4B",
+          "type": "item",
+          "item": {
+            "id": "aeronautics:propeller_bearing",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "614B836DF852EBFF",
+          "type": "item",
+          "item": {
+            "id": "aeronautics:wooden_propeller",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "6B33CE5A479220C9"
+      ]
+    },
+    {
+      "id": "51BD717F5719B874",
+      "x": 10.0,
+      "y": 1.0,
+      "icon": {
+        "id": "aeronautics:andesite_propeller",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5631C9D866E36079",
+          "type": "advancement",
+          "advancement": "aeronautics:in_thrust_we_trust",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5629290A35FB54A5",
+          "type": "item",
+          "item": {
+            "id": "simulated:rope_connector",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "52E9E586E97D3574",
+        "748EB074AD79A335"
+      ]
+    },
+    {
+      "id": "57620D9B63B3DB19",
+      "x": 12.5,
+      "y": 1.0,
+      "icon": {
+        "id": "create:windmill_bearing",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B4C488748FC77CE",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6D2B4509DA0E3BB5",
+          "type": "item",
+          "item": {
+            "id": "create:clutch",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "51BD717F5719B874"
+      ]
+    },
+    {
+      "id": "7FEC6D010F5F033E",
+      "x": 10.0,
+      "y": -1.5,
+      "icon": {
+        "id": "aeronautics:white_envelope",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "71676A0BA81FBD42",
+          "type": "advancement",
+          "advancement": "aeronautics:head_in_the_clouds",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6598CB868EF9AB09",
+          "type": "item",
+          "item": {
+            "id": "aeronautics:white_envelope",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "748EB074AD79A335"
+      ]
+    },
+    {
+      "id": "64A9FE46B805744F",
+      "x": 12.5,
+      "y": -1.5,
+      "icon": {
+        "id": "aeronautics:levitite",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "63B33D7B77A07110",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "63F3CC7C1079AC4D",
+          "type": "xp",
+          "xp": 50
+        }
+      ],
+      "dependencies": [
+        "7FEC6D010F5F033E",
+        "51BD717F5719B874"
+      ]
+    },
+    {
+      "id": "6CC18388E153C562",
+      "x": 15.0,
+      "y": 0.0,
+      "icon": {
+        "id": "simulated:steering_wheel",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "563D0D1899B35028",
+          "type": "advancement",
+          "advancement": "simulated:unpowered_steering",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5885D61B77F068A6",
+          "type": "item",
+          "item": {
+            "id": "simulated:throttle_lever",
+            "count": 1
+          }
+        }
+      ],
+      "dependencies": [
+        "57620D9B63B3DB19",
+        "64A9FE46B805744F"
+      ]
+    },
+    {
+      "id": "6674725838B046C7",
+      "x": 17.5,
+      "y": 0.0,
+      "icon": {
+        "id": "simulated:docking_connector",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5614F1CF0896931F",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6D76F6ED7C144281",
+          "type": "item",
+          "item": {
+            "id": "simulated:docking_connector",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "6CC18388E153C562"
+      ]
+    },
+    {
+      "id": "6A18138DEDBE093E",
+      "x": 20.0,
+      "y": 0.0,
+      "icon": {
+        "id": "aeronautics:aviators_goggles",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7B949BDD8BB3FE5A",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7EDDA2FE183D3F55",
+          "type": "xp",
+          "xp": 80
+        }
+      ],
+      "dependencies": [
+        "6674725838B046C7"
+      ]
+    },
+    {
+      "id": "6AC5D0583E9BFD52",
+      "x": 22.5,
+      "y": -2.0,
+      "icon": {
+        "id": "aeronautics:gyroscopic_propeller_bearing",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "61AE0ED84EB2D588",
+          "type": "item",
+          "item": {
+            "id": "aeronautics:gyroscopic_propeller_bearing",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "789913DFBFE71212",
+          "type": "item",
+          "item": {
+            "id": "create:brass_ingot",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "64A9FE46B805744F",
+        "6A18138DEDBE093E"
+      ],
+      "optional": true
+    },
+    {
+      "id": "7CE0872D41AE6879",
+      "x": 17.5,
+      "y": -2.5,
+      "icon": {
+        "id": "simulated:altitude_sensor",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5038915358F5F1D4",
+          "type": "item",
+          "item": {
+            "id": "simulated:altitude_sensor",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5E32304CEAE4214D",
+          "type": "item",
+          "item": {
+            "id": "simulated:velocity_sensor",
+            "count": 1
+          }
+        }
+      ],
+      "dependencies": [
+        "6CC18388E153C562"
+      ],
+      "optional": true
+    },
+    {
+      "id": "53F5906EAEDE8374",
+      "x": 7.5,
+      "y": -3.0,
+      "icon": {
+        "id": "offroad:tire",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "74809E05223B16A4",
+          "type": "item",
+          "item": {
+            "id": "offroad:wheel_mount",
+            "count": 1
+          },
+          "consume_items": false,
+          "count": 2
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6C8967B460C75214",
+          "type": "item",
+          "item": {
+            "id": "offroad:small_tire",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "6B33CE5A479220C9"
+      ],
+      "optional": true
+    },
+    {
+      "id": "55CA6382274B5BBD",
+      "x": 22.5,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:barrel",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "697297DD4DFB5627",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5C3CA9A7B8C630BB",
+          "type": "item",
+          "item": {
+            "id": "minecraft:barrel",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "6A18138DEDBE093E"
+      ]
+    },
+    {
+      "id": "7062AB8C73EF605F",
+      "x": 25.0,
+      "y": 0.0,
+      "icon": {
+        "id": "simulated:navigation_table",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "78ECE8BF1DF73FC9",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "59622BAF2312D6F6",
+          "type": "xp",
+          "xp": 100
+        }
+      ],
+      "dependencies": [
+        "55CA6382274B5BBD"
+      ]
+    },
+    {
+      "id": "7501DE625DE24763",
+      "x": 27.5,
+      "y": 2.0,
+      "icon": {
+        "id": "create:mechanical_press",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "54320E1131113D70",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "65F468CBBD275AE2",
+          "type": "xp",
+          "xp": 90
+        }
+      ],
+      "dependencies": [
+        "7062AB8C73EF605F",
+        "61D5134539DD1E6F"
+      ],
+      "optional": true
+    },
+    {
+      "id": "56505B3DBC6A4219",
+      "x": 27.5,
+      "y": 0.0,
+      "icon": {
+        "id": "aeronautics:music_disc_cloud_skipper",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5C3400EF743375BA",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "67125FDEAA446522",
+          "type": "item",
+          "item": {
+            "id": "aeronautics:music_disc_cloud_skipper",
+            "count": 1
+          }
+        }
+      ],
+      "dependencies": [
+        "7062AB8C73EF605F",
+        "6674725838B046C7"
+      ],
+      "shape": "gear"
+    }
+  ]
+}

@@ -1,0 +1,792 @@
+{
+  "id": "527F8E63BA353426",
+  "group": "76E2C9A9B7F98064",
+  "filename": "magic_and_machines",
+  "order_index": 0,
+  "icon": {
+    "id": "minecraft:compass",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "71902076307341F5",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:compass",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5A3CA9728DB72F14",
+          "type": "checkmark"
+        }
+      ],
+      "dependencies": [
+        "712F9CF374FF4A05"
+      ],
+      "shape": "hexagon"
+    },
+    {
+      "id": "68C74ED740A5EE05",
+      "x": 2.5,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:writable_book",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "52F4BF7A555D64AC",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "56411423C510F47E",
+          "type": "xp",
+          "xp": 35
+        }
+      ],
+      "dependencies": [
+        "71902076307341F5"
+      ]
+    },
+    {
+      "id": "7AE2D00046E6C581",
+      "x": 2.5,
+      "y": 2.0,
+      "icon": {
+        "id": "minecraft:oak_sign",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7E66B33AF9420037",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "71736F38E450DD00",
+          "type": "item",
+          "item": {
+            "id": "minecraft:lantern",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "71902076307341F5"
+      ]
+    },
+    {
+      "id": "502466F6C112AD51",
+      "x": 5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:emerald",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "56410706FE2776BD",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6CE7CDE02F88C875",
+          "type": "xp",
+          "xp": 40
+        }
+      ],
+      "dependencies": [
+        "68C74ED740A5EE05"
+      ]
+    },
+    {
+      "id": "5A0B9363675BA64E",
+      "x": 5.0,
+      "y": 2.0,
+      "icon": {
+        "id": "minecraft:crafting_table",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6AF3C13089B78263",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "77860C02BD19DDFF",
+          "type": "item",
+          "item": {
+            "id": "minecraft:chest",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "7AE2D00046E6C581"
+      ]
+    },
+    {
+      "id": "7B7CD30A097ED5AC",
+      "x": 7.5,
+      "y": -1.0,
+      "icon": {
+        "id": "ars_nouveau:novice_spell_book",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "58A16980C5EE5E72",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6152AFEEEE7D4155",
+          "type": "xp",
+          "xp": 45
+        }
+      ],
+      "dependencies": [
+        "68C74ED740A5EE05"
+      ]
+    },
+    {
+      "id": "6CBF4DA345F2B693",
+      "x": 7.5,
+      "y": 1.0,
+      "icon": {
+        "id": "create:mechanical_press",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6A6EFDF44B4DE195",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "68E299DA200CFAA2",
+          "type": "xp",
+          "xp": 45
+        }
+      ],
+      "dependencies": [
+        "68C74ED740A5EE05"
+      ]
+    },
+    {
+      "id": "6587F4CB3670E2F8",
+      "x": 10.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:iron_pickaxe",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5FFDD2C995BCA0F8",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5296B7975A183160",
+          "type": "xp",
+          "xp": 50
+        }
+      ],
+      "dependencies": [
+        "7B7CD30A097ED5AC",
+        "6CBF4DA345F2B693"
+      ]
+    },
+    {
+      "id": "5DD94F7668AED700",
+      "x": 7.5,
+      "y": 2.5,
+      "icon": {
+        "id": "minecraft:glowstone_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "556FEFD63355B548",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5EB727031D126986",
+          "type": "xp",
+          "xp": 45
+        }
+      ],
+      "dependencies": [
+        "5A0B9363675BA64E"
+      ]
+    },
+    {
+      "id": "68E4AC69003D3A14",
+      "x": 7.5,
+      "y": 4.0,
+      "icon": {
+        "id": "minecraft:shield",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "753F965D2DC4C9F0",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "59086348C388044A",
+          "type": "item",
+          "item": {
+            "id": "minecraft:golden_carrot",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "5A0B9363675BA64E"
+      ]
+    },
+    {
+      "id": "71A8D1FDA8C8557D",
+      "x": 10.0,
+      "y": 2.5,
+      "icon": {
+        "id": "thaumaturge:salis_mundus",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5141AC72BD23E5EB",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "787726A8F89AA719",
+          "type": "xp",
+          "xp": 50
+        }
+      ],
+      "dependencies": [
+        "6CBF4DA345F2B693"
+      ],
+      "optional": true
+    },
+    {
+      "id": "59297F43C639013F",
+      "x": 12.5,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:map",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7B62CCF10F30BD84",
+          "type": "checkmark"
+        }
+      ],
+      "dependencies": [
+        "6587F4CB3670E2F8"
+      ]
+    },
+    {
+      "id": "60BF1FAE39540B2C",
+      "x": 15.0,
+      "y": -1.0,
+      "icon": {
+        "id": "ars_nouveau:agronomic_sourcelink",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7AFE7C2C1391F67E",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "78FDA29A359022CD",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bone_meal",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "59297F43C639013F"
+      ]
+    },
+    {
+      "id": "72D5AA7B2CD49CBB",
+      "x": 15.0,
+      "y": -3.0,
+      "icon": {
+        "id": "ars_nouveau:starbuncle_charm",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6B3CA4D63B1D1348",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5223C0C541F8B0DE",
+          "type": "xp",
+          "xp": 60
+        }
+      ],
+      "dependencies": [
+        "59297F43C639013F"
+      ],
+      "optional": true
+    },
+    {
+      "id": "73C10B7D5EA0EB60",
+      "x": 15.0,
+      "y": 1.0,
+      "icon": {
+        "id": "create:andesite_funnel",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "740F9FE9E3123F72",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "632A85F409A0DCC6",
+          "type": "item",
+          "item": {
+            "id": "minecraft:barrel",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "59297F43C639013F"
+      ]
+    },
+    {
+      "id": "713B240D019F4280",
+      "x": 15.0,
+      "y": 3.0,
+      "icon": {
+        "id": "thaumaturge:jar_normal",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5BCE0CA65C1BB3B8",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "770CDFB012D388C5",
+          "type": "xp",
+          "xp": 60
+        }
+      ],
+      "dependencies": [
+        "59297F43C639013F"
+      ],
+      "optional": true
+    },
+    {
+      "id": "675957386B1ABCB3",
+      "x": 15.0,
+      "y": 4.5,
+      "icon": {
+        "id": "hexcasting:trinket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "608E5EB3F81EC1C8",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5516DEEFFA60A4FC",
+          "type": "xp",
+          "xp": 60
+        }
+      ],
+      "dependencies": [
+        "59297F43C639013F"
+      ],
+      "optional": true
+    },
+    {
+      "id": "5C5393E6CFEA6B79",
+      "x": 17.5,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:hopper",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5346F9142D4C04D9",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6D423CFB9CD6360A",
+          "type": "item",
+          "item": {
+            "id": "minecraft:chest",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "60BF1FAE39540B2C",
+        "73C10B7D5EA0EB60"
+      ]
+    },
+    {
+      "id": "56C5192B23316629",
+      "x": 20.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:iron_ingot",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6D5F4479BE9E8957",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "615154F794409B72",
+          "type": "xp",
+          "xp": 70
+        }
+      ],
+      "dependencies": [
+        "5C5393E6CFEA6B79"
+      ]
+    },
+    {
+      "id": "6A65A0AA94BF9A03",
+      "x": 22.5,
+      "y": 0.0,
+      "icon": {
+        "id": "simulated:docking_connector",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6933D7CBBB85B722",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6CA720BA86EC73A4",
+          "type": "item",
+          "item": {
+            "id": "minecraft:lantern",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "56C5192B23316629"
+      ]
+    },
+    {
+      "id": "7A0E3C8DE59F4F1E",
+      "x": 25.0,
+      "y": -1.0,
+      "icon": {
+        "id": "aeronautics:propeller_bearing",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "734E781F26034F52",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "72E4B6554F7043E4",
+          "type": "xp",
+          "xp": 90
+        }
+      ],
+      "dependencies": [
+        "6A65A0AA94BF9A03"
+      ]
+    },
+    {
+      "id": "65D2547C60FB04EB",
+      "x": 25.0,
+      "y": 1.0,
+      "icon": {
+        "id": "minecraft:barrel",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5B81A5668E5D456B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "59D3135EB2B3E400",
+          "type": "item",
+          "item": {
+            "id": "minecraft:cooked_beef",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "6A65A0AA94BF9A03"
+      ]
+    },
+    {
+      "id": "513D7AEB1BE0DA7B",
+      "x": 27.5,
+      "y": -2.5,
+      "icon": {
+        "id": "minecraft:lead",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6756B46C09E9DFC7",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "59089297C77ABC6F",
+          "type": "xp",
+          "xp": 80
+        }
+      ],
+      "dependencies": [
+        "7A0E3C8DE59F4F1E"
+      ],
+      "optional": true
+    },
+    {
+      "id": "5A0B6261B140FD71",
+      "x": 27.5,
+      "y": 2.5,
+      "icon": {
+        "id": "tfmg:diesel_bucket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "77A71FFC1BAF2C89",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "75C0E630DF69F7B9",
+          "type": "xp",
+          "xp": 80
+        }
+      ],
+      "dependencies": [
+        "65D2547C60FB04EB"
+      ],
+      "optional": true
+    },
+    {
+      "id": "709DA27B99215023",
+      "x": 27.5,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:filled_map",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5680BE84C60CD0F8",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5FEEA96382F95502",
+          "type": "xp",
+          "xp": 100
+        }
+      ],
+      "dependencies": [
+        "7A0E3C8DE59F4F1E",
+        "65D2547C60FB04EB"
+      ]
+    },
+    {
+      "id": "75AEF862DB78A49C",
+      "x": 30.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:book",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6C496E6F21DEE61F",
+          "type": "checkmark"
+        }
+      ],
+      "dependencies": [
+        "709DA27B99215023"
+      ]
+    },
+    {
+      "id": "54FBEEA10D1620F8",
+      "x": 32.5,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:hopper",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7E080A26D3BA1B8B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "70E6356870851EC8",
+          "type": "xp",
+          "xp": 110
+        }
+      ],
+      "dependencies": [
+        "75AEF862DB78A49C"
+      ]
+    },
+    {
+      "id": "778B1783407BA250",
+      "x": 35.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:lever",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7E391C09C653388B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6297E3E0D1ED3A16",
+          "type": "xp",
+          "xp": 110
+        }
+      ],
+      "dependencies": [
+        "54FBEEA10D1620F8"
+      ]
+    },
+    {
+      "id": "784B83769ADFFCFA",
+      "x": 37.5,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:nether_star",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "608199F62D0799A1",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7EF098EF2C3BCD6E",
+          "type": "item",
+          "item": {
+            "id": "minecraft:music_disc_cat",
+            "count": 1
+          }
+        }
+      ],
+      "dependencies": [
+        "778B1783407BA250"
+      ],
+      "shape": "gear"
+    },
+    {
+      "id": "7C1336BB48FBB916",
+      "x": 40.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:writable_book",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5474C932542881D8",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7C8032D46620B78A",
+          "type": "item",
+          "item": {
+            "id": "minecraft:item_frame",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "784B83769ADFFCFA"
+      ],
+      "optional": true
+    }
+  ]
+}

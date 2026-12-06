@@ -3492,38 +3492,73 @@
     },
     {
       "path": "config/ftbquests/quests/chapter_groups.snbt",
-      "size": 125,
-      "sha256": "401fdd701a96bf865b330bb20f6fcb21f246737ac6a8830c6b7fafa94adc7f89"
+      "size": 219,
+      "sha256": "9e2f6aa01a55f1c5b43673eae57def2aa6da46c03df915ca9ec3343b8394b19a"
     },
     {
       "path": "config/ftbquests/quests/chapters/air.snbt",
-      "size": 16228,
-      "sha256": "e4f0a89a2f24e21d3659d1d35a019645855273cfad9a96720cfe34a310b67df6"
+      "size": 16226,
+      "sha256": "c6afb3c2d1132ba82763408bf7f7fcf6a4a37a2b0e9f96e3d6a86ce1213c5789"
     },
     {
-      "path": "config/ftbquests/quests/chapters/ars.snbt",
-      "size": 13203,
-      "sha256": "b2f5828ae4da8294f8408d3319c2fd60b3619f03f7fd287f88e3f74c12c6e144"
+      "path": "config/ftbquests/quests/chapters/ars_nouveau.snbt",
+      "size": 16743,
+      "sha256": "c4cfde6fe4905e0a46d7838ceb0a7beda289cfa29f097e8518cb6ee0ee718f3d"
     },
     {
       "path": "config/ftbquests/quests/chapters/create.snbt",
-      "size": 14134,
-      "sha256": "2d9fe42e0ab43a2b44012f14bad6ad39600b96d2763f4f78a18665f4d20974af"
+      "size": 17903,
+      "sha256": "8a906bec558bc1031369793b1aad92ac0b38ca77ec643ba23d28471d5577d8e8"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/create_aeronautics.snbt",
+      "size": 12092,
+      "sha256": "f7c3f1b35f1d822f46404b52ec703f599e0b8ab47707841de2096e805a555bd5"
     },
     {
       "path": "config/ftbquests/quests/chapters/diesel.snbt",
-      "size": 14038,
-      "sha256": "cdfb0fa30ac21cb015a918afe3fd09b32feaaf227598d71fadba89ab7b185913"
+      "size": 14036,
+      "sha256": "e5b63cf609db2bda19f7a4dee59fa1e01c6b21ad46bc4a00752e0e35916627e4"
     },
     {
-      "path": "config/ftbquests/quests/chapters/ink.snbt",
-      "size": 14510,
-      "sha256": "997d00e03c76506473db7fc2f94ecdf382d88a587dbeb6f0dc1b73a11e546693"
+      "path": "config/ftbquests/quests/chapters/hex_casting.snbt",
+      "size": 13835,
+      "sha256": "1b52c048c5ba416aba137a8175bd7ff5457a461375d4f7091c1e4f9de1c8d3eb"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/irons_spellbooks.snbt",
+      "size": 14476,
+      "sha256": "e6c653378b6354f3e6256b00652076edcc8c8f3a3002ddcd7d628336d00f39d7"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/magic_and_machines.snbt",
+      "size": 15654,
+      "sha256": "0fd60782c0adf1dc6b228ae409d03138f6bc7eb72c00eca07f80d6304935eb5d"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/modern_industrialization.snbt",
+      "size": 16808,
+      "sha256": "60621cdcb8d9c2b71f69920dd856a9d0656b0769ccd28d1ae50fb3392e3a8567"
     },
     {
       "path": "config/ftbquests/quests/chapters/occult.snbt",
-      "size": 13737,
-      "sha256": "081975d513707062bf4ea826619d572e29e607e3b331cd6fb20e2406bb03127a"
+      "size": 13735,
+      "sha256": "c74bea18cb29a33f1a800ba9a12d98d3bc830f3e8a77e44ac515af535624be0b"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/start.snbt",
+      "size": 1614,
+      "sha256": "9de08a5598d78454178def2e00d6e5bdd72b6d6e464074c023bbc62160f3f2a3"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/tfmg.snbt",
+      "size": 13886,
+      "sha256": "b38b1e91501089cf855bf328ccf6f429f99b36f62f457cadc257571006f75498"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/thaumaturge.snbt",
+      "size": 14872,
+      "sha256": "98aaa1a2063122ba391dbcf82dab61c0261809ecf4e920fd2dd368e185d54268"
     },
     {
       "path": "config/ftbquests/quests/data.snbt",
@@ -3532,8 +3567,8 @@
     },
     {
       "path": "config/ftbquests/quests/lang/ru_ru.snbt",
-      "size": 67891,
-      "sha256": "e665ab584b762dcabda89a743a9149d243523cb8ce0e87b54241004a477889cb"
+      "size": 218182,
+      "sha256": "a7e68bc571947b22a56a415f84f21f154d2694084ece6c0878a2f5558a951d40"
     },
     {
       "path": "config/ftbteams-server.snbt",

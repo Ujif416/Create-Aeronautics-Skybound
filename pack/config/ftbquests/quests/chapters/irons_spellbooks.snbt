@@ -1,0 +1,665 @@
+{
+  "id": "70D1DC10E0628A08",
+  "group": "42FF8AD4DA2D7AFA",
+  "filename": "irons_spellbooks",
+  "order_index": 2,
+  "icon": {
+    "id": "irons_spellbooks:iron_spell_book",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "57C8FF80C21B0EA7",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "irons_spellbooks:common_ink",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6F2E31FF12563550",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:common_ink",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "626CD59439D9C5F3",
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 6
+        }
+      ],
+      "dependencies": [
+        "52E5A7E62958E3AE"
+      ]
+    },
+    {
+      "id": "6CD95688B0A6B17E",
+      "x": 2.5,
+      "y": 0.0,
+      "icon": {
+        "id": "irons_spellbooks:copper_spell_book",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "56F8DF0657E204F4",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:copper_spell_book",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "570121D950EA01B4",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:arcane_essence",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "57C8FF80C21B0EA7"
+      ]
+    },
+    {
+      "id": "695E6D7B1F10D51E",
+      "x": 5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "irons_spellbooks:inscription_table",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5B0BF68134DE3F2D",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:inscription_table",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7B78D082AC7B0B27",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:common_ink",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "6CD95688B0A6B17E"
+      ]
+    },
+    {
+      "id": "62609BD4AFBE6C6F",
+      "x": 7.5,
+      "y": 0.0,
+      "icon": {
+        "id": "irons_spellbooks:scroll",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "51E565AC23337925",
+          "type": "advancement",
+          "advancement": "irons_spellbooks:irons_spellbooks/spell_book_equip",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5938DFB6A877421F",
+          "type": "xp",
+          "xp": 40
+        }
+      ],
+      "dependencies": [
+        "695E6D7B1F10D51E"
+      ]
+    },
+    {
+      "id": "51C8093FDF8C1F39",
+      "x": 10.0,
+      "y": 0.0,
+      "icon": {
+        "id": "irons_spellbooks:arcane_essence",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6785292294C02AA9",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "619A9A9B46D21AD3",
+          "type": "xp",
+          "xp": 40
+        }
+      ],
+      "dependencies": [
+        "62609BD4AFBE6C6F"
+      ]
+    },
+    {
+      "id": "5E104DEAACA47A7F",
+      "x": 12.5,
+      "y": 0.0,
+      "icon": {
+        "id": "irons_spellbooks:fire_rune",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7E4EE337DF283E7B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5BF323777CF4DB84",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:arcane_essence",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "51C8093FDF8C1F39"
+      ]
+    },
+    {
+      "id": "52511019E8988DC7",
+      "x": 12.5,
+      "y": -2.0,
+      "icon": {
+        "id": "irons_spellbooks:holy_rune",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5233D85781725D9D",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5207929CC04C4474",
+          "type": "item",
+          "item": {
+            "id": "minecraft:golden_carrot",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "51C8093FDF8C1F39"
+      ]
+    },
+    {
+      "id": "5935A08478DE58B2",
+      "x": 10.0,
+      "y": 2.0,
+      "icon": {
+        "id": "irons_spellbooks:scroll_forge",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "579714F331DC2BE2",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:scroll_forge",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5FEB7E40320BB5F9",
+          "type": "item",
+          "item": {
+            "id": "minecraft:paper",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "62609BD4AFBE6C6F"
+      ]
+    },
+    {
+      "id": "5894CAC57B1B019D",
+      "x": 12.5,
+      "y": 2.0,
+      "icon": {
+        "id": "irons_spellbooks:scroll",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "66A3399B3C458C98",
+          "type": "advancement",
+          "advancement": "irons_spellbooks:irons_spellbooks/make_scroll_forge",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7A614A94AC259691",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:uncommon_ink",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "5935A08478DE58B2"
+      ]
+    },
+    {
+      "id": "5F90173110009E0F",
+      "x": 15.0,
+      "y": 2.0,
+      "icon": {
+        "id": "irons_spellbooks:iron_spell_book",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6826CC9D5AE5CE93",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:iron_spell_book",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5FF3E05308617664",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:arcane_essence",
+            "count": 1
+          },
+          "count": 6
+        }
+      ],
+      "dependencies": [
+        "5894CAC57B1B019D"
+      ]
+    },
+    {
+      "id": "632817969FA165E4",
+      "x": 15.0,
+      "y": -2.0,
+      "icon": {
+        "id": "irons_spellbooks:wandering_magician_chestplate",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "64F078A512F5D671",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:magic_cloth",
+            "count": 1
+          },
+          "consume_items": false,
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "id": "661CEE988D3BD29B",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:arcane_essence",
+            "count": 1
+          },
+          "count": 6
+        }
+      ],
+      "dependencies": [
+        "5E104DEAACA47A7F"
+      ]
+    },
+    {
+      "id": "5F87F74D0F31F7E3",
+      "x": 15.0,
+      "y": 3.5,
+      "icon": {
+        "id": "irons_spellbooks:alchemist_cauldron",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5B4857668E31AD16",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:alchemist_cauldron",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5E58F4C10AB71184",
+          "type": "item",
+          "item": {
+            "id": "minecraft:glass_bottle",
+            "count": 1
+          },
+          "count": 6
+        }
+      ],
+      "dependencies": [
+        "5894CAC57B1B019D"
+      ]
+    },
+    {
+      "id": "535C4B2AB03DD95E",
+      "x": 17.5,
+      "y": 2.0,
+      "icon": {
+        "id": "irons_spellbooks:arcane_anvil",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "677C0CFAC8F775F3",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:arcane_anvil",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "64133C89E87E5F43",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:uncommon_ink",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "5F90173110009E0F"
+      ]
+    },
+    {
+      "id": "7253541A3887D9D2",
+      "x": 20.0,
+      "y": 2.0,
+      "icon": {
+        "id": "irons_spellbooks:arcane_anvil",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "65264525A3ABBD90",
+          "type": "advancement",
+          "advancement": "irons_spellbooks:irons_spellbooks/make_arcane_anvil",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7A626A9B9B8D18DF",
+          "type": "xp",
+          "xp": 70
+        }
+      ],
+      "dependencies": [
+        "535C4B2AB03DD95E"
+      ]
+    },
+    {
+      "id": "6FEB1EA81EFC66E8",
+      "x": 20.0,
+      "y": 3.5,
+      "icon": {
+        "id": "minecraft:iron_sword",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "57DCD559EEC73C41",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "776EBDE71A0BEBEE",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:arcane_essence",
+            "count": 1
+          },
+          "count": 6
+        }
+      ],
+      "dependencies": [
+        "535C4B2AB03DD95E"
+      ],
+      "optional": true
+    },
+    {
+      "id": "78D64A60E2F98BF8",
+      "x": 20.0,
+      "y": -2.0,
+      "icon": {
+        "id": "irons_spellbooks:upgrade_orb",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7BA3CF3FB16B809E",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:upgrade_orb",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "634F1BA1E84FB3C1",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:arcane_essence",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "535C4B2AB03DD95E",
+        "632817969FA165E4"
+      ],
+      "optional": true
+    },
+    {
+      "id": "5C608C59A2FD6C1E",
+      "x": 17.5,
+      "y": 0.0,
+      "icon": {
+        "id": "irons_spellbooks:wayward_compass",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "52C7469748EDD862",
+          "type": "advancement",
+          "advancement": "irons_spellbooks:irons_spellbooks/make_wayward_compass",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "71678D51C23DA222",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:rare_ink",
+            "count": 1
+          }
+        }
+      ],
+      "dependencies": [
+        "5E104DEAACA47A7F",
+        "5F90173110009E0F"
+      ]
+    },
+    {
+      "id": "6A5AAC485873885D",
+      "x": 20.0,
+      "y": 0.0,
+      "icon": {
+        "id": "irons_spellbooks:cinder_essence",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "58FE31C4CD1BB127",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "709D001A3985E6B5",
+          "type": "xp",
+          "xp": 100
+        }
+      ],
+      "dependencies": [
+        "5C608C59A2FD6C1E"
+      ]
+    },
+    {
+      "id": "5A7A6EFB53BA6093",
+      "x": 22.5,
+      "y": -1.5,
+      "icon": {
+        "id": "irons_spellbooks:eldritch_manuscript",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "679ACED8E3F75FBB",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:eldritch_manuscript",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6440BF4F558F863D",
+          "type": "xp",
+          "xp": 120
+        }
+      ],
+      "dependencies": [
+        "6A5AAC485873885D"
+      ],
+      "optional": true
+    },
+    {
+      "id": "5CC12756C274309B",
+      "x": 22.5,
+      "y": 1.5,
+      "icon": {
+        "id": "irons_spellbooks:blood_vial",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6487F3EAE6F3A3C8",
+          "type": "advancement",
+          "advancement": "irons_spellbooks:irons_spellbooks/enter_catacombs",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6B924A0941A74006",
+          "type": "xp",
+          "xp": 150
+        }
+      ],
+      "dependencies": [
+        "6A5AAC485873885D"
+      ],
+      "optional": true
+    },
+    {
+      "id": "743DD0B399B6640B",
+      "x": 25.0,
+      "y": 0.0,
+      "icon": {
+        "id": "irons_spellbooks:diamond_spell_book",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7A355E9483E683E4",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5C348734669C840D",
+          "type": "item",
+          "item": {
+            "id": "irons_spellbooks:legendary_ink",
+            "count": 1
+          }
+        }
+      ],
+      "dependencies": [
+        "52511019E8988DC7",
+        "7253541A3887D9D2",
+        "6A5AAC485873885D"
+      ],
+      "shape": "gear"
+    }
+  ]
+}

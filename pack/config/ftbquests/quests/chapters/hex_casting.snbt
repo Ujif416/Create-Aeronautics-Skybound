@@ -1,0 +1,679 @@
+{
+  "id": "75779831ACCC2756",
+  "group": "42FF8AD4DA2D7AFA",
+  "filename": "hex_casting",
+  "order_index": 1,
+  "icon": {
+    "id": "hexcasting:staff/oak",
+    "count": 1
+  },
+  "quests": [
+    {
+      "id": "54FEF1496B363895",
+      "x": 0.0,
+      "y": 0.0,
+      "icon": {
+        "id": "hexcasting:book",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7F4810A65C01E5D9",
+          "type": "item",
+          "item": {
+            "id": "hexcasting:book",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7516A42E2D68CB84",
+          "type": "item",
+          "item": {
+            "id": "minecraft:amethyst_shard",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "52E5A7E62958E3AE"
+      ]
+    },
+    {
+      "id": "6D49D4EE3078FA00",
+      "x": 2.5,
+      "y": 0.0,
+      "icon": {
+        "id": "hexcasting:staff/oak",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "749E4B78B64B230E",
+          "type": "item",
+          "item": {
+            "id": "hexcasting:amethyst_dust",
+            "count": 1
+          },
+          "consume_items": false,
+          "count": 4
+        }
+      ],
+      "rewards": [
+        {
+          "id": "500A084F983EC9BD",
+          "type": "item",
+          "item": {
+            "id": "minecraft:amethyst_shard",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "54FEF1496B363895"
+      ]
+    },
+    {
+      "id": "61831E1D9E229BAC",
+      "x": 5.0,
+      "y": 0.0,
+      "icon": {
+        "id": "hexcasting:staff/oak",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "563FA2AA88AC6FA4",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7CFD3E34B60F9C72",
+          "type": "xp",
+          "xp": 35
+        }
+      ],
+      "dependencies": [
+        "6D49D4EE3078FA00"
+      ]
+    },
+    {
+      "id": "57878D5647B7B9AC",
+      "x": 7.5,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:compass",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5188BDEAD7425794",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5359ABCBC2526CAE",
+          "type": "xp",
+          "xp": 35
+        }
+      ],
+      "dependencies": [
+        "61831E1D9E229BAC"
+      ]
+    },
+    {
+      "id": "6525074F3148EE24",
+      "x": 10.0,
+      "y": 0.0,
+      "icon": {
+        "id": "hexcasting:abacus",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5D5F8B625A09C3FC",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "68C5333634A51F26",
+          "type": "xp",
+          "xp": 40
+        }
+      ],
+      "dependencies": [
+        "57878D5647B7B9AC"
+      ]
+    },
+    {
+      "id": "68AB4D1E9B21263B",
+      "x": 12.5,
+      "y": 0.0,
+      "icon": {
+        "id": "hexcasting:amethyst_dust",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "729E4E13B3EC99B9",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "571658466E240DEC",
+          "type": "xp",
+          "xp": 40
+        }
+      ],
+      "dependencies": [
+        "6525074F3148EE24"
+      ]
+    },
+    {
+      "id": "6158F111BFF1F1ED",
+      "x": 15.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:spyglass",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "76124CCB0F2AA11F",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "566675CD30F7B80C",
+          "type": "xp",
+          "xp": 45
+        }
+      ],
+      "dependencies": [
+        "57878D5647B7B9AC",
+        "68AB4D1E9B21263B"
+      ]
+    },
+    {
+      "id": "5346E2B4EDF32CBC",
+      "x": 17.5,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:arrow",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7689ADA6D77AA5AC",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "65551EF2EA17BD72",
+          "type": "xp",
+          "xp": 45
+        }
+      ],
+      "dependencies": [
+        "6158F111BFF1F1ED"
+      ]
+    },
+    {
+      "id": "56A9202777EEB7CE",
+      "x": 20.0,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:lantern",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6902456CB780B30B",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "710D3C0DA982130C",
+          "type": "item",
+          "item": {
+            "id": "hexcasting:amethyst_dust",
+            "count": 1
+          },
+          "count": 6
+        }
+      ],
+      "dependencies": [
+        "5346E2B4EDF32CBC"
+      ]
+    },
+    {
+      "id": "6C0EEDE8CA6453C3",
+      "x": 22.5,
+      "y": 0.0,
+      "icon": {
+        "id": "minecraft:shield",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7C9B8D20AFB7F593",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5FBA11D32330B434",
+          "type": "item",
+          "item": {
+            "id": "minecraft:bread",
+            "count": 1
+          },
+          "count": 6
+        }
+      ],
+      "dependencies": [
+        "56A9202777EEB7CE"
+      ]
+    },
+    {
+      "id": "6B0BFBD5F8035386",
+      "x": 17.5,
+      "y": -2.0,
+      "icon": {
+        "id": "minecraft:feather",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5453D624DBBAE363",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "54AE6D37456298C9",
+          "type": "xp",
+          "xp": 45
+        }
+      ],
+      "dependencies": [
+        "68AB4D1E9B21263B",
+        "6158F111BFF1F1ED"
+      ]
+    },
+    {
+      "id": "71455429332359D4",
+      "x": 12.5,
+      "y": 2.0,
+      "icon": {
+        "id": "hexcasting:focus",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "55EED84EC000E25D",
+          "type": "item",
+          "item": {
+            "id": "hexcasting:focus",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "50AAEF947CF63E38",
+          "type": "item",
+          "item": {
+            "id": "minecraft:amethyst_shard",
+            "count": 1
+          },
+          "count": 4
+        }
+      ],
+      "dependencies": [
+        "6525074F3148EE24"
+      ]
+    },
+    {
+      "id": "71477D472A6A3472",
+      "x": 15.0,
+      "y": 2.0,
+      "icon": {
+        "id": "hexcasting:focus",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7E3EAA9F25D70D99",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7A94D2E4AE57BAEA",
+          "type": "xp",
+          "xp": 50
+        }
+      ],
+      "dependencies": [
+        "71455429332359D4"
+      ]
+    },
+    {
+      "id": "51FC66179CBF46DC",
+      "x": 17.5,
+      "y": 2.0,
+      "icon": {
+        "id": "hexcasting:scroll",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6565F5EBB4CC586C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6B2A4350B06E875F",
+          "type": "xp",
+          "xp": 60
+        }
+      ],
+      "dependencies": [
+        "71477D472A6A3472"
+      ]
+    },
+    {
+      "id": "7107E457533079D9",
+      "x": 20.0,
+      "y": 2.0,
+      "icon": {
+        "id": "hexcasting:charged_amethyst",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "5A9AAE8B264EAF2C",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "610AFB09ADFD6057",
+          "type": "item",
+          "item": {
+            "id": "hexcasting:charged_amethyst",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "51FC66179CBF46DC"
+      ]
+    },
+    {
+      "id": "70F1051B5E0F272E",
+      "x": 22.5,
+      "y": 2.0,
+      "icon": {
+        "id": "hexcasting:directrix/boolean",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "6BEAC732FB598149",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5E81F2F9AD418BCD",
+          "type": "xp",
+          "xp": 70
+        }
+      ],
+      "dependencies": [
+        "7107E457533079D9",
+        "6C0EEDE8CA6453C3"
+      ]
+    },
+    {
+      "id": "584B6B8F4FCD5A94",
+      "x": 25.0,
+      "y": 3.5,
+      "icon": {
+        "id": "hexcasting:slate",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "54C192EC1A3B7BEC",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "665E3D8C09869754",
+          "type": "xp",
+          "xp": 70
+        }
+      ],
+      "dependencies": [
+        "7107E457533079D9",
+        "70F1051B5E0F272E"
+      ],
+      "optional": true
+    },
+    {
+      "id": "541BB2AD72B148A6",
+      "x": 17.5,
+      "y": 4.0,
+      "icon": {
+        "id": "hexcasting:spellbook",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "615606D75AF4F3E9",
+          "type": "item",
+          "item": {
+            "id": "hexcasting:spellbook",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "7D155DFE53C28A8B",
+          "type": "item",
+          "item": {
+            "id": "hexcasting:amethyst_dust",
+            "count": 1
+          },
+          "count": 6
+        }
+      ],
+      "dependencies": [
+        "71477D472A6A3472"
+      ]
+    },
+    {
+      "id": "653F9E71EFB29B04",
+      "x": 22.5,
+      "y": 4.0,
+      "icon": {
+        "id": "hexcasting:trinket",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7FE681CA5BCBF2A4",
+          "type": "item",
+          "item": {
+            "id": "hexcasting:cypher",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B7901CF2161CFEF",
+          "type": "item",
+          "item": {
+            "id": "hexcasting:charged_amethyst",
+            "count": 1
+          },
+          "count": 2
+        }
+      ],
+      "dependencies": [
+        "7107E457533079D9"
+      ]
+    },
+    {
+      "id": "6B203D7131545476",
+      "x": 20.0,
+      "y": 5.5,
+      "icon": {
+        "id": "hexcasting:akashic_bookshelf",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "753D601DF664CA83",
+          "type": "item",
+          "item": {
+            "id": "hexcasting:akashic_bookshelf",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "5B70A81A774452A1",
+          "type": "item",
+          "item": {
+            "id": "hexcasting:amethyst_dust",
+            "count": 1
+          },
+          "count": 6
+        }
+      ],
+      "dependencies": [
+        "541BB2AD72B148A6"
+      ],
+      "optional": true
+    },
+    {
+      "id": "78B5C6A41930A381",
+      "x": 25.0,
+      "y": 2.0,
+      "icon": {
+        "id": "hexcasting:impetus/rightclick",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7E99C5131F4DDCE3",
+          "type": "item",
+          "item": {
+            "id": "hexcasting:impetus/rightclick",
+            "count": 1
+          },
+          "consume_items": false
+        }
+      ],
+      "rewards": [
+        {
+          "id": "77CB1240A9CC77B8",
+          "type": "item",
+          "item": {
+            "id": "hexcasting:slate",
+            "count": 1
+          },
+          "count": 8
+        }
+      ],
+      "dependencies": [
+        "7107E457533079D9",
+        "653F9E71EFB29B04"
+      ]
+    },
+    {
+      "id": "61C5724D72EC05F7",
+      "x": 27.5,
+      "y": 3.5,
+      "icon": {
+        "id": "hexcasting:ancient_scroll_paper",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "7A531751926E8846",
+          "type": "advancement",
+          "advancement": "hexcasting:enlightenment",
+          "criterion": ""
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6B0B83C38058A7CC",
+          "type": "xp",
+          "xp": 120
+        }
+      ],
+      "dependencies": [
+        "78B5C6A41930A381"
+      ],
+      "optional": true
+    },
+    {
+      "id": "6646EE25720722FE",
+      "x": 27.5,
+      "y": 1.0,
+      "icon": {
+        "id": "hexcasting:artifact",
+        "count": 1
+      },
+      "tasks": [
+        {
+          "id": "529E42A5A8E8B1FF",
+          "type": "checkmark"
+        }
+      ],
+      "rewards": [
+        {
+          "id": "6FC21508BDD62183",
+          "type": "item",
+          "item": {
+            "id": "hexcasting:ancient_colorizer",
+            "count": 1
+          }
+        }
+      ],
+      "dependencies": [
+        "70F1051B5E0F272E",
+        "653F9E71EFB29B04",
+        "78B5C6A41930A381"
+      ],
+      "shape": "gear"
+    }
+  ]
+}

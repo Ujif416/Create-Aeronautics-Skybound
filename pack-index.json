@@ -3486,6 +3486,11 @@
       "sha256": "cc59fb1039726fda3ab1eb69b06d9b9aebb7496604ea579cfb735bc5377e7825"
     },
     {
+      "path": "config/ftbchunks-client.snbt",
+      "size": 93,
+      "sha256": "a5c77f85ec7ed5bea8dc658a5907b0eba84deaafc5e5fed93465f4f3bdd28b59"
+    },
+    {
       "path": "config/ftblibrary-client.snbt",
       "size": 1651,
       "sha256": "4a98161835ae188156dbc1f1015287c0c17aa91db082a083ba6a505de99923f1"
@@ -4159,11 +4164,6 @@
       "path": "config/offroad-server.toml",
       "size": 1167,
       "sha256": "d5f0ed8390618c769d9cb40a77df04779b7bbe636343b753c1ed6f92d325ae2b"
-    },
-    {
-      "path": "config/openpartiesandclaims-server.toml",
-      "size": 53275,
-      "sha256": "c6775bdb55cca0c8861c7b84e1a2bc5790874ae33617ed1afe9ecd5bc3837179"
     },
     {
       "path": "config/paraglider-common.toml",
@@ -5061,6 +5061,11 @@
       "sha256": "7f1e58be2cf7db18181869804bb09823ee93a4ea863d560036e8a05954bcf806"
     },
     {
+      "path": "defaultconfigs/ftbchunks-world.snbt",
+      "size": 222,
+      "sha256": "f6cd9ce5d00bc44629b825a39c974c88de72ed9e112c32d226eb174c9e6d9efb"
+    },
+    {
       "path": "kubejs/client_scripts/main.js",
       "size": 155,
       "sha256": "de956708c2c368efa8ff72ea23f49ae7596fa5427b9ec5ec42bcf7250d4a76ba"
@@ -5379,11 +5384,6 @@
       "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
       "size": 726853,
       "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810"
-    },
-    {
-      "path": "mods/JourneyPAC-neoforge-1.21-1.1.7.jar",
-      "size": 31752,
-      "sha256": "6a0c6f05d2abdcb088aaf296bbdec9ba324e4ce087127b1b28ff3e973a150327"
     },
     {
       "path": "mods/JustEnoughProfessions-neoforge-1.21.1-4.0.5.jar",
@@ -6346,6 +6346,11 @@
       "sha256": "d232020cd52323d90b4611b2e919ae64f5f10031bc0c428a26ea8a5de30149c7"
     },
     {
+      "path": "mods/ftb-chunks-neoforge-2101.1.24.jar",
+      "size": 671431,
+      "sha256": "4fd569936a0dc966e114d92d98277baec6c9b8337b215a30648b63f9cb860a1f"
+    },
+    {
       "path": "mods/ftb-library-neoforge-2101.1.40.jar",
       "size": 1643436,
       "sha256": "d97d8ae91b5049406f1bac5634ecbceafe7ff0f00e850047792deef4aec05d50"
@@ -6814,16 +6819,6 @@
       "path": "mods/oceansdelight-neoforge-1.0.4-1.21.1.jar",
       "size": 117108,
       "sha256": "30fec2263f77bcd4002995d9fc127a911c964317dbd0e3c54e348954d1722d38"
-    },
-    {
-      "path": "mods/open-parties-and-claims-neoforge-1.21.1-0.33.0.jar",
-      "size": 1903256,
-      "sha256": "77eadbbb7cbd7298d9a99070ebde552b765dd91bdad5054c9f845a17d2931765"
-    },
-    {
-      "path": "mods/open-parties-and-claims-neoforge-1.21.1-0.34.1.jar",
-      "size": 2051671,
-      "sha256": "55891dca028337ede5ac540aff8362ecf946c3e00ca39818485eed7636298f96"
     },
     {
       "path": "mods/owo-lib-neoforge-0.12.15.6-beta.1+1.21.jar",

@@ -1,0 +1,13 @@
+{
+  force_disable_minimap: true
+  claiming: {
+    max_claimed_chunks: 100
+  }
+  force_loading: {
+    max_force_loaded_chunks: 0
+  }
+  team_prop_defaults: {
+    def_fake_players: true
+    def_named_fake_players: true
+  }
+}

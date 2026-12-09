@@ -5066,19 +5066,44 @@
       "sha256": "f6cd9ce5d00bc44629b825a39c974c88de72ed9e112c32d226eb174c9e6d9efb"
     },
     {
+      "path": "kubejs/assets/arcanum/lang/en_us.json",
+      "size": 114,
+      "sha256": "7f6fd515f5ee334ccbff5df25a3a83a77082b0305d1d333cc36367c851b8dbbd"
+    },
+    {
+      "path": "kubejs/assets/arcanum/lang/ru_ru.json",
+      "size": 137,
+      "sha256": "4ccb326608accdd19f02fe7e401aacc5193c7418fb0ac05c428e3c76dbee5c4e"
+    },
+    {
+      "path": "kubejs/assets/arcanum/models/item/convergence_seal.json",
+      "size": 116,
+      "sha256": "d64da1fdac1c034baff5426a83357ce9b086ae7ec6866e7239b47f8f2ad8bb61"
+    },
+    {
+      "path": "kubejs/assets/arcanum/textures/item/convergence_seal.png",
+      "size": 202,
+      "sha256": "cd056ed213ee05226f903be88fef1e5d40917e380f53c73b89add2b9e8d0fd54"
+    },
+    {
+      "path": "kubejs/assets/arcanum/textures/mob_effect/unbound_path.png",
+      "size": 227,
+      "sha256": "19938fe49dfba392faee28fa294e1104db83af530a311db7c788b0f8e9d2fb23"
+    },
+    {
       "path": "kubejs/client_scripts/main.js",
       "size": 155,
       "sha256": "de956708c2c368efa8ff72ea23f49ae7596fa5427b9ec5ec42bcf7250d4a76ba"
     },
     {
       "path": "kubejs/server_scripts/01_factions_and_islands.js",
-      "size": 82574,
-      "sha256": "dc32f8f3b85b31427af605fee2a125e861dd2706455e877b3758a36349c4d8a4"
+      "size": 92086,
+      "sha256": "4f499bcb78ef5b713d0a23438a49718f9c6d199de9bcb0105631f31c308eade5"
     },
     {
       "path": "kubejs/startup_scripts/main.js",
-      "size": 214,
-      "sha256": "020e162142705d086e9234c5a0bb9ac60c2ff78c9e1a3b39fb5677924e369db3"
+      "size": 606,
+      "sha256": "46dba024ecfda01dc652ce149bd0b833bbddde819b1a97490a9bc30a06b0410b"
     },
     {
       "path": "mods/AI-Improvements-1.21-0.5.3.jar",

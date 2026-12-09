@@ -28,6 +28,10 @@ try {
   CuriosApi = null;
 }
 
+var MCEquipmentSlot = Java.loadClass('net.minecraft.world.entity.EquipmentSlot');
+var MCMobEffects = Java.loadClass('net.minecraft.world.effect.MobEffects');
+var MCMobEffectInstance = Java.loadClass('net.minecraft.world.effect.MobEffectInstance');
+
 // ---------- 1. РАЗДЕЛЕНИЕ МОДОВ ПО ФРАКЦИЯМ ----------
 
 var MAGE_MODS = {
@@ -52,8 +56,7 @@ var MAGE_MODS = {
   elementalmaces: true,
   epicpowerbracelets: true,
   rpg_potions: true,
-  potion_blending: true,
-  disenchanting_table: true
+  potion_blending: true
 };
 
 var TECH_MODS = {
@@ -63,7 +66,6 @@ var TECH_MODS = {
   simulated: true,
   offroad: true,
   aeroworks: true,
-  aeronauticscovers: true,
   aerocali: true,
   aeroclaims: true,
   aeronautics_dyeable_components: true,
@@ -81,6 +83,7 @@ var TECH_MODS = {
   createoreexcavation: true,
   createpropulsion: true,
   create_hypertube: true,
+  create_power_loader: true,
   create_submarine: true,
   create_abyss: true,
   create_high_seas: true,
@@ -90,7 +93,6 @@ var TECH_MODS = {
   interiors: true,
   sliceanddice: true,
   trading_floor: true,
-  copycats: true,
   powergrid: true,
   tfmg: true,
   createthrusters: true,
@@ -112,8 +114,10 @@ var TECH_MODS = {
   securitycraft: true
 };
 
-// Природные руды/камни/слитки/пластины/полуфабрикаты (AlmostUnified) — общие для обеих фракций
+// Природные руды/камни/слитки/пластины/полуфабрикаты (AlmostUnified) и все заполняемые блоки (Copycat / Covers) — нейтральные для всех игроков
 var NEUTRAL_WORLDGEN_PATTERNS = [
+  /^[a-z0-9_]+:.*copycat.*$/,
+  /^aeronauticscovers:[a-z0-9_]+$/,
   /^create:(limestone|asurine|crimsite|ochrum|veridium|scoria|scorchia|cut_|polished_cut_|layered_|small_.*_brick|sturdy_sheet|unprocessed_obsidian_sheet)/,
   /^(create|createaddition|modern_industrialization|tfmg|creatingspace|occultism|powah|createpropulsion):(deepslate_)?[a-z0-9_]+_ore(_deepslate|_poor|_dense)?$/,
   /^thaumaturge:(deepslate_)?ore_(amber|cinnabar|quartz)$/,
@@ -129,12 +133,20 @@ var NEUTRAL_WORLDGEN_PATTERNS = [
 // Магам доступны сборка корабля, левитит, оболочки, поворотные мачты парусов, рулевые адаптеры,
 // эфирно-ветряные и тепловые генераторы вращения (без заводских станков, дизеля, паровых котлов и пушек Техников).
 var SHARED_AIRSHIP_PATTERNS = [
-  /^simulated:(physics_assembler|honey_glue|merging_glue|steering_wheel|throttle_lever|navigation_table|contraption_diagram|rope_connector|rope_coupling|rope_winch|docking_connector|paired_docking_connector|altitude_sensor|velocity_sensor|gimbal_sensor|linked_typewriter|directional_linked_receiver|modulating_linked_receiver|swivel_bearing|directional_gearshift|analog_transmission|torsion_spring)$/,
-  /^simulated:[a-z_]+_(handle|nameplate|symmetric_sail)$/,
-  /^aeronautics:(levitite|pearlescent_levitite|end_stone_powder|adjustable_burner|propeller_bearing|gyroscopic_propeller_bearing|andesite_propeller)$/,
-  /^aeronautics:(white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black)_envelope$/,
-  /^createpropulsion:(solid_fuel_thruster|solid_burner|stirling_engine|tilt_adapter|advanced_tilt_adapter|wing|tempered_wing|copycat_wing|copycat_wing_8|copycat_wing_12|assembler_stick|assembly_gauge|auto_glue)$/,
-  /^create:(super_glue|windmill_bearing|mechanical_bearing|clockwork_bearing|white_sail|sail_frame|hand_crank|copper_valve_handle|[a-z_]+_valve_handle|shaft|cogwheel|large_cogwheel|gearbox|vertical_gearbox|clutch|gearshift|sequenced_gearshift|encased_chain_drive|adjustable_chain_gearshift)$/
+  /^simulated:(physics_assembler|honey_glue|merging_glue|steering_wheel|throttle_lever|navigation_table|contraption_diagram|rope_connector|rope_coupling|rope_winch|docking_connector|paired_docking_connector|altitude_sensor|velocity_sensor|gimbal_sensor|linked_typewriter|directional_linked_receiver|modulating_linked_receiver|swivel_bearing|swivel_bearing_link_block|directional_gearshift|analog_transmission|torsion_spring|redstone_accumulator|redstone_inductor|redstone_magnet|optical_sensor|laser_pointer|laser_sensor)$/,
+  /^simulated:[a-z_]+_(handle|nameplate|symmetric_sail|portable_engine)$/,
+  /^aeronautics:(levitite|pearlescent_levitite|end_stone_powder|adjustable_burner|steam_vent|propeller_bearing|gyroscopic_propeller_bearing|wooden_propeller|andesite_propeller|smart_propeller|aviators_goggles)$/,
+  /^aeronautics:(white|orange|magenta|light_blue|yellow|lime|pink|gray|light_gray|cyan|purple|blue|brown|green|red|black)_envelope(_encased_shaft)?$/,
+  /^createpropulsion:(solid_fuel_thruster|redstone_transmission|redstone_converter|reaction_wheel|tilt_adapter|advanced_tilt_adapter|wing|tempered_wing|assembler_stick|assembly_gauge|auto_glue)$/,
+  /^aeroworks:gyroscope$/,
+  // Сиденья и кресла — общие для обеих фракций (посадка на кораблях и базах)
+  /^create:[a-z_]+_seat$/,
+  /^interiors:[a-z_]+_(chair|floor_chair)$/,
+  // Кинетика, ремни, управление скоростью, радиопульт пилота, приборы и обшивка корпуса кораблей
+  /^create:(super_glue|belt_connector|belt|windmill_bearing|mechanical_bearing|clockwork_bearing|white_sail|sail_frame|hand_crank|copper_valve_handle|[a-z_]+_valve_handle|shaft|cogwheel|large_cogwheel|gearbox|vertical_gearbox|clutch|gearshift|sequenced_gearshift|encased_chain_drive|adjustable_chain_gearshift|rotation_speed_controller|analog_lever|redstone_link|linked_controller|lectern_controller|powered_latch|powered_toggle_latch|pulse_repeater|pulse_extender|pulse_timer|nixie_tube|[a-z_]+_nixie_tube|speedometer|stressometer|linear_chassis|secondary_linear_chassis|radial_chassis|sticker)$/,
+  /^create:(andesite|brass|copper)_(casing|scaffolding|ladder|bars|door)$/,
+  /^create:(andesite|brass)_encased_(shaft|cogwheel|large_cogwheel)$/,
+  /^create:(metal_girder|industrial_iron_block|framed_glass|framed_glass_pane|horizontal_framed_glass|vertical_framed_glass|[a-z_]+_window|[a-z_]+_window_pane)$/
 ];
 
 var VALID_FACTION_ISLANDS = {
@@ -290,9 +302,32 @@ function removeSelectorStars(player) {
   }
 }
 
+var MCResourceLocation = Java.loadClass('net.minecraft.resources.ResourceLocation');
+var UNBOUND_PATH_DURATION_TICKS = 12000; // 10 минут снятия ограничений фракций
+
+function getUnboundPathEffectHolder() {
+  try {
+    var opt = MCBuiltInRegistries.MOB_EFFECT.getHolder(MCResourceLocation.parse('arcanum:unbound_path'));
+    if (opt && opt.isPresent()) return opt.get();
+  } catch (e) {}
+  return null;
+}
+
+function hasUnboundPathEffect(player) {
+  if (!player) return false;
+  var holder = getUnboundPathEffectHolder();
+  if (!holder) return false;
+  try {
+    return player.hasEffect(holder);
+  } catch (e) {
+    return false;
+  }
+}
+
 function isForbiddenForPlayer(player, stack) {
   if (!player || !stack || stack.isEmpty()) return false;
   if ((player.isCreative() || player.isSpectator()) && !player.stages.has('enforce_in_creative')) return false;
+  if (hasUnboundPathEffect(player)) return false;
   var itemFaction = getStackFaction(stack);
   if (!itemFaction) return false;
   var playerFaction = getPlayerFaction(player);
@@ -300,33 +335,25 @@ function isForbiddenForPlayer(player, stack) {
   return playerFaction !== itemFaction;
 }
 
-// ---------- 2. ВЫБРОС ЧУЖИХ ПРЕДМЕТОВ ИЗ ИНВЕНТАРЯ ----------
+// ---------- 2. ТОРГОВО-ТРОФЕЙНЫЙ РЕЖИМ ИНВЕНТАРЯ (СВОБОДНОЕ ХРАНЕНИЕ, ЗАПРЕТ ПРИМЕНЕНИЯ И КРАФТА) ----------
 
 var lastWarnTick = {};
 
-function notifyEjection(player, itemFaction, playerFaction) {
+function notifyActionBlocked(player, itemFaction, playerFaction) {
   var uuid = '' + player.uuid;
   var now = Date.now();
   var prev = lastWarnTick[uuid] || 0;
-  if (now - prev < 1800) return;
+  if (now - prev < 1500) return;
   lastWarnTick[uuid] = now;
 
   if (playerFaction === 'none') {
-    player.setStatusMessage(Text.of('§e⚖ Сначала выберите сторону (клавиша H или ПКМ звездой), чтобы держать фракционные предметы!'));
+    player.setStatusMessage(Text.of('§e⚖ Сначала выберите сторону (клавиша H или ПКМ звездой), чтобы применять фракционные предметы!'));
   } else if (playerFaction === 'mage') {
-    player.setStatusMessage(Text.of('§d✦ Магическая аура отвергает механизмы Техников! Предмет выпал из инвентаря.'));
+    player.setStatusMessage(Text.of('§d✦ Механизм Техников: применять и крафтить нельзя §7(можно хранить и продавать Техникам)'));
   } else {
-    player.setStatusMessage(Text.of('§6⚙ Артефакт Магов нестабилен в руках Техника! Предмет выпал из инвентаря.'));
+    player.setStatusMessage(Text.of('§6⚙ Артефакт Магов: применять и крафтить нельзя §7(можно хранить и продавать Магам)'));
   }
-  player.server.runCommandSilent('playsound minecraft:entity.item.break master ' + player.username + ' ~ ~ ~ 0.45 1.35');
-}
-
-function dropStackSafely(player, stack) {
-  var copy = stack.copy();
-  var ent = player.drop(copy, false);
-  if (ent) {
-    ent.setPickUpDelay(60);
-  }
+  player.server.runCommandSilent('playsound minecraft:block.note_block.bass master ' + player.username + ' ~ ~ ~ 0.45 0.75');
 }
 
 function sweepPlayerInventory(player) {
@@ -340,118 +367,53 @@ function sweepPlayerInventory(player) {
 
   if ((player.isCreative() || player.isSpectator()) && !player.stages.has('enforce_in_creative')) return;
 
-  var ejectedFaction = null;
-  var changed = false;
+  // Хранение и переноска чужих предметов и трофеев полностью разрешены!
+  // Тихо очищаем только авто-выдаваемые стартовые гайд-книги чужой фракции.
   var silentChanged = false;
-
   var inv = player.getInventory();
   var size = inv.getContainerSize();
   for (var i = 0; i < size; i++) {
     var stack = inv.getItem(i);
-    if (!stack || stack.isEmpty()) continue;
+    if (!stack || stack.isEmpty() || !isAutoGuidebook(stack)) continue;
     var itemFaction = getStackFaction(stack);
-    if (!itemFaction) continue;
-    if (playerFaction === 'none' || playerFaction !== itemFaction) {
-      if (isAutoGuidebook(stack)) {
-        // Авто-выдаваемые руководства чужой фракции (MI Guidebook у Магов, Hex-блокнот у Техников)
-        // тихо убираем без выброса на пол и без звукового спама после смерти!
-        stack.setCount(0);
-        try { inv.removeItemNoUpdate(i); } catch (e0) {}
-        silentChanged = true;
-        continue;
-      }
-      var toDrop = stack.copy();
+    if (itemFaction && (playerFaction === 'none' || playerFaction !== itemFaction)) {
       stack.setCount(0);
-      try { inv.removeItemNoUpdate(i); } catch (e) {}
-      dropStackSafely(player, toDrop);
-      ejectedFaction = itemFaction;
-      changed = true;
+      try { inv.removeItemNoUpdate(i); } catch (e0) {}
+      silentChanged = true;
     }
   }
 
-  if (player.containerMenu) {
-    var carried = player.containerMenu.getCarried();
-    if (carried && !carried.isEmpty()) {
-      var carriedFaction = getStackFaction(carried);
-      if (carriedFaction && (playerFaction === 'none' || playerFaction !== carriedFaction)) {
-        if (isAutoGuidebook(carried)) {
-          carried.setCount(0);
-          silentChanged = true;
-        } else {
-          var carriedCopy = carried.copy();
-          carried.setCount(0);
-          dropStackSafely(player, carriedCopy);
-          ejectedFaction = carriedFaction;
-          changed = true;
-        }
-      }
-    }
-  }
-
-  if (CuriosApi) {
-    try {
-      var opt = CuriosApi.getCuriosInventory(player);
-      if (opt && opt.isPresent()) {
-        var handler = opt.get();
-        var curiosMap = handler.getCurios();
-        var iter = curiosMap.values().iterator();
-        while (iter.hasNext()) {
-          var stacksHandler = iter.next();
-          var stacks = stacksHandler.getStacks();
-          var slots = stacks.getSlots();
-          for (var s = 0; s < slots; s++) {
-            var cStack = stacks.getStackInSlot(s);
-            if (!cStack || cStack.isEmpty()) continue;
-            var cFaction = getStackFaction(cStack);
-            if (cFaction && (playerFaction === 'none' || playerFaction !== cFaction)) {
-              if (isAutoGuidebook(cStack)) {
-                cStack.setCount(0);
-                silentChanged = true;
-                continue;
-              }
-              var cCopy = cStack.copy();
-              cStack.setCount(0);
-              dropStackSafely(player, cCopy);
-              ejectedFaction = cFaction;
-              changed = true;
-            }
-          }
-        }
-      }
-    } catch (e) {}
-  }
-
-  if (changed || silentChanged) {
+  if (silentChanged) {
     try { player.inventoryMenu.broadcastChanges(); } catch (e) {}
-  }
-  if (changed) {
-    notifyEjection(player, ejectedFaction, playerFaction);
   }
 }
 
-PlayerEvents.inventoryChanged(function(event) {
-  if (!event.player || event.player.level.isClientSide()) return;
-  if (isForbiddenForPlayer(event.player, event.item)) {
-    sweepPlayerInventory(event.player);
+function applyTechPassivePerks(player) {
+  if (!player || !player.isAlive() || getPlayerFaction(player) !== 'tech') return;
+
+  // Разовая авто-довыдача Кузнечного молота и Полевых бинтов действующим и новым Техникам
+  // (Сами эффекты ПНВ очков в HEAD/Curios/Accessories, Спешки I и Экзоброни теперь выдаёт FactionRules.java)
+  if (!player.stages.has('tech_arsenal_bonus_v1')) {
+    player.stages.add('tech_arsenal_bonus_v1');
+    giveStackDirect(player, 'createdieselgenerators:hammer', 1);
+    giveStackDirect(player, 'pneumaticcraft:bandage', 8);
+    try { player.inventoryMenu.broadcastChanges(); } catch (eb) {}
+    player.tell(Text.of('§6⚙ Гильдия Инженеров выдала вам §fКузнечный молот§6 (ковка листов вручную) и §f8 Полевых бинтов§6!'));
   }
-});
+}
 
 PlayerEvents.tick(function(event) {
   var player = event.player;
   if (!player || player.level.isClientSide()) return;
-  if (player.age % 10 === 0) {
+  if (player.age % 20 === 0) {
     sweepPlayerInventory(player);
+  }
+  if (player.age % 40 === 0) {
+    applyTechPassivePerks(player);
   }
   if (player.age > 80 && player.age % 900 === 0 && getPlayerFaction(player) === 'none') {
     giveSelectorStarIfMissing(player);
     sendChooseChatPrompt(player);
-  }
-});
-
-ItemEvents.canPickUp(function(event) {
-  if (!event.player || event.player.level.isClientSide()) return;
-  if (isForbiddenForPlayer(event.player, event.item)) {
-    event.cancel();
   }
 });
 
@@ -464,8 +426,22 @@ ItemEvents.rightClicked(function(event) {
     event.cancel();
     return;
   }
+  if (event.item && ('' + event.item.id) === 'arcanum:convergence_seal') {
+    var holder = getUnboundPathEffectHolder();
+    if (holder) {
+      player.addEffect(new MCMobEffectInstance(holder, UNBOUND_PATH_DURATION_TICKS, 0, false, true, true));
+      if (!player.isCreative()) {
+        event.item.shrink(1);
+      }
+      player.server.runCommandSilent('playsound minecraft:block.beacon.activate master ' + player.username + ' ~ ~ ~ 0.9 1.15');
+      player.setStatusMessage(Text.of('§d✦ §6⚙ Эффект «Вне Фракций» активен на §e10 минут§f!'));
+      player.tell(Text.of('§d✦ §6⚙ Печать Равновесия активирована! §fОграничения Магов и Техников временно сняты на §e10 минут§f.'));
+      event.cancel();
+      return;
+    }
+  }
   if (isForbiddenForPlayer(player, event.item)) {
-    sweepPlayerInventory(player);
+    notifyActionBlocked(player, getStackFaction(event.item), getPlayerFaction(player));
     event.cancel();
   }
 });
@@ -477,9 +453,10 @@ BlockEvents.placed(function(event) {
   var blockFaction = getItemIdFaction(blockId);
   if (!blockFaction) return;
   if ((player.isCreative() || player.isSpectator()) && !player.stages.has('enforce_in_creative')) return;
+  if (hasUnboundPathEffect(player)) return;
   var pFaction = getPlayerFaction(player);
   if (pFaction === 'none' || pFaction !== blockFaction) {
-    notifyEjection(player, blockFaction, pFaction);
+    notifyActionBlocked(player, blockFaction, pFaction);
     event.cancel();
   }
 });
@@ -507,10 +484,36 @@ ServerEvents.tags('item', function(event) {
   console.info('[Arcanum & Machina] Размечено предметов: Маги=' + mageList.length + ', Техники=' + techList.length + ', Общее кораблестроение=' + sharedShipList.length);
 });
 
+ServerEvents.tags('block', function(event) {
+  var mageBlocks = [];
+  var techBlocks = [];
+  var sharedBlocks = [];
+  var iter = MCBuiltInRegistries.BLOCK.keySet().iterator();
+  while (iter.hasNext()) {
+    var id = '' + iter.next();
+    if (isSharedAirshipItem(id)) {
+      sharedBlocks.push(id);
+      continue;
+    }
+    var f = getItemIdFaction(id);
+    if (f === 'mage') mageBlocks.push(id);
+    else if (f === 'tech') techBlocks.push(id);
+  }
+  if (mageBlocks.length > 0) event.add('arcanum:mage_only', mageBlocks);
+  if (techBlocks.length > 0) event.add('arcanum:tech_only', techBlocks);
+  if (sharedBlocks.length > 0) event.add('arcanum:shared_airship', sharedBlocks);
+});
+
 ItemEvents.modifyTooltips(function(event) {
-  event.add('#arcanum:mage_only', [Text.of('§d✦ Путь Арканы §8— §7Только для Магов')]);
-  event.add('#arcanum:tech_only', [Text.of('§6⚙ Путь Механики §8— §7Только для Техников')]);
+  event.add('#arcanum:mage_only', [Text.of('§d✦ Путь Арканы §8— §7Применение и крафт: Маги §8(торговля свободна)')]);
+  event.add('#arcanum:tech_only', [Text.of('§6⚙ Путь Механики §8— §7Применение и крафт: Техники §8(торговля свободна)')]);
   event.add('#arcanum:shared_airship', [Text.of('§b⛵ Небесное Кораблестроение §8— §7Доступно Магам и Техникам')]);
+  event.add('arcanum:convergence_seal', [
+    Text.of('§d✦ §6⚙ Артефакт Сопряжения Путей'),
+    Text.of('§7ПКМ: накладывает эффект §e«Вне Фракций» §7на §f10 минут§7.'),
+    Text.of('§7Временно снимает все ограничения Магов и Техников.'),
+    Text.of('§8Выпадает с боссов мира и измерений.')
+  ]);
 });
 
 // Рецепты Магических Дирижаблей из компонентов Ars Nouveau (чтобы Маги строили небесные галеоны без механизмов Create)
@@ -585,18 +588,8 @@ ServerEvents.recipes(function(event) {
     }
   ).id('arcanum:arcane_adjustable_burner');
 
-  // 6. Магический реактивный ускоритель на твёрдом топливе (активируется сигналом редстоуна/рычагом без валов)
-  event.shaped(
-    Item.of('createpropulsion:solid_fuel_thruster', 2),
-    ['OGO', 'FAF', 'OSO'],
-    {
-      O: 'minecraft:obsidian',
-      G: 'minecraft:gold_ingot',
-      F: 'ars_nouveau:fire_essence',
-      A: 'ars_nouveau:air_essence',
-      S: 'ars_nouveau:source_gem_block'
-    }
-  ).id('arcanum:arcane_solid_fuel_thruster');
+  // 6. Реактивный ускоритель solid_fuel_thruster переведён в промышленную монополию Техников:
+  // Маги могут покупать готовые ускорители у Техников и устанавливать на свои корабли!
 
   // 7. Штурвал и рычаг тяги из архдревесины
   event.shaped(
@@ -752,30 +745,29 @@ ServerEvents.recipes(function(event) {
     }
   ).id('arcanum:arcane_white_sail');
 
-  // Генератор вращения №2: Эфирно-тепловой двигатель Стирлинга + жаровня под него
+  // Генератор вращения №2: Портативный двигатель для судов Магов (заменяет двигатель Стирлинга; красится в любой цвет)
   event.shaped(
-    Item.of('createpropulsion:solid_burner', 1),
-    ['ISI', 'DFD', 'DDD'],
+    Item.of('simulated:red_portable_engine', 1),
+    ['ISI', 'BFB', 'PHP'],
     {
       I: 'create:iron_sheet',
       S: 'ars_nouveau:source_gem',
-      D: 'minecraft:polished_deepslate',
-      F: 'ars_nouveau:fire_essence'
-    }
-  ).id('arcanum:arcane_solid_burner');
-
-  event.shaped(
-    Item.of('createpropulsion:stirling_engine', 1),
-    ['BSB', 'IFI', 'PHP'],
-    {
       B: 'create:brass_sheet',
-      S: 'ars_nouveau:source_gem',
-      I: 'create:iron_sheet',
       F: 'ars_nouveau:fire_essence',
-      P: 'minecraft:piston',
+      P: 'minecraft:blast_furnace',
       H: 'create:shaft'
     }
-  ).id('arcanum:arcane_stirling_engine');
+  ).id('arcanum:arcane_portable_engine');
+
+  // Ремни для передачи вращения на кораблях Магов (помимо ванильного рецепта из 6 сушёной ламинарии)
+  event.shaped(
+    Item.of('create:belt_connector', 2),
+    ['FFF', 'LLL'],
+    {
+      F: 'ars_nouveau:magebloom_fiber',
+      L: 'minecraft:leather'
+    }
+  ).id('arcanum:arcane_belt_connector');
 
   // Генератор вращения №3: Ручной ворот и штурвальный вентиль для точного доворота мачт
   event.shaped(
@@ -927,6 +919,193 @@ ServerEvents.recipes(function(event) {
       S: 'ars_nouveau:source_gem'
     }
   ).id('arcanum:arcane_propeller');
+
+  // ---------- 12. УПРАВЛЕНИЕ СКОРОСТЬЮ, ПУЛЬТ ПИЛОТА И СТАБИЛИЗАЦИЯ КОРАБЛЯ МАГОВ ----------
+
+  // Аналоговый рычаг плавной тяги (0..15)
+  event.shaped(
+    Item.of('create:analog_lever', 1),
+    [' S ', ' R ', 'PPP'],
+    {
+      S: 'minecraft:stick',
+      R: 'minecraft:redstone',
+      P: 'ars_nouveau:archwood_planks'
+    }
+  ).id('arcanum:arcane_analog_lever');
+
+  // Редстоун-трансмиссия (плавная смена скорости и реверса винта от сигнала рычага/пульта)
+  event.shaped(
+    Item.of('createpropulsion:redstone_transmission', 1),
+    [' B ', 'RGR', ' S '],
+    {
+      B: 'create:brass_sheet',
+      R: 'minecraft:redstone',
+      G: 'create:gearbox',
+      S: 'ars_nouveau:source_gem'
+    }
+  ).id('arcanum:arcane_redstone_transmission');
+
+  // Регулируемый цепной привод (вариатор скорости Create без электронных ламп)
+  event.shapeless(
+    Item.of('create:adjustable_chain_gearshift', 1),
+    ['create:encased_chain_drive', 'ars_nouveau:source_gem', 'minecraft:redstone', 'minecraft:quartz']
+  ).id('arcanum:arcane_adjustable_chain_gearshift');
+
+  // Регулятор скорости вращения Create — общий крафт для ВСЕХ фракций (Магов и Техников)
+  event.shaped(
+    Item.of('create:rotation_speed_controller', 1),
+    [' B ', 'GCG', 'RSR'],
+    {
+      B: 'create:brass_sheet',
+      G: 'create:golden_sheet',
+      C: 'create:large_cogwheel',
+      R: 'minecraft:redstone',
+      S: 'create:brass_casing'
+    }
+  ).id('arcanum:shared_rotation_speed_controller');
+
+  // Беспроводной передатчик сигнала и пульт пилота (управление с кресла или кафедры)
+  event.shaped(
+    Item.of('create:redstone_link', 2),
+    [' T ', 'BSB', 'PPP'],
+    {
+      T: 'minecraft:redstone_torch',
+      B: 'create:brass_sheet',
+      S: 'ars_nouveau:source_gem',
+      P: 'ars_nouveau:archwood_planks'
+    }
+  ).id('arcanum:arcane_redstone_link');
+
+  event.shaped(
+    Item.of('create:linked_controller', 1),
+    ['UUU', 'BLB', 'PPP'],
+    {
+      U: 'minecraft:stone_button',
+      B: 'create:brass_sheet',
+      L: 'create:redstone_link',
+      P: 'ars_nouveau:archwood_planks'
+    }
+  ).id('arcanum:arcane_linked_controller');
+
+  // Интегратор и индуктор плавного газа для кнопочного управления тягой
+  event.shaped(
+    Item.of('simulated:redstone_accumulator', 1),
+    [' R ', 'BSQ', 'PPP'],
+    {
+      R: 'minecraft:repeater',
+      B: 'create:brass_sheet',
+      S: 'ars_nouveau:source_gem',
+      Q: 'minecraft:quartz',
+      P: 'ars_nouveau:archwood_planks'
+    }
+  ).id('arcanum:arcane_redstone_accumulator');
+
+  event.shaped(
+    Item.of('simulated:redstone_inductor', 1),
+    [' C ', 'BSQ', 'PPP'],
+    {
+      C: 'minecraft:comparator',
+      B: 'create:brass_sheet',
+      S: 'ars_nouveau:source_gem',
+      Q: 'minecraft:quartz',
+      P: 'ars_nouveau:archwood_planks'
+    }
+  ).id('arcanum:arcane_redstone_inductor');
+
+  // Приборы кабины (спидометр оборотов и индикатор тяги)
+  event.shaped(
+    Item.of('create:speedometer', 1),
+    [' M ', 'PCP', ' S '],
+    {
+      M: 'minecraft:compass',
+      P: 'ars_nouveau:archwood_planks',
+      C: 'create:cogwheel',
+      S: 'ars_nouveau:source_gem'
+    }
+  ).id('arcanum:arcane_speedometer');
+
+  event.shaped(
+    Item.of('create:nixie_tube', 4),
+    [' G ', 'GAG', 'BSB'],
+    {
+      G: 'minecraft:glass',
+      A: 'minecraft:amethyst_shard',
+      B: 'create:brass_sheet',
+      S: 'ars_nouveau:source_gem'
+    }
+  ).id('arcanum:arcane_nixie_tube');
+
+  // Простейший деревянный пропеллер, винт изменяемого шага, клапан купола, проходной вал и гироскоп
+  event.shaped(
+    Item.of('aeronautics:wooden_propeller', 2),
+    [' P ', 'PSP', ' P '],
+    {
+      P: 'ars_nouveau:archwood_planks',
+      S: 'create:shaft'
+    }
+  ).id('arcanum:arcane_wooden_propeller');
+
+  event.shaped(
+    Item.of('aeronautics:smart_propeller', 1),
+    [' B ', 'BPB', ' S '],
+    {
+      B: 'create:brass_sheet',
+      P: 'aeronautics:andesite_propeller',
+      S: 'ars_nouveau:source_gem'
+    }
+  ).id('arcanum:arcane_smart_propeller');
+
+  event.shaped(
+    Item.of('aeronautics:steam_vent', 1),
+    ['CBC', 'PAP', 'CBC'],
+    {
+      C: 'create:copper_sheet',
+      B: 'minecraft:iron_bars',
+      P: 'ars_nouveau:archwood_planks',
+      A: 'ars_nouveau:air_essence'
+    }
+  ).id('arcanum:arcane_steam_vent');
+
+  event.shapeless(
+    Item.of('aeronautics:purple_envelope_encased_shaft', 1),
+    ['aeronautics:purple_envelope', 'create:shaft']
+  ).id('arcanum:arcane_purple_envelope_shaft');
+
+  event.shapeless(
+    Item.of('aeronautics:magenta_envelope_encased_shaft', 1),
+    ['aeronautics:magenta_envelope', 'create:shaft']
+  ).id('arcanum:arcane_magenta_envelope_shaft');
+
+  event.shaped(
+    Item.of('aeroworks:gyroscope', 1),
+    ['BGB', 'ACA', 'BSB'],
+    {
+      B: 'create:brass_sheet',
+      G: 'minecraft:gold_ingot',
+      A: 'ars_nouveau:air_essence',
+      C: 'minecraft:compass',
+      S: 'ars_nouveau:source_gem'
+    }
+  ).id('arcanum:arcane_gyroscope');
+
+  // Каркасные шасси для крепления лопастей и парусов
+  event.shaped(
+    Item.of('create:linear_chassis', 6),
+    [' I ', 'PPP', ' I '],
+    {
+      I: 'minecraft:iron_nugget',
+      P: 'ars_nouveau:archwood_planks'
+    }
+  ).id('arcanum:arcane_linear_chassis');
+
+  event.shaped(
+    Item.of('create:radial_chassis', 6),
+    [' P ', 'IPI', ' P '],
+    {
+      I: 'minecraft:iron_nugget',
+      P: 'ars_nouveau:archwood_planks'
+    }
+  ).id('arcanum:arcane_radial_chassis');
 });
 
 // ---------- 4. СИСТЕМА 5 ОСТРОВОВ (1 НЕЙТРАЛЬНЫЙ + 2 МАГИ + 2 ТЕХНИКИ) ----------
@@ -1567,7 +1746,29 @@ function grantStarterKit(player, faction) {
     try { player.give(Item.of('create:goggles', 1)); } catch (e) {}
     try { player.give(Item.of('create:andesite_alloy', 8)); } catch (e) {}
     try { player.give(Item.of('modern_industrialization:guidebook', 1)); } catch (e) {}
+    grantTechExpeditionBonus(player);
   }
+}
+
+function giveStackDirect(player, itemId, count) {
+  try {
+    var st = Item.of(itemId, count || 1);
+    if (!player.addItem(st) && !st.isEmpty()) {
+      player.give(st);
+    }
+  } catch (e) {
+    console.error('[Arcanum & Machina] giveStackDirect error: ' + e);
+  }
+}
+
+function grantTechExpeditionBonus(player) {
+  if (!player || player.stages.has('tech_expedition_kit_v1')) return false;
+  player.stages.add('tech_expedition_kit_v1');
+  giveStackDirect(player, 'createoreexcavation:vein_finder', 1);
+  giveStackDirect(player, 'create:potato_cannon', 1);
+  giveStackDirect(player, 'minecraft:baked_potato', 32);
+  try { player.inventoryMenu.broadcastChanges(); } catch (e2) {}
+  return true;
 }
 
 function openFactionSelectionGUI(player, forceAllowChange) {

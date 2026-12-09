@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogRevision": "arcanum-1.1.5",
+  "catalogRevision": "arcanum-1.1.6",
   "servers": [
     {
       "id": "create-skybound",
@@ -47,11 +47,11 @@
         "version": "21.1.268"
       },
       "java": 21,
-      "packRevision": "arcanum-1.1.5",
+      "packRevision": "arcanum-1.1.6",
       "pack": {
         "repository": "Ujif416/Create-Aeronautics-Skybound",
-        "commit": "d7d04d941d2c26a5ddd1972936b75fa83da61ae0",
-        "indexSha256": "5ffaa3afd36e858915f2b4062fb101f7fcc80f54b69c1b1367f51e444a24057c",
+        "commit": "53876b6bad6d68b80fa5ecfb1594bea7a64d0ef3",
+        "indexSha256": "e71c8e0c908961c9c9dc7517018b1256ed6db90f0d7c16bc4ac3249cc3f44677",
         "exclude": []
       }
     }

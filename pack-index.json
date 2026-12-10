@@ -5136,6 +5136,11 @@
       "sha256": "17c42bb6dd5c0d820fe090e1bb5959578cd5ab7b70caf98a2a59b319fcc7e1ba"
     },
     {
+      "path": "mods/ApothicEnchanting-1.21.1-1.6.4.jar",
+      "size": 5422885,
+      "sha256": "aff9837f45c1c981d47a9e60b780c37a151ef881937faf5f72092895104c8bbb"
+    },
+    {
       "path": "mods/Aquaculture-1.21.1-2.7.21.jar",
       "size": 605949,
       "sha256": "45f00f9059838b2fecc988861111d8b3d4613a5f1b3688a8dbfa8655751b85bb"
@@ -5149,6 +5154,11 @@
       "path": "mods/Audio Improvements v2.0.2 (NeoForge 1.21.1).jar",
       "size": 69616,
       "sha256": "0fc83f10f0b834a09a81434fb51689228afba1c0a4336873436114ede49dac83"
+    },
+    {
+      "path": "mods/AutoTranslation-1.6.0+mc1.21.1-neoforge.jar",
+      "size": 266860,
+      "sha256": "3bdbe3c2f7191df890bd4ab846e9d00c622adeb250532287bf1a0e2c01930729"
     },
     {
       "path": "mods/BEB-NeoForge-1.21-6.0.0.jar",
@@ -5421,6 +5431,11 @@
       "sha256": "59e08ac615eef60c5688aa7588915d3f3e9f7b5f5ad15aea87f666d4cad69e5a"
     },
     {
+      "path": "mods/LivingWind-NeoForge-1.21.1-v1.4.0.jar",
+      "size": 20324930,
+      "sha256": "ce0c7dbdad57723b7041daf5b72539251fd7e6de74f15598dcaac24d18edfe71"
+    },
+    {
       "path": "mods/Measurements-neoforge-1.21.1-3.0.3.jar",
       "size": 47632,
       "sha256": "3ee0f9888139687128ff07651202a188ac459ff22e26c47468f122307c1c0a75"
@@ -5469,11 +5484,6 @@
       "path": "mods/MultiArrowEffects-Neoforge-1.21.1-1.0.0.jar",
       "size": 14476,
       "sha256": "1506c7786f0d0579a82951171a8036de7af081f0db72fd15b217e64467fe2c98"
-    },
-    {
-      "path": "mods/MutantMonsters-v21.1.1-1.21.1-NeoForge.jar",
-      "size": 1346730,
-      "sha256": "1e20340a6642dcd6e43399292825f8cd84a079e0b917e36cf7341e787b626a4f"
     },
     {
       "path": "mods/MyNethersDelight-1.21.1-1.10.4.1.jar",
@@ -6056,6 +6066,11 @@
       "sha256": "81f192bb53888e01f87a82eaac2f261c93715f2221dbcf5d8a8d414f912f75ef"
     },
     {
+      "path": "mods/create-riftborne-1.21.1-1.0.0-beta.6.jar",
+      "size": 3085936,
+      "sha256": "5c441671aa09479f6de30136557c9b1b4d838245a05b8e5f9a3bf0c4c44f3232"
+    },
+    {
       "path": "mods/create_aeronautics_automated_logistics-0.7.0.jar",
       "size": 1766088,
       "sha256": "a7f1519f19b54363de387381e0e37192e0a5929c5f72d8e778425c1a39496956"
@@ -6084,6 +6099,11 @@
       "path": "mods/create_hypertube-0.6.0-NEOFORGE.jar",
       "size": 546142,
       "sha256": "7bdb8979c7ff7d3b29f7a23771b6ae4870a6dcb7ce2e4a3214fdd6059aacace8"
+    },
+    {
+      "path": "mods/create_radar-5.1.3-1.21.1.jar",
+      "size": 5736688,
+      "sha256": "f06300fe8a5e663720f38944094b2f367d6912e15a4e1c6c0daf4369cb6d2c25"
     },
     {
       "path": "mods/create_sky_village-0.0.38 NeoForge 1.21.1.jar",
@@ -6916,6 +6936,11 @@
       "sha256": "5317fe131954accbe884b079f75713d6f9024b291085314d6c23b3a697fc2771"
     },
     {
+      "path": "mods/rarcompat-1.21-0.9.7.jar",
+      "size": 451470,
+      "sha256": "fcbe35d8d6c44f72dcf467deb54c5fb9e5d6be725a79413f9f45354460553149"
+    },
+    {
       "path": "mods/reeses-sodium-options-neoforge-2.2.4+mc1.21.1.jar",
       "size": 258894,
       "sha256": "e4c86cad7c86c3601261441c0282571dc6b1ebeb41b694c11eb58b2becb90b51"
@@ -6924,6 +6949,16 @@
       "path": "mods/refurbished_furniture-neoforge-1.21.1-1.0.22.jar",
       "size": 7133477,
       "sha256": "953a7840261eb79959769a97caa60cba2ee141700a4cbe208825268327136bdf"
+    },
+    {
+      "path": "mods/relics-1.21.1-0.10.7.8.jar",
+      "size": 2753166,
+      "sha256": "024f63a0706a94fbb4dff5fb6534500817f72751a0e16577fe117e510b056e5c"
+    },
+    {
+      "path": "mods/reliquified_ars_nouveau-1.21.1-0.6.1.jar",
+      "size": 1079396,
+      "sha256": "35589debf65b4e458b6218c9894eea088b08239bf5028d65c7c4bf0f74cea388"
     },
     {
       "path": "mods/resourcefulconfig-neoforge-1.21-3.0.11.jar",
@@ -6949,6 +6984,11 @@
       "path": "mods/ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar",
       "size": 76369,
       "sha256": "cc509060833736fb650aa4c36b1ce33a7eeeb9ca6e9f8e80a7c951c9e7487b24"
+    },
+    {
+      "path": "mods/royal-variations-[NeoForge]_1.21.1_2.0.6.jar",
+      "size": 784864,
+      "sha256": "958ed1f9395bdfd8747078855722ac6b1dfb6acf3192e36f594f717d936f7d29"
     },
     {
       "path": "mods/rusticdelight-neoforge-1.21-1.7.1.jar",
@@ -7149,6 +7189,11 @@
       "path": "mods/unlocked_typing-merged-1.21.1-3.0.1.jar",
       "size": 331453,
       "sha256": "babb85db6fa8746af79d3a7cbc838cbf1c24c69cbe6b710892ca5e332b5ade1a"
+    },
+    {
+      "path": "mods/unlockedvoidsea-1.1.0.jar",
+      "size": 51057,
+      "sha256": "ff234ff219d890e4ec9be586991f37f2cec0453b7ed13a63e269ccac7b998d9b"
     },
     {
       "path": "mods/veinmining-neoforge-5.0.0-beta.2+1.21.jar",

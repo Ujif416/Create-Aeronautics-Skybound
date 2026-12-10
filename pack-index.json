@@ -6,6 +6,11 @@
   "java": 21,
   "files": [
     {
+      "path": "AutoTranslation/settings.json",
+      "size": 704,
+      "sha256": "54937fe4cea0b49601f995bb68af62cb9606327ec89af1716426838cff34ba36"
+    },
+    {
       "path": "config/Better_Sword_Trims.toml",
       "size": 775,
       "sha256": "743154fd45eeeed75f3606803efa150d4e086ddb1dd1a64eaee1a9248afe7c85"

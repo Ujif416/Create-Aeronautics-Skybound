@@ -58,8 +58,6 @@ var MAGE_MODS = {
   rpg_potions: true,
   potion_blending: true,
   relics: true,
-  rarcompat: true,
-  artifacts: true,
   reliquified_ars_nouveau: true,
   apothic_enchanting: true
 };

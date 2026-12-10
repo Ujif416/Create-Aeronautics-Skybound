@@ -56,7 +56,12 @@ var MAGE_MODS = {
   elementalmaces: true,
   epicpowerbracelets: true,
   rpg_potions: true,
-  potion_blending: true
+  potion_blending: true,
+  relics: true,
+  rarcompat: true,
+  artifacts: true,
+  reliquified_ars_nouveau: true,
+  apothic_enchanting: true
 };
 
 var TECH_MODS = {
@@ -87,6 +92,8 @@ var TECH_MODS = {
   create_submarine: true,
   create_abyss: true,
   create_high_seas: true,
+  create_radar: true,
+  create_riftborne: true,
   creatingspace: true,
   cyberspace: true,
   escalated: true,
@@ -124,6 +131,9 @@ var NEUTRAL_WORLDGEN_PATTERNS = [
   /^tickinghours:(cherry_petal|golden_thread|dreamdust)$/,
   /^pneumaticcraft:(copper_nugget|wheat_flour|sourdough|oil_bucket|vegetable_oil_bucket)$/,
   /^powah:(uraninite_raw|uraninite)$/,
+  /^create_riftborne:(diurnal|nocturnal|dimming|gloaming|corrupted_diurnal)_end_stone(_bricks|_brick_slab|_brick_stairs|_brick_wall|_spikes|_noctite_ore)?$/,
+  /^create_riftborne:chiseled_(diurnal|nocturnal)_end_stone_bricks$/,
+  /^create_riftborne:(raw_noctite|noctite_ingot|noctite_nugget|corrupted_cluster|corrupted_shard)$/,
   /^(create|createaddition|modern_industrialization|tfmg|creatingspace|occultism|powah|createpropulsion):(raw|crushed_raw)_[a-z0-9_]+$/,
   /^(create|createaddition|modern_industrialization|tfmg|creatingspace|occultism|createpropulsion):(?!.*pressure_plate)[a-z0-9_]+_(ingot|nugget|dust|tiny_dust|sheet|plate|curved_plate|rod|wire|ring)$/,
   /^(create|createaddition|modern_industrialization|tfmg|creatingspace|occultism|powah|createpropulsion):(raw_)?(zinc|brass|tin|silver|lead|nickel|aluminum|bauxite|uranium|uraninite|cobalt|platinum|tungsten|titanium|iridium|antimony|bronze|steel|electrum|invar|cupronickel|constantan|mithril|salt|sulfur|lignite_coal)_(block|storage_block)$/

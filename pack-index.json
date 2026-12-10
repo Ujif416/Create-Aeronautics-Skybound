@@ -5097,8 +5097,8 @@
     },
     {
       "path": "kubejs/server_scripts/01_factions_and_islands.js",
-      "size": 92086,
-      "sha256": "4f499bcb78ef5b713d0a23438a49718f9c6d199de9bcb0105631f31c308eade5"
+      "size": 92578,
+      "sha256": "cb50dbbe042a661c04ce0fc5c7610bc8f159761f3208724fc4801417722eb0b0"
     },
     {
       "path": "kubejs/startup_scripts/main.js",

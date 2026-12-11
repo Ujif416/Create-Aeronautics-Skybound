@@ -489,6 +489,30 @@ ServerEvents.tags('item', function(event) {
   if (mageList.length > 0) event.add('arcanum:mage_only', mageList);
   if (techList.length > 0) event.add('arcanum:tech_only', techList);
   if (sharedShipList.length > 0) event.add('arcanum:shared_airship', sharedShipList);
+
+  // Возвращаем слоты 10 артефактов из Artifacts, которые rarcompat перенёс в charm/bracelet/head
+  var restoredBeltArtifacts = [
+    'artifacts:cloud_in_a_bottle',
+    'artifacts:crystal_heart',
+    'artifacts:obsidian_skull',
+    'artifacts:antidote_vessel',
+    'artifacts:universal_attractor',
+    'artifacts:chorus_totem',
+    'artifacts:warp_drive'
+  ];
+  event.add('artifacts:slot/belt', restoredBeltArtifacts);
+  event.remove('artifacts:slot/charm', restoredBeltArtifacts);
+
+  var restoredHandsArtifacts = [
+    'artifacts:withered_bracelet',
+    'artifacts:onion_ring'
+  ];
+  event.add('artifacts:slot/hands', restoredHandsArtifacts);
+  event.remove('curios:bracelet', restoredHandsArtifacts);
+
+  event.add('artifacts:slot/all', 'artifacts:whoopee_cushion');
+  event.remove('artifacts:slot/head', 'artifacts:whoopee_cushion');
+
   console.info('[Arcanum & Machina] Размечено предметов: Маги=' + mageList.length + ', Техники=' + techList.length + ', Общее кораблестроение=' + sharedShipList.length);
 });
 

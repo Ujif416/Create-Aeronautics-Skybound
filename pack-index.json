@@ -5926,6 +5926,11 @@
       "sha256": "19e88d40da2b6a114c2b808f7fb469d96e66a5379df0a8a43fcb7834498b3e76"
     },
     {
+      "path": "mods/bosslike-ender-dragon-1.6.1-1.21.1-neoforge.jar",
+      "size": 733903,
+      "sha256": "4b02d0dd07482dea2ca167cb2728f2048fab3d4c6b87e6036906862cde6c0a1b"
+    },
+    {
       "path": "mods/bountiful-neoforge-8.0.0-beta.2.jar",
       "size": 721006,
       "sha256": "dca5e0af724e3076b3d950b7ec88cf63c509435cf41371a6e1c7c306cb6a7e51"

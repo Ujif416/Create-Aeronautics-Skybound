@@ -6276,6 +6276,11 @@
       "sha256": "026b132dcde0423b34819a41c6fac5cbe8f9880953b3ce9009fc77db2714b888"
     },
     {
+      "path": "mods/emi-1.1.24+1.21.1+neoforge.jar",
+      "size": 1111538,
+      "sha256": "b68691f94f0727fc517cac2ab55bd6658d1179cc8cc715fe610b60c37469bc4c"
+    },
+    {
       "path": "mods/emotecraft-for-MC1.21.1-2.4.12-neoforge.jar",
       "size": 861829,
       "sha256": "8cff63e900acd55bb39d41978cc2a70a974e326e2038c30ff20ccfde4c953a43"

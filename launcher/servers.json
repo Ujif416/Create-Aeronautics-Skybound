@@ -50,8 +50,8 @@
       "packRevision": "arcanum-1.1.14",
       "pack": {
         "repository": "Ujif416/Create-Aeronautics-Skybound",
-        "commit": "234e52a5c29d17b1fb1ca1323d20b639893cfc62",
-        "indexSha256": "742ecaf6c1ea3325af0387bf40d89deaf9e6d44b0b1c5163dffe54177ef9c187",
+        "commit": "ed9948a95a1c457919b7fbdb873060e2efdecb8c",
+        "indexSha256": "562da1f758fe8b9a47b3e40e09915d3be68baeb57ae412e6e147d42c0d37f957",
         "exclude": []
       }
     }

@@ -5102,8 +5102,8 @@
     },
     {
       "path": "kubejs/startup_scripts/main.js",
-      "size": 2958,
-      "sha256": "f90183f56cd97b76e2635dfd904e8cd0531bb7585e5fda3b6aa9f0679d82d637"
+      "size": 2412,
+      "sha256": "9e904019eee591aa02ff586517b2db1ce71187f1e4bb2b51eeb26420ba62321b"
     },
     {
       "path": "mods/AI-Improvements-1.21-0.5.3.jar",

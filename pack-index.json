@@ -5241,6 +5241,11 @@
       "sha256": "45f00f9059838b2fecc988861111d8b3d4613a5f1b3688a8dbfa8655751b85bb"
     },
     {
+      "path": "mods/arcanum_echoes-0.3.2.jar",
+      "size": 780878,
+      "sha256": "eca00af6937e40b288de04d11ba856fcf36791d59b31267087fe08e354b28430"
+    },
+    {
       "path": "mods/arcanum-machina-ui-1.0.0.jar",
       "size": 1336855,
       "sha256": "3c75177581d9b2364c5d7350fe43767b216ef109dc4cf39d8bcee54b3ec3cff2"

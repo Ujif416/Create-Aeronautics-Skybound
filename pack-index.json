@@ -5097,8 +5097,8 @@
     },
     {
       "path": "kubejs/server_scripts/01_factions_and_islands.js",
-      "size": 93420,
-      "sha256": "210c31954951644df22aa47760bbdb03063f13dad99ed412a2bfad8a4f5c4077"
+      "size": 93452,
+      "sha256": "f4d3ed4b4ede9da2f3276ce38d829e9dd60c234585cec927a8860a5d0443edb9"
     },
     {
       "path": "kubejs/startup_scripts/main.js",
@@ -5244,6 +5244,11 @@
       "path": "mods/arcanum_echoes-0.3.2.jar",
       "size": 780878,
       "sha256": "eca00af6937e40b288de04d11ba856fcf36791d59b31267087fe08e354b28430"
+    },
+    {
+      "path": "mods/arcanum_hexflight-1.0.0.jar",
+      "size": 4763,
+      "sha256": "b7fcad2860161264cf1a932922bc3692ca901355e5cc53363fcd90df7ddbe952"
     },
     {
       "path": "mods/arcanum-machina-ui-1.0.0.jar",

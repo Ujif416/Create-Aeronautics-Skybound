@@ -121,6 +121,7 @@ var TECH_MODS = {
 
 // Природные руды/камни/слитки/пластины/полуфабрикаты (AlmostUnified) и все заполняемые блоки (Copycat / Covers) — нейтральные для всех игроков
 var NEUTRAL_WORLDGEN_PATTERNS = [
+  /^create:powdered_obsidian$/,
   /^[a-z0-9_]+:.*copycat.*$/,
   /^aeronauticscovers:[a-z0-9_]+$/,
   /^create:(limestone|asurine|crimsite|ochrum|veridium|scoria|scorchia|cut_|polished_cut_|layered_|small_.*_brick|sturdy_sheet|unprocessed_obsidian_sheet)/,

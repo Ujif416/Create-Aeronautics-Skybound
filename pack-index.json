@@ -3491,6 +3491,11 @@
       "sha256": "1b52c048c5ba416aba137a8175bd7ff5457a461375d4f7091c1e4f9de1c8d3eb"
     },
     {
+      "path": "config/ftbquests/quests/chapters/imbalance.snbt",
+      "size": 2438,
+      "sha256": "68fce3d0659704b40a28a26aadb3442ceb460f3b9a893d6394ad0bafa57f792c"
+    },
+    {
       "path": "config/ftbquests/quests/chapters/irons_spellbooks.snbt",
       "size": 14476,
       "sha256": "e6c653378b6354f3e6256b00652076edcc8c8f3a3002ddcd7d628336d00f39d7"
@@ -3509,6 +3514,16 @@
       "path": "config/ftbquests/quests/chapters/occult.snbt",
       "size": 13735,
       "sha256": "c74bea18cb29a33f1a800ba9a12d98d3bc830f3e8a77e44ac515af535624be0b"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/rift_mage.snbt",
+      "size": 1503,
+      "sha256": "ef1e87d35b17ab8f3657f6064a06b16f682c6c336037fb75b9176f788708d46e"
+    },
+    {
+      "path": "config/ftbquests/quests/chapters/rift_tech.snbt",
+      "size": 1496,
+      "sha256": "e6332a03be337c32ae84e2594b898d4c8b56612e558145f19272697ba4e41f99"
     },
     {
       "path": "config/ftbquests/quests/chapters/start.snbt",
@@ -3532,8 +3547,8 @@
     },
     {
       "path": "config/ftbquests/quests/lang/ru_ru.snbt",
-      "size": 218182,
-      "sha256": "a7e68bc571947b22a56a415f84f21f154d2694084ece6c0878a2f5558a951d40"
+      "size": 224236,
+      "sha256": "28eb72f1fe62f3cbebf035b798753e9e38f8cde588fdaece67733b17d6cf5b46"
     },
     {
       "path": "config/ftbteams-server.snbt",
@@ -5241,9 +5256,9 @@
       "sha256": "45f00f9059838b2fecc988861111d8b3d4613a5f1b3688a8dbfa8655751b85bb"
     },
     {
-      "path": "mods/arcanum_echoes-0.3.2.jar",
-      "size": 780878,
-      "sha256": "eca00af6937e40b288de04d11ba856fcf36791d59b31267087fe08e354b28430"
+      "path": "mods/arcanum_echoes-0.7.0.jar",
+      "size": 1071494,
+      "sha256": "d2e7be15f75b4f09439debf9ae71483f7bcb03800c2a26dc16409e17c2f8ce40"
     },
     {
       "path": "mods/arcanum_hexflight-1.0.0.jar",

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogRevision": "arcanum-1.1.23",
+  "catalogRevision": "arcanum-1.1.23-routes",
   "servers": [
     {
       "id": "create-skybound",
@@ -35,6 +35,7 @@
     },
     {
       "id": "arcanum-machina",
+      "millidaHost": "arcanumandmachina.millida.host",
       "name": "Arcanum & Machina",
       "description": "Маги против Техников — биомные парящие континенты, раздельные пути Арканы и Механики, воздушные корабли.",
       "address": {

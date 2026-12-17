@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogRevision": "arcanum-1.1.22",
+  "catalogRevision": "arcanum-1.1.23",
   "servers": [
     {
       "id": "create-skybound",
@@ -38,7 +38,7 @@
       "name": "Arcanum & Machina",
       "description": "Маги против Техников — биомные парящие континенты, раздельные пути Арканы и Механики, воздушные корабли.",
       "address": {
-        "host": "nightfall.vanilla.men",
+        "host": "arcanumandmachina.msk.millida.host",
         "port": 25565
       },
       "minecraft": "1.21.1",
@@ -47,11 +47,11 @@
         "version": "21.1.268"
       },
       "java": 21,
-      "packRevision": "arcanum-1.1.22",
+      "packRevision": "arcanum-1.1.23",
       "pack": {
         "repository": "Ujif416/Create-Aeronautics-Skybound",
-        "commit": "fdb729977309845c424f1779b0d76f0928d9cf59",
-        "indexSha256": "f7593917013a86f42b1358c97980dce80e79bbfa862797d53e0f029468347276",
+        "commit": "04ef4c40fd7618e7f669c1396e5e0d6d7277e911",
+        "indexSha256": "09e1fbbd590c5571d3d4d4741be8d7c3101bd93da2413a790075d9012b5d3b1c",
         "exclude": []
       }
     }

@@ -103,7 +103,7 @@ element {
 
 element {
   button_element_executable_block_identifier = b2200007-0000-4000-8000-000000000007-1795853000000
-  [executable_action_instance:b2200008-0000-4000-8000-000000000008-1795853000000][action_type:joinserver] = 195.58.152.32:25603
+  [executable_action_instance:b2200008-0000-4000-8000-000000000008-1795853000000][action_type:joinserver] = arcanumandmachina.msk.millida.host:25565
   [executable_block:b2200007-0000-4000-8000-000000000007-1795853000000][type:generic] = [executables:b2200008-0000-4000-8000-000000000008-1795853000000;]
   backgroundnormal = [source:local]/config/fancymenu/assets/arcanum/btn_server.png
   backgroundhovered = [source:local]/config/fancymenu/assets/arcanum/btn_server_hover.png

@@ -1,0 +1,282 @@
+{
+  "id": "5EA1700000000000",
+  "group": "76E2C9A9B7F98064",
+  "filename": "twelve_eyes",
+  "order_index": 2,
+  "icon": {
+    "id": "minecraft:end_portal_frame"
+  },
+  "default_hide_dependency_lines": true,
+  "default_quest_shape": "circle",
+  "images": [
+    {
+      "id": "5EA1700000000100",
+      "image": "moss_eyes:textures/gui/portal.png",
+      "x": 0.0,
+      "y": 0.0,
+      "width": 12.0,
+      "height": 12.0,
+      "order": -1,
+      "position_locked": true
+    }
+  ],
+  "quest_links": [],
+  "quests": [
+    {
+      "id": "5EA1700000000020",
+      "x": 0.0,
+      "y": 0.0,
+      "size": 1.4,
+      "shape": "circle",
+      "icon": {
+        "id": "minecraft:writable_book"
+      },
+      "tasks": [
+        {
+          "id": "5EA1700000000060",
+          "type": "checkmark"
+        }
+      ]
+    },
+    {
+      "id": "5EA1700000000001",
+      "x": 0.0,
+      "y": -2.89286,
+      "size": 1.12,
+      "shape": "circle",
+      "icon": {
+        "id": "endrem:guardian_eye"
+      },
+      "tasks": [
+        {
+          "id": "5EA1700000000041",
+          "type": "advancement",
+          "icon": {
+            "id": "endrem:guardian_eye"
+          },
+          "advancement": "moss_eyes:victory/abyss"
+        }
+      ]
+    },
+    {
+      "id": "5EA1700000000002",
+      "x": 1.44643,
+      "y": -2.50529,
+      "size": 1.12,
+      "shape": "circle",
+      "icon": {
+        "id": "endrem:nether_eye"
+      },
+      "tasks": [
+        {
+          "id": "5EA1700000000042",
+          "type": "advancement",
+          "icon": {
+            "id": "endrem:nether_eye"
+          },
+          "advancement": "moss_eyes:victory/flame"
+        }
+      ]
+    },
+    {
+      "id": "5EA1700000000003",
+      "x": 2.50529,
+      "y": -1.44643,
+      "size": 1.12,
+      "shape": "circle",
+      "icon": {
+        "id": "endrem:lost_eye"
+      },
+      "tasks": [
+        {
+          "id": "5EA1700000000043",
+          "type": "advancement",
+          "icon": {
+            "id": "endrem:lost_eye"
+          },
+          "advancement": "moss_eyes:victory/void"
+        }
+      ]
+    },
+    {
+      "id": "5EA1700000000004",
+      "x": 2.89286,
+      "y": -0.0,
+      "size": 1.12,
+      "shape": "circle",
+      "icon": {
+        "id": "endrem:wither_eye"
+      },
+      "tasks": [
+        {
+          "id": "5EA1700000000044",
+          "type": "advancement",
+          "icon": {
+            "id": "endrem:wither_eye"
+          },
+          "advancement": "moss_eyes:victory/forge"
+        }
+      ]
+    },
+    {
+      "id": "5EA1700000000005",
+      "x": 2.50529,
+      "y": 1.44643,
+      "size": 1.12,
+      "shape": "circle",
+      "icon": {
+        "id": "endrem:old_eye"
+      },
+      "tasks": [
+        {
+          "id": "5EA1700000000045",
+          "type": "advancement",
+          "icon": {
+            "id": "endrem:old_eye"
+          },
+          "advancement": "moss_eyes:victory/desert"
+        }
+      ]
+    },
+    {
+      "id": "5EA1700000000006",
+      "x": 1.44643,
+      "y": 2.50529,
+      "size": 1.12,
+      "shape": "circle",
+      "icon": {
+        "id": "endrem:corrupted_eye"
+      },
+      "tasks": [
+        {
+          "id": "5EA1700000000046",
+          "type": "advancement",
+          "icon": {
+            "id": "endrem:corrupted_eye"
+          },
+          "advancement": "moss_eyes:victory/machine"
+        }
+      ]
+    },
+    {
+      "id": "5EA1700000000007",
+      "x": 0.0,
+      "y": 2.89286,
+      "size": 1.12,
+      "shape": "circle",
+      "icon": {
+        "id": "endrem:cursed_eye"
+      },
+      "tasks": [
+        {
+          "id": "5EA1700000000047",
+          "type": "advancement",
+          "icon": {
+            "id": "endrem:cursed_eye"
+          },
+          "advancement": "moss_eyes:victory/frost"
+        }
+      ]
+    },
+    {
+      "id": "5EA1700000000008",
+      "x": -1.44643,
+      "y": 2.50529,
+      "size": 1.12,
+      "shape": "circle",
+      "icon": {
+        "id": "endrem:magical_eye"
+      },
+      "tasks": [
+        {
+          "id": "5EA1700000000048",
+          "type": "advancement",
+          "icon": {
+            "id": "endrem:magical_eye"
+          },
+          "advancement": "moss_eyes:victory/storm"
+        }
+      ]
+    },
+    {
+      "id": "5EA1700000000009",
+      "x": -2.50529,
+      "y": 1.44643,
+      "size": 1.12,
+      "shape": "circle",
+      "icon": {
+        "id": "endrem:cold_eye"
+      },
+      "tasks": [
+        {
+          "id": "5EA1700000000049",
+          "type": "advancement",
+          "icon": {
+            "id": "endrem:cold_eye"
+          },
+          "advancement": "moss_eyes:victory/ice"
+        }
+      ]
+    },
+    {
+      "id": "5EA170000000000A",
+      "x": -2.89286,
+      "y": 0.0,
+      "size": 1.12,
+      "shape": "circle",
+      "icon": {
+        "id": "endrem:black_eye"
+      },
+      "tasks": [
+        {
+          "id": "5EA170000000004A",
+          "type": "advancement",
+          "icon": {
+            "id": "endrem:black_eye"
+          },
+          "advancement": "moss_eyes:victory/corsair"
+        }
+      ]
+    },
+    {
+      "id": "5EA170000000000B",
+      "x": -2.50529,
+      "y": -1.44643,
+      "size": 1.12,
+      "shape": "circle",
+      "icon": {
+        "id": "endrem:evil_eye"
+      },
+      "tasks": [
+        {
+          "id": "5EA170000000004B",
+          "type": "advancement",
+          "icon": {
+            "id": "endrem:evil_eye"
+          },
+          "advancement": "moss_eyes:victory/knight"
+        }
+      ]
+    },
+    {
+      "id": "5EA170000000000C",
+      "x": -1.44643,
+      "y": -2.50529,
+      "size": 1.12,
+      "shape": "circle",
+      "icon": {
+        "id": "endrem:rogue_eye"
+      },
+      "tasks": [
+        {
+          "id": "5EA170000000004C",
+          "type": "advancement",
+          "icon": {
+            "id": "endrem:rogue_eye"
+          },
+          "advancement": "moss_eyes:victory/ash"
+        }
+      ]
+    }
+  ]
+}

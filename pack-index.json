@@ -72,8 +72,8 @@
     },
     {
       "path": "config/aether-client.toml",
-      "size": 3611,
-      "sha256": "512d528fd265749566dfee5a468e9afdb75f32015174e665e37dcd91e6d6e4be"
+      "size": 3609,
+      "sha256": "e85d9a539a89e59722be7a7252582d48d8c3873cd32d537afe7c14b871f269db"
     },
     {
       "path": "config/aether-common.toml",
@@ -3072,8 +3072,8 @@
     },
     {
       "path": "config/defaultoptions/keybindings.txt",
-      "size": 12137,
-      "sha256": "2e54fd21f57956a52b7d4a6caac628b018e42dabb098ef6fa485b4d065631a4a"
+      "size": 12224,
+      "sha256": "cc025688d8d800b942cf570e527441d02a30b9680b50bb016ebecd86c3f4094b"
     },
     {
       "path": "config/defaultoptions/options.txt",
@@ -3377,8 +3377,8 @@
     },
     {
       "path": "config/fancymenu/customization/fm_arcanum_title.txt",
-      "size": 15000,
-      "sha256": "f749a056dda71a5cc9178615b78c6bbda1bcb6c24054f3d8d3cdb4fcce4f071e"
+      "size": 15021,
+      "sha256": "4b74e12e407909eb04d68ab3033d6888ab022df0668fb4ff0d2d6a074dc00665"
     },
     {
       "path": "config/fancymenu/options.txt",
@@ -3491,11 +3491,6 @@
       "sha256": "1b52c048c5ba416aba137a8175bd7ff5457a461375d4f7091c1e4f9de1c8d3eb"
     },
     {
-      "path": "config/ftbquests/quests/chapters/imbalance.snbt",
-      "size": 2438,
-      "sha256": "68fce3d0659704b40a28a26aadb3442ceb460f3b9a893d6394ad0bafa57f792c"
-    },
-    {
       "path": "config/ftbquests/quests/chapters/irons_spellbooks.snbt",
       "size": 14476,
       "sha256": "e6c653378b6354f3e6256b00652076edcc8c8f3a3002ddcd7d628336d00f39d7"
@@ -3516,16 +3511,6 @@
       "sha256": "c74bea18cb29a33f1a800ba9a12d98d3bc830f3e8a77e44ac515af535624be0b"
     },
     {
-      "path": "config/ftbquests/quests/chapters/rift_mage.snbt",
-      "size": 1503,
-      "sha256": "ef1e87d35b17ab8f3657f6064a06b16f682c6c336037fb75b9176f788708d46e"
-    },
-    {
-      "path": "config/ftbquests/quests/chapters/rift_tech.snbt",
-      "size": 1496,
-      "sha256": "e6332a03be337c32ae84e2594b898d4c8b56612e558145f19272697ba4e41f99"
-    },
-    {
       "path": "config/ftbquests/quests/chapters/start.snbt",
       "size": 1614,
       "sha256": "9de08a5598d78454178def2e00d6e5bdd72b6d6e464074c023bbc62160f3f2a3"
@@ -3541,14 +3526,19 @@
       "sha256": "98aaa1a2063122ba391dbcf82dab61c0261809ecf4e920fd2dd368e185d54268"
     },
     {
+      "path": "config/ftbquests/quests/chapters/twelve_eyes.snbt",
+      "size": 6186,
+      "sha256": "899a5dab587c3d22dd6f89f13e5d649753abf45e7b37f934d0c87f1cd8e928eb"
+    },
+    {
       "path": "config/ftbquests/quests/data.snbt",
       "size": 164,
       "sha256": "4ffe92308f93d6456caec18c56dc1d0ad2a70a27713f13e0947baf49c767f999"
     },
     {
       "path": "config/ftbquests/quests/lang/ru_ru.snbt",
-      "size": 224236,
-      "sha256": "28eb72f1fe62f3cbebf035b798753e9e38f8cde588fdaece67733b17d6cf5b46"
+      "size": 240180,
+      "sha256": "2294d6798c7e3c13862669a6244431d0d59065ea99571319011dbd3b2998c653"
     },
     {
       "path": "config/ftbteams-server.snbt",
@@ -3624,11 +3614,6 @@
       "path": "config/hexal-client.toml",
       "size": 420,
       "sha256": "b894b8c4cce531c0b8dbb9ea59661d98864fd964338edfcbcb5202a2d09e34d1"
-    },
-    {
-      "path": "config/hexcasting-client-1.toml.bak",
-      "size": 575,
-      "sha256": "a30ca5a5e66cfb162b9b5b3a81cd525c0d8cc072b29eec8535f2a8b583afc26a"
     },
     {
       "path": "config/hexcasting-client.toml",
@@ -4104,11 +4089,6 @@
       "path": "config/neoforge-client.toml",
       "size": 578,
       "sha256": "d58d93e2c429410d0abf25507d1679f732e1023b03bb52414348efcf5cf3ddb0"
-    },
-    {
-      "path": "config/neoforge-common-1.toml.bak",
-      "size": 772,
-      "sha256": "fe878a2717a145cd890621eac5b3be1e1fd656f7ff9abc6e8d53f670d37474c4"
     },
     {
       "path": "config/neoforge-common.toml",
@@ -4997,13 +4977,8 @@
     },
     {
       "path": "config/voicechat/voicechat-client.properties",
-      "size": 5239,
-      "sha256": "272e09ebae394ea877d4969100a2a25e17a42c668156ee8a232a456dbfa69132"
-    },
-    {
-      "path": "config/voicechat/voicechat-server.properties",
-      "size": 3214,
-      "sha256": "e7b6b839259bf65f227fae9150d876a4722f2027abdda784622a8eb821eca7b8"
+      "size": 5064,
+      "sha256": "158bc94db628c8a9e8818d27ab63ad63ff10428794302c9fa692b2abd4dc6d90"
     },
     {
       "path": "config/voidtotem-common.toml",
@@ -5261,14 +5236,19 @@
       "sha256": "45f00f9059838b2fecc988861111d8b3d4613a5f1b3688a8dbfa8655751b85bb"
     },
     {
-      "path": "mods/arcanum_echoes-0.7.0.jar",
-      "size": 1071494,
-      "sha256": "d2e7be15f75b4f09439debf9ae71483f7bcb03800c2a26dc16409e17c2f8ce40"
+      "path": "mods/arcanum_eyes-0.3.0.jar",
+      "size": 1069124,
+      "sha256": "db5fd449d7807a27a0eb1c10de50f1dbea5ac9b72ca3a1be03159734b7ca4844"
     },
     {
       "path": "mods/arcanum_hexflight-1.0.0.jar",
       "size": 4763,
       "sha256": "b7fcad2860161264cf1a932922bc3692ca901355e5cc53363fcd90df7ddbe952"
+    },
+    {
+      "path": "mods/arcanum_playerfix-1.0.0.jar",
+      "size": 23209,
+      "sha256": "ce23bd7e43b6a4cc016a0027250b9638bb8923e763ea0e9775f069199c0b4dee"
     },
     {
       "path": "mods/arcanum-machina-ui-1.0.0.jar",
@@ -5309,11 +5289,6 @@
       "path": "mods/artifacts-neoforge-13.2.5.jar",
       "size": 1086922,
       "sha256": "e36a929420a0a616abdb28f5bbbdb866a426aa3bb78d1b39bc1183927c101ce6"
-    },
-    {
-      "path": "mods/astral_pillar-0.3.1.jar",
-      "size": 1164043,
-      "sha256": "95b14f72fd8748823ce92cbed72ce8f829e80e9685edc43dfffbc1d576bf72fa"
     },
     {
       "path": "mods/attributefix-neoforge-1.21.1-21.1.3.jar",
@@ -5671,6 +5646,11 @@
       "sha256": "81f192bb53888e01f87a82eaac2f261c93715f2221dbcf5d8a8d414f912f75ef"
     },
     {
+      "path": "mods/create-gunsmithing-1.21.1-1.4.9.jar",
+      "size": 1819221,
+      "sha256": "d9e00c7e9cc5dec11455d42dd0f6d78418ce2213c4740ca8bec6b1e0e73adf1d"
+    },
+    {
       "path": "mods/create-riftborne-1.21.1-1.0.0-beta.6.jar",
       "size": 3085936,
       "sha256": "5c441671aa09479f6de30136557c9b1b4d838245a05b8e5f9a3bf0c4c44f3232"
@@ -5704,6 +5684,11 @@
       "path": "mods/CreateDragonsPlus-1.11.9.jar",
       "size": 1085674,
       "sha256": "37f05a6775bbe811fe8c2833fa6289a1c704d0b25bdd5f239d343a5c6f62ed8a"
+    },
+    {
+      "path": "mods/CreateNumismatics-1.1.0+neoforge-mc1.21.1.jar",
+      "size": 1894517,
+      "sha256": "d33a33b46f923462ae6806a024851afaefa473ced0e95bf405f8ebc13abce767"
     },
     {
       "path": "mods/createoreexcavation-1.21-1.6.8.jar",
@@ -5909,6 +5894,11 @@
       "path": "mods/endersdelight-1.3.1.jar",
       "size": 152797,
       "sha256": "dbc7622fa6e3a7168e222ccd70eb1c37dfb71bf935efb5bae4dd60b06978ad48"
+    },
+    {
+      "path": "mods/endrem-neoforge-1.21.1-6.3.0.jar",
+      "size": 934349,
+      "sha256": "666898b9cb494b9806bb05fdd03e948c0bb2e500ea8da3922c2dd8a824d9dafe"
     },
     {
       "path": "mods/ends_delight-2.6.1+neoforge.1.21.1.jar",
@@ -6346,6 +6336,11 @@
       "sha256": "28867299e7a9f02cfd74e34745fdbbb073fe4887fddbc98fd6c1ed2e87b01482"
     },
     {
+      "path": "mods/L_Ender's Cataclysm 1.21.1-3.33.jar",
+      "size": 73375667,
+      "sha256": "371956d0c2e3b56729ee93b955e936875d210e372fe734cdb74326d89ef79875"
+    },
+    {
       "path": "mods/lambdynamiclights-4.8.11+1.21.1.jar",
       "size": 2023375,
       "sha256": "913b0358b1031828f1e060ea0ee361232dc2a1c82464f488a0a920739ce7c763"
@@ -6369,6 +6364,11 @@
       "path": "mods/letsdo-wildernature-neoforge-1.1.4.jar",
       "size": 2110757,
       "sha256": "abbfd7b517d09adbc99e94c785299748e568ad59fb9be632c80832d3b9c51f84"
+    },
+    {
+      "path": "mods/lionfishapi-3.1.jar",
+      "size": 91596,
+      "sha256": "aeebf0692650afbbc78259c0d4e3d5b7edf037707e8ae5d56045066d83a19cf6"
     },
     {
       "path": "mods/lithium-neoforge-0.15.4+mc1.21.1.jar",
@@ -6601,6 +6601,11 @@
       "sha256": "ef42e8f195df99527ae0f57e63c6fd529a423492a6be22fdf669e19087649412"
     },
     {
+      "path": "mods/moss_trade-1.5.1.jar",
+      "size": 236686,
+      "sha256": "f775b95d2885465f3b1a81c7ab65c994114e375a3e012e13786ee3c84da9de4e"
+    },
+    {
       "path": "mods/MossyLib-1.6.0+1.21.1+neoforge.jar",
       "size": 179468,
       "sha256": "7d19659babdb11979819b9e247587939dfe314cb9b837b201e5bd0e6cc6ca242"
@@ -6674,6 +6679,11 @@
       "path": "mods/notenoughanimations-neoforge-1.12.6-mc1.21.1.jar",
       "size": 1866035,
       "sha256": "e70609c5638d9f02edfb2c8ec448a7d567345323d7386937c174526aac56cb8f"
+    },
+    {
+      "path": "mods/ntgl-1.21.1-3.2.0.jar",
+      "size": 3965533,
+      "sha256": "38c3a93426c44195b7cdb0773b2d4554496bcc57f994f19779714e03b0bf0122"
     },
     {
       "path": "mods/nyfsspiders-neoforge-1.21.1-3.0.2.jar",

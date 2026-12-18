@@ -13,18 +13,25 @@
       "x": 0.0,
       "y": 0.0,
       "icon": {
-        "id": "hexcasting:book",
-        "count": 1
+        "id": "patchouli:guide_book",
+        "count": 1,
+        "components": {
+          "patchouli:book": "hexcasting:thehexbook"
+        }
       },
       "tasks": [
         {
           "id": "7F4810A65C01E5D9",
           "type": "item",
           "item": {
-            "id": "hexcasting:book",
-            "count": 1
+            "id": "patchouli:guide_book",
+            "count": 1,
+            "components": {
+              "patchouli:book": "hexcasting:thehexbook"
+            }
           },
-          "consume_items": false
+          "consume_items": false,
+          "match_components": "strict"
         }
       ],
       "rewards": [

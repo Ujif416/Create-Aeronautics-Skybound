@@ -5346,6 +5346,11 @@
       "sha256": "fb31fe9e9684481443d888fadbd54f39e7cb19309a171d53bdf9473cff9c2ba6"
     },
     {
+      "path": "mods/bellsandwhistles-0.4.7-1.21.1.jar",
+      "size": 193619,
+      "sha256": "a438cf2ea3a05120e12342484f1e12ca11526fbf4195d259ce1d7df8a9b3ffca"
+    },
+    {
       "path": "mods/Better_Sword_Trims-Neoforge-1.21.1-2.0.0.jar",
       "size": 194042,
       "sha256": "7249daf061a021259ed8c455f67228cc676e0a8b0d477f621a5f47db6c9ebf3f"
@@ -6266,6 +6271,11 @@
       "sha256": "71e6085c5a31fa4c5dce3908ce41a7f896c6a67f122fa062a5913971d02d0ac9"
     },
     {
+      "path": "mods/jacaranda-1.2.0-neoforge-1.21.1.jar",
+      "size": 1217756,
+      "sha256": "303bb18a862f543f7fa8938e83d590b508c9e624ac7aea178ebb3316ee9303fd"
+    },
+    {
       "path": "mods/Jade-1.21.1-NeoForge-15.10.6.jar",
       "size": 726853,
       "sha256": "276f1f65a20d04f536989c4f311949d770b52c440c23c2b904a08860f3c93810"
@@ -7036,6 +7046,11 @@
       "sha256": "2d4e50e06960417d60397071f14e21ff2a35d56cc1bfcf47aa991237a6ece29f"
     },
     {
+      "path": "mods/Stellar.View-1.21.1-0.5.3-NeoForge.jar",
+      "size": 566497,
+      "sha256": "44bc557d13e92bb05db5f6ffdec1392e681a029a3807b53612afd0d471eee73d"
+    },
+    {
       "path": "mods/Stoneworks-v21.1.0-1.21.1-NeoForge.jar",
       "size": 1996861,
       "sha256": "3fa6b2347bdf536e953162dc1e3cfc7cc47597c5132fba59e2d46c977a7e086f"
@@ -7221,9 +7236,19 @@
       "sha256": "6093acaf9e98481853e193f55769129f276dc3ce0e67ffd9443e902f60cf3404"
     },
     {
+      "path": "mods/wakes-1.21.1-NeoForge-1.4.2.jar",
+      "size": 231224,
+      "sha256": "e2ea1a12502236371517ff41294463364ee5c497a922b9bfb7a4a6b7cef0782c"
+    },
+    {
       "path": "mods/watut-neoforge-1.21.0-1.2.7.jar",
       "size": 432269,
       "sha256": "b1aac4b9832e16439ee86f27814f7b6a42f2f6bea0ea6949dfffffcd0599d88c"
+    },
+    {
+      "path": "mods/waveycapes-neoforge-1.11.3-mc1.21.1.jar",
+      "size": 1773645,
+      "sha256": "f24f8bf4282c67f0cb9278e92264d801f7ccd4eafd7a76be1b836f525ec190a1"
     },
     {
       "path": "mods/waystones-neoforge-1.21.1-21.1.46.jar",

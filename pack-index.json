@@ -5236,9 +5236,9 @@
       "sha256": "45f00f9059838b2fecc988861111d8b3d4613a5f1b3688a8dbfa8655751b85bb"
     },
     {
-      "path": "mods/arcanum_eyes-0.3.0.jar",
-      "size": 1069124,
-      "sha256": "db5fd449d7807a27a0eb1c10de50f1dbea5ac9b72ca3a1be03159734b7ca4844"
+      "path": "mods/arcanum_eyes-0.6.4.jar",
+      "size": 3859452,
+      "sha256": "65e054228cbf56d8bfde1c139638e537c0aca685e340471e131d2cf79360ae33"
     },
     {
       "path": "mods/arcanum_hexflight-1.0.0.jar",
@@ -5519,6 +5519,11 @@
       "path": "mods/climbable_ropes-2.2.0.jar",
       "size": 103098,
       "sha256": "c8d6f0c16edb6a6c988da63f8153ab5b7ae1655476ef437476f31e37592c38a7"
+    },
+    {
+      "path": "mods/clockware-1.0.0+1.21.jar",
+      "size": 1088775,
+      "sha256": "f41b64cfa4a65541e2890b248dcdd64cf89637c3e2ac6fdc8870b7a49d977448"
     },
     {
       "path": "mods/cloth-config-15.0.140-neoforge.jar",

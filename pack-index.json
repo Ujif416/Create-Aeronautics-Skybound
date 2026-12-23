@@ -3537,8 +3537,8 @@
     },
     {
       "path": "config/ftbquests/quests/lang/ru_ru.snbt",
-      "size": 240180,
-      "sha256": "2294d6798c7e3c13862669a6244431d0d59065ea99571319011dbd3b2998c653"
+      "size": 240552,
+      "sha256": "f6619aae693c77d9b1dbf592c88a1a448a9db803a5d675efe9d7b7c41b3b4efe"
     },
     {
       "path": "config/ftbteams-server.snbt",
@@ -5236,9 +5236,9 @@
       "sha256": "45f00f9059838b2fecc988861111d8b3d4613a5f1b3688a8dbfa8655751b85bb"
     },
     {
-      "path": "mods/arcanum_eyes-0.6.4.jar",
-      "size": 3859452,
-      "sha256": "65e054228cbf56d8bfde1c139638e537c0aca685e340471e131d2cf79360ae33"
+      "path": "mods/arcanum_eyes-0.6.5.jar",
+      "size": 3860597,
+      "sha256": "29604bbb62464fa4e0cbdd674cd287ba0000f4c811a68fa4a6d2df5a52132630"
     },
     {
       "path": "mods/arcanum_hexflight-1.0.0.jar",

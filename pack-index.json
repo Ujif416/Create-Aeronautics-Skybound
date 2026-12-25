@@ -5251,6 +5251,11 @@
       "sha256": "ce23bd7e43b6a4cc016a0027250b9638bb8923e763ea0e9775f069199c0b4dee"
     },
     {
+      "path": "mods/arcanum_presence-0.1.0.jar",
+      "size": 4839,
+      "sha256": "4af774e919590685b54bdab97e7089b95a50e312e97b7da815a3892003470ffd"
+    },
+    {
       "path": "mods/arcanum_sky-0.1.0.jar",
       "size": 4357,
       "sha256": "7fc46be4c17907b755775948f12a219d2061f0bd71bb1e60b0f9b840f7d443ae"
@@ -5894,6 +5899,11 @@
       "path": "mods/elytratrims-neoforge-3.10.0+1.21.1.jar",
       "size": 690957,
       "sha256": "026b132dcde0423b34819a41c6fac5cbe8f9880953b3ce9009fc77db2714b888"
+    },
+    {
+      "path": "mods/emf_compat_core_neoforge_1.21.1_2.4.0.jar",
+      "size": 188553,
+      "sha256": "2a05e77ca5cc9eaae93aca56983edc4b5eec6db6dfb0f6bf3cd04f4b83dc0572"
     },
     {
       "path": "mods/emi-1.1.24+1.21.1+neoforge.jar",
@@ -7154,6 +7164,11 @@
       "path": "mods/torchmaster-neoforge-1.21.1-21.1.13.jar",
       "size": 161205,
       "sha256": "661afe53647ef687d3d970e5df7b53107d94d080671e25317f67cb02b4349cba"
+    },
+    {
+      "path": "mods/touch_n_motion_neoforge_1.21.1_1.0.4.jar",
+      "size": 989740,
+      "sha256": "3754909bf0d12445b18a60de315619734c1229bcc621f88f315ccf076701ab56"
     },
     {
       "path": "mods/towed-1.2.0.jar",
